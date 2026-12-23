@@ -1,0 +1,17 @@
+6000.3.21f1 | Assets/DormFire/Scenes/DormRoom_Graybox.unity | Direct3D11
+Objects 420 | Renderers 280 | Box 69 / 69 | Shared visual and collider 0 | Missing scripts 0 | Missing materials 0
+C_Sleep (0.500, 2.160, 4.960) forward (0.71, 0.00, -0.71)
+C_Sit (0.670, 2.670, 3.510) forward (0.87, 0.00, -0.50)
+C_Ground (1.650, 0.000, 3.400) forward (0.00, 0.00, -1.00)
+Corridor_Link (2.000, 0.000, -0.700) forward (0.00, 0.00, -1.00)
+Collider overlaps >2mm: 0
+Entry-Aisle-Balcony capsule r=0.30 h=1.80 + ground: 148/148
+C-Ground capsule r=0.30 h=1.80 + ground: 9/9
+A Assets/DormFire/Graybox/Loft_A.prefab | ladder base 0 platform gap 0 rails touching 2/2
+B Assets/DormFire/Graybox/Loft_C.prefab | ladder base 0 platform gap 0 rails touching 2/2
+C Assets/DormFire/Graybox/Loft_C.prefab | ladder base 0 platform gap 0 rails touching 2/2
+D Assets/DormFire/Graybox/Loft_A.prefab | ladder base 0 platform gap 2.384186E-07 rails touching 2/2
+Offset aisle x=1.85 capsule r=0.30 h=1.80 + ground: 148/148
+Offset aisle x=2.15 capsule r=0.30 h=1.80 + ground: 148/148
+Door center to exterior stub capsule r=0.30 h=1.80 + ground: 17/17
+Floor and wall ray samples 42296 | Total failed checks 0

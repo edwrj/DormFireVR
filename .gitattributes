@@ -1,0 +1,41 @@
+# 统一换行：Unity 偏好 LF，Windows 检出也不改
+* text=auto eol=lf
+
+# 文本
+*.cs    text diff=csharp
+*.md    text
+*.json  text
+*.asmdef text
+*.txt   text
+*.ps1   text
+*.sh    text
+*.yml   text
+
+# Unity YAML：需要合并时走 SmartMerge（见 Tools/SetupGit.ps1）
+*.unity   merge=unityyamlmerge eol=lf
+*.prefab  merge=unityyamlmerge eol=lf
+*.asset   merge=unityyamlmerge eol=lf
+*.mat     merge=unityyamlmerge eol=lf
+*.controller merge=unityyamlmerge eol=lf
+*.meta    text
+
+# 二进制（不要尝试文本合并 / 换行转换）
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.tga   binary
+*.psd   binary
+*.exr   binary
+*.hdr   binary
+*.fbx   binary
+*.obj   binary
+*.blend binary
+*.wav   binary
+*.mp3   binary
+*.ogg   binary
+*.dll   binary
+*.so    binary
+*.aar   binary
+*.jar   binary
+*.apk   binary
+*.unitypackage binary

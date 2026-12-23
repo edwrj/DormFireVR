@@ -1,0 +1,111 @@
+[v6]
+Initialize engine version: 6000.3.21f1 (c02631ffc030)
+    Version:  Direct3D 11.0 [level 11.1]
+Call to StopSubsystems without an initialized manager.Please make sure wait for initialization to complete before calling this API.
+VR setup
+VR running
+VR Awake
+VR Start
+VR hmd=1 center=(0.11, 1.62, 0.08) enabled=True count=1 pressed=True left=1 axis=1 pose=(-0.08, 1.38, 0.52)
+VR 6000.3.21f1 play=True camera=(1.650, 1.620, 3.400) mode=Floor
+VR PASS spawn body=(1.650, 0.000, 3.400) hands=(1.840, 1.380, 2.960)/(1.460, 1.380, 2.960)
+VR PASS hands and rotation body=(1.650, 0.000, 3.400) hands=(1.840, 1.380, 2.960)/(1.460, 1.380, 2.960)
+VR PASS head look body=(1.650, 0.000, 3.400) hands=(1.840, 1.380, 2.960)/(1.460, 1.380, 2.960)
+VR PASS room scale body=(1.550, 0.000, 3.400) hands=(1.740, 1.380, 2.960)/(1.360, 1.380, 2.960)
+VR PASS ladder no body impulse body=(1.650, 0.000, 3.400) hands=(1.840, 1.380, 2.960)/(1.277, 1.200, 3.400)
+VR PASS loss body=(1.650, 0.000, 3.400) hands=(1.840, 1.380, 2.960)/(1.277, 1.200, 3.400)
+VR PASS reacquire body=(1.650, 0.000, 3.400) hands=(1.840, 1.380, 2.960)/(1.277, 1.200, 3.400)
+VR PASS release body=(1.650, 0.000, 3.400) hands=(1.840, 1.380, 2.960)/(1.460, 1.380, 2.960)
+VR PASS one snap held body=(1.650, 0.000, 3.400) hands=(1.595, 1.380, 2.924)/(1.277, 1.380, 3.114)
+VR PASS opposite snap body=(1.650, 0.000, 3.400) hands=(1.840, 1.380, 2.960)/(1.460, 1.380, 2.960)
+VR PASS head loss body=(1.650, 0.000, 3.400) hands=(1.840, 1.380, 2.960)/(1.460, 1.380, 2.960)
+VR PASS balcony rail body=(2.000, 0.000, 7.272) hands=(2.190, 1.380, 6.832)/(1.810, 1.380, 6.832)
+VR PASS door exterior body=(2.000, 0.000, -0.392) hands=(2.190, 1.380, -0.623)/(1.810, 1.380, -0.623)
+VR PASS back indoors body=(2.000, 0.000, 1.661) hands=(2.190, 1.380, 1.221)/(1.810, 1.380, 1.221)
+VR PASS body ladder body=(1.508, 0.000, 3.400) hands=(1.698, 1.380, 2.960)/(1.318, 1.380, 2.960)
+VR PASS thin desk body=(1.447, 0.000, 3.820) hands=(1.637, 1.380, 3.380)/(0.500, 0.827, 3.800)
+VR PASS desk release body=(1.447, 0.000, 3.820) hands=(1.637, 1.380, 3.380)/(0.500, 1.100, 3.800)
+VR PASS bed post independent body=(1.530, 0.000, 5.270) hands=(1.720, 1.380, 4.830)/(1.076, 1.320, 5.270)
+VR PASS post release body=(1.530, 0.000, 5.270) hands=(1.720, 1.380, 4.830)/(1.360, 1.320, 5.270)
+VR PASS left jamb body=(2.400, 0.000, 0.650) hands=(2.650, 1.200, 0.077)/(2.210, 1.380, 0.210)
+VR PASS side wall body=(0.500, 0.000, 6.920) hands=(0.690, 1.380, 6.480)/(0.077, 1.250, 6.900)
+VR PASS wall slide body=(0.500, 0.000, 6.920) hands=(0.690, 1.380, 6.480)/(0.076, 1.400, 7.240)
+VR PASS body wall body=(0.308, 0.000, 6.920) hands=(0.498, 1.380, 6.480)/(0.076, 1.400, 7.240)
+VR PASS frames=809 overlapFrames=0 air=0 body=(0.308, 0.000, 6.920) hands=(0.498, 1.380, 6.480)/(0.076, 1.400, 7.240)
+VR END failures=0
+Call to StopSubsystems without an initialized manager.Please make sure wait for initialization to complete before calling this API.
+[desktop]
+Initialize engine version: 6000.3.21f1 (c02631ffc030)
+    Version:  Direct3D 11.0 [level 11.1]
+Call to StopSubsystems without an initialized manager.Please make sure wait for initialization to complete before calling this API.
+WALK WindowsEditor 6000.3.21f1 play=True eye=(1.650, 1.620, 3.400) capture=True cursor=None
+WALK PASS spawn (1.650, 0.000, 3.400)
+WALK PASS Esc None (1.650, 0.000, 3.400)
+WALK PASS click None (1.650, 0.000, 3.400)
+WALK PASS A (2.010, 0.000, 3.400)
+WALK PASS D Shift (1.910, 0.000, 3.400)
+WALK PASS S (2.010, 0.000, 3.800)
+WALK PASS mouse yaw pitch (2.010, 0.000, 3.800)
+WALK PASS W balcony (2.010, 0.000, 7.120)
+WALK PASS parapet (2.010, 0.000, 7.272)
+WALK PASS through doorway (2.010, 0.000, -0.392)
+WALK PASS back inside (2.010, 0.000, 1.688)
+WALK PASS Ladder Ladder (1.508, 0.000, 3.400)
+WALK PASS release (1.908, 0.000, 3.400)
+WALK PASS Front_Post Front_Post (1.307, 0.000, 5.270)
+WALK PASS release (1.707, 0.000, 5.270)
+WALK PASS Chair_Back Chair_Back (1.358, 0.000, 4.200)
+WALK PASS release (1.758, 0.000, 4.200)
+WALK PASS Wardrobe Platform,Wardrobe (0.958, 0.000, 4.920)
+WALK PASS release (1.358, 0.000, 4.920)
+WALK PASS Study Platform,Study (0.958, 0.000, 4.710)
+WALK PASS release (1.358, 0.000, 4.710)
+WALK PASS slow desk to cabinet (0.949, 0.000, 4.943)
+WALK PASS desk corner release (1.669, 0.000, 4.943)
+WALK PASS wall (0.308, 0.000, 6.950)
+WALK PASS diagonal chair Chair_Back,Chair_Seat,Platform,Wardrobe,Front_Post (0.950, 0.000, 1.457)
+WALK PASS slow ladder slide (1.350, 0.000, 2.434)
+WALK PASS jamb (2.550, 0.000, 0.308)
+WALK PASS jamb recovery (2.106, 0.000, -0.392)
+WALK PASS frames=1020 maxY=0.00000 airborne=0 (2.106, 0.000, -0.392)
+WALK END failures=0
+Call to StopSubsystems without an initialized manager.Please make sure wait for initialization to complete before calling this API.
+[winbuild]
+Initialize engine version: 6000.3.21f1 (c02631ffc030)
+    Version:  Direct3D 11.0 [level 11.1]
+RoomBuild Succeeded errors=0
+Call to StopSubsystems without an initialized manager.Please make sure wait for initialization to complete before calling this API.
+[winplayer]
+Initialize engine version: 6000.3.21f1 (c02631ffc030)
+    Version:  Direct3D 11.0 [level 11.1]
+WALK WindowsPlayer 6000.3.21f1 play=True eye=(1.650, 1.620, 3.400) capture=True cursor=None
+WALK PASS spawn (1.650, 0.000, 3.400)
+WALK PASS Esc None (1.650, 0.000, 3.400)
+WALK PASS click None (1.650, 0.000, 3.400)
+WALK PASS A (2.010, 0.000, 3.400)
+WALK PASS D Shift (1.910, 0.000, 3.400)
+WALK PASS S (2.010, 0.000, 3.800)
+WALK PASS mouse yaw pitch (2.010, 0.000, 3.800)
+WALK PASS W balcony (2.010, 0.000, 7.120)
+WALK PASS parapet (2.010, 0.000, 7.272)
+WALK PASS through doorway (2.010, 0.000, -0.392)
+WALK PASS back inside (2.010, 0.000, 1.688)
+WALK PASS Ladder Ladder (1.508, 0.000, 3.400)
+WALK PASS release (1.908, 0.000, 3.400)
+WALK PASS Front_Post Front_Post (1.307, 0.000, 5.270)
+WALK PASS release (1.707, 0.000, 5.270)
+WALK PASS Chair_Back Chair_Back (1.358, 0.000, 4.200)
+WALK PASS release (1.758, 0.000, 4.200)
+WALK PASS Wardrobe Platform,Wardrobe (0.958, 0.000, 4.920)
+WALK PASS release (1.358, 0.000, 4.920)
+WALK PASS Study Platform,Study (0.958, 0.000, 4.710)
+WALK PASS release (1.358, 0.000, 4.710)
+WALK PASS slow desk to cabinet (0.949, 0.000, 4.943)
+WALK PASS desk corner release (1.669, 0.000, 4.943)
+WALK PASS wall (0.308, 0.000, 6.950)
+WALK PASS diagonal chair Chair_Back,Chair_Seat,Platform,Wardrobe,Front_Post (0.950, 0.000, 1.457)
+WALK PASS slow ladder slide (1.350, 0.000, 2.434)
+WALK PASS jamb (2.550, 0.000, 0.308)
+WALK PASS jamb recovery (2.106, 0.000, -0.392)
+WALK PASS frames=1020 maxY=0.00000 airborne=0 (2.106, 0.000, -0.392)
+WALK END failures=0

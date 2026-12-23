@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>21 栋 · 洗浴区站位对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:#152f34;font:15px/1.6 "Microsoft YaHei",sans-serif}
+main{max-width:1640px;margin:auto;padding:2.1vw 3.4vw}header,nav,section,.pair,footer{display:flex;align-items:center;gap:1em}header,footer{justify-content:space-between}h1{font-size:clamp(21px,2vw,32px);letter-spacing:.02em;margin:.14em 0}
+small,footer{color:#596f71}small{font-weight:bold;font-size:12px;letter-spacing:.12em}nav{flex-wrap:wrap;gap:.7em;margin:18px 0 24px;border-block:1px solid #ccd7d6;padding:12px 0}
+nav div{display:flex;align-items:center;gap:5px;margin-right:1.3em}b{font-size:14px;margin-right:8px}button{font:inherit;border:none;cursor:pointer;padding:6px 14px;color:#244751;border-radius:6px;background:#e0e9e7}
+button:hover{background:#cbdedb}button[aria-pressed=true]{background:#116e72;color:white}button:focus-visible{outline:3px solid #efad59}
+.pair{align-items:flex-start;gap:1.4vw}figure{margin:0;flex:1;min-width:0}figcaption{font-size:13px;color:#415b5f;margin-bottom:8px;display:flex;justify-content:space-between}
+figure a{display:block;background:#e2e8e5;border-radius:7px;overflow:hidden}img{width:100%;display:block;height:min(57vh,36vw);object-fit:contain}.tall img{height:min(62vh,61vw)}
+section{justify-content:space-between;margin:1.2em 0}#title{margin:0;font-size:21px}p{margin:.25em 0;color:#476469}#count{color:#117378;font-size:22px;font-weight:bold;font-variant-numeric:tabular-nums}
+footer{border-top:1px solid #ccd7d6;padding:12px 0;font-size:13px;flex-wrap:wrap}
+footer a{color:#0a6a74;margin-right:.8em;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){main{padding:16px}header{display:block}header div+div{margin-top:10px}nav div{margin:0}button{padding:5px 10px}.pair{display:grid;grid-template-columns:1fr;gap:16px}img,.tall img{height:auto;max-height:65vh}#count{font-size:15px;white-space:nowrap}}
+</style>
+<main>
+<header><div><small>21 栋　/　6F　/　624 对面</small><h1>公共洗浴区 · 站位对照</h1></div><div><button id="prev">← 上一处</button>　<button id="next">下一处 →</button></div></header>
+<nav aria-label="按空间选择原图编号"></nav>
+<section><div><h2 id="title"></h2><p id="note"></p></div><span id="count"></span></section>
+<div class="pair">
+<figure><figcaption><strong>现场照片</strong><span>原图</span></figcaption><a target="_blank"><img alt="现场照片"></a></figure>
+<figure><figcaption><strong>Unity 场景</strong><span>编辑器相机 · 估算站位</span></figcaption><a target="_blank"><img alt="场景截图"></a></figure>
+</div>
+<p style="font-size:13px;margin:16px 0">用 ← → 按行走顺序切换，点击图片看原尺寸。场景统一为日间，机门采用图 4 的关闭状态，镜面使用预渲染画面。</p>
+<footer><div>Windows 玩家视角　<a href="../../../Refs/13_洗衣间与盥洗区/截图_Corridor_WetRooms_21-wash.jpg">长池</a><a href="../../../Refs/13_洗衣间与盥洗区/截图_Corridor_WetRooms_21-laundry.jpg">洗衣机</a><a href="../../../Refs/14_更衣区/截图_Corridor_WetRooms_21-lockers.jpg">更衣柜</a><a href="../../../Refs/15_淋浴间/截图_Corridor_WetRooms_21-shower.jpg">淋浴</a><a href="../../../Refs/16_卫生间/截图_Corridor_WetRooms_21-wc.jpg">厕所</a></div><div><a href="../../../Refs/13_洗衣间与盥洗区/截图_Corridor_WetRooms_21-entry-side.jpg">走廊侧看</a><a href="../../../Refs/13_洗衣间与盥洗区/截图_Corridor_WetRooms_21-entry.jpg">正看入口</a><a href="../../../Refs/13_洗衣间与盥洗区/截图_Corridor_WetRooms_21-sill.jpg">门槛近景</a></div></footer>
+</main>
+<script>
+const pictures={
+  "10": "../../../Refs/16_卫生间/截图_Corridor_WetRooms_10.jpg",
+  "11": "../../../Refs/16_卫生间/截图_Corridor_WetRooms_11.jpg",
+  "12": "../../../Refs/13_洗衣间与盥洗区/截图_Corridor_WetRooms_12.jpg",
+  "01": "../../../Refs/13_洗衣间与盥洗区/截图_Corridor_WetRooms_01.jpg",
+  "02": "../../../Refs/16_卫生间/截图_Corridor_WetRooms_02.jpg",
+  "03": "../../../Refs/13_洗衣间与盥洗区/截图_Corridor_WetRooms_03.jpg",
+  "04": "../../../Refs/13_洗衣间与盥洗区/截图_Corridor_WetRooms_04.jpg",
+  "05": "../../../Refs/14_更衣区/截图_Corridor_WetRooms_05.jpg",
+  "06": "../../../Refs/14_更衣区/截图_Corridor_WetRooms_06.jpg",
+  "07": "../../../Refs/16_卫生间/截图_Corridor_WetRooms_07.jpg",
+  "08": "../../../Refs/15_淋浴间/截图_Corridor_WetRooms_08.jpg",
+  "09": "../../../Refs/15_淋浴间/截图_Corridor_WetRooms_09.jpg",
+  "ref/01": "../../../Refs/13_洗衣间与盥洗区/实拍_WetRooms_01_长池朝窗.jpg",
+  "ref/02": "../../../Refs/16_卫生间/实拍_WetRooms_02_回望入口.jpg",
+  "ref/03": "../../../Refs/13_洗衣间与盥洗区/实拍_WetRooms_03_洗衣机与长池.jpg",
+  "ref/04": "../../../Refs/13_洗衣间与盥洗区/实拍_WetRooms_04_镜台转角.jpg",
+  "ref/05": "../../../Refs/14_更衣区/实拍_WetRooms_05_更衣柜.jpg",
+  "ref/06": "../../../Refs/14_更衣区/实拍_WetRooms_06_转向淋浴间.jpg",
+  "ref/07": "../../../Refs/16_卫生间/实拍_WetRooms_07_隔间入口.jpg",
+  "ref/08": "../../../Refs/15_淋浴间/实拍_WetRooms_08_回望更衣区.jpg",
+  "ref/09": "../../../Refs/15_淋浴间/实拍_WetRooms_09_淋浴间朝窗.jpg",
+  "ref/10": "../../../Refs/16_卫生间/实拍_WetRooms_10_拖把池.jpg",
+  "ref/11": "../../../Refs/16_卫生间/实拍_WetRooms_11_隔间朝窗.jpg",
+  "ref/12": "../../../Refs/13_洗衣间与盥洗区/实拍_WetRooms_12_回望走廊.jpg"
+};
+const scenes={
+1:['洗衣间 · 朝窗看','站在入口内侧，两列长池延伸到窗下的矮柜。带黑色水控盒的一排在左。'],
+12:['洗衣间 · 回望走廊','从两池之间回头，左边通厕所，右边是洗衣机、镜台和浴室门。'],
+3:['洗衣间 · 左侧墙面','从厕所侧朝斜对面看，洗衣机和带水控盒的长池之间留出浴室入口。'],
+4:['洗衣间 · 镜台转角','站在池头朝后看，走廊开口、双机和磨砂门依次排列。'],
+5:['更衣区 · 进门向前','穿过磨砂门，左手是蓝灰柜和套盆，右手是黑色门槛。'],
+6:['更衣区 · 转向淋浴','在柜前右转，越过门槛才能看到淋浴纵向过道。'],
+9:['浴室 · 望向端窗','双排淋浴各有独立的隔板、折帘和花洒。'],
+8:['浴室 · 回望更衣区','在两排浴帘之间转身，门框内可以看见储物柜与脚边的套盆。'],
+7:['厕所 · 从侧门进入','入门迎面见隔间，1 号门右边留出拖把池的位置。'],
+10:['厕所 · 1 号隔间旁','靠近墙角，低位清洗池位于抬高的隔间地台之外。'],
+11:['厕所 · 望向端窗','入门左转，左手是带斜切挡板的小便池，右手是架在地台上的木纹隔间。'],
+2:['厕所 · 回望入口','从窗边反向看，隔间在左，小便池在右，出口在尽头右侧。']};
+const groups=[['洗衣间',1,12,3,4],['更衣与淋浴',5,6,9,8],['厕所',7,10,11,2]];
+const $=s=>document.querySelector(s),order=groups.flatMap(g=>g.slice(1));
+const pad=n=>String(n).padStart(2,'0');
+for(const [name,...ids] of groups){
+ const group=document.createElement('div'); group.innerHTML='<b>'+name+'</b>';
+ ids.forEach(n=>{const b=document.createElement('button');b.textContent=pad(n);b.dataset.id=n;b.onclick=()=>show(n);group.append(b)});
+ $('nav').append(group);
+}
+let current;
+function show(n){
+ current=n; const id=pad(n);$('#title').textContent=scenes[n][0];$('#note').textContent=scenes[n][1];
+ $('#count').textContent='图 '+id;
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id==n));
+ $('.pair').classList.toggle('tall',[2,5,7,10].includes(n));
+ document.querySelectorAll('figure a').forEach((a,i)=>{
+ const path=pictures[(i?'':'ref/')+id];
+ a.href=path;a.firstChild.src=path;a.firstChild.alt=scenes[n][0]+(i?' Unity':' 原图');
+ });
+ location.hash=id;
+}
+function step(d){show(order[(order.indexOf(current)+d+12)%12])}
+$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);
+onkeydown=e=>{if(e.key=='ArrowLeft')step(-1);if(e.key=='ArrowRight')step(1)};
+onhashchange=()=>{const n=Number(location.hash.slice(1));if(order.includes(n)&&current!==n)show(n)};
+const first=Number(location.hash.slice(1));show(order.includes(first)?first:1);
+</script>
+</html>

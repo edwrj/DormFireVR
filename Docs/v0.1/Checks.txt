@@ -1,0 +1,602 @@
+
+--- build ---
+CORRIDOR VERIFIED 320 addresses; one rig and paired spawns; renderer dependencies resolved
+CORRIDOR BUILD Succeeded errors=0 bytes=319351715
+
+--- WindowsTests/suiteCheck ---
+SUITE PASS one key starts in barrel
+SUITE PASS spawn
+SUITE PASS approach (16.361, 20.400, 3.322)
+SUITE PASS closed leaf blocks (16.335, 20.400, 2.468)
+SUITE PASS stand clear (16.841, 20.400, 3.422)
+SUITE PASS unlock Turn
+SUITE PASS outside does not spin with thumbturn
+SUITE PASS open from inside 88
+SUITE PASS line up (16.356, 20.400, 3.069)
+SUITE PASS walk into gallery (16.330, 20.400, 1.629)
+SUITE PASS close from gallery 0
+SUITE PASS back away (16.330, 20.400, 0.149)
+SUITE PASS head stairs (23.448, 20.400, 0.001)
+SUITE PASS landing (23.480, 20.400, -3.119)
+SUITE PASS turn (23.480, 20.400, -4.959)
+SUITE PASS half landing (29.240, 18.700, -5.000)
+SUITE PASS return flight (29.260, 18.700, -6.960)
+SUITE PASS down to 5F (23.500, 17.000, -7.000)
+SUITE PASS climb (29.220, 18.700, -7.000)
+SUITE PASS half turn (29.259, 18.700, -5.040)
+SUITE PASS back on 6F (23.499, 20.400, -5.000)
+SUITE PASS back in gallery (23.480, 20.400, 0.200)
+SUITE PASS find 606 (16.440, 20.400, 0.220)
+SUITE PASS outside handle (16.460, 20.400, 1.180)
+SUITE PASS docked key followed moving leaf
+SUITE PASS pull alone cannot open a locked door
+SUITE PASS reverse turn blocked
+SUITE PASS key springs home in its barrel
+SUITE PASS 89 degrees still closed: 89
+SUITE PASS key springs home in its barrel
+SUITE PASS extract directly into a normal grip
+SUITE PASS ordinary free rotation
+SUITE PASS ordinary free motion
+SUITE PASS drop and settle on corridor floor: (16.290, 20.412, 1.680)
+SUITE PASS no key, no entry
+SUITE PASS regrab same key from floor
+SUITE PASS throw key at floor, no tunnelling: (16.188, 20.402, 1.864)
+SUITE PASS recover after F throw
+SUITE PASS off-target secondary click cannot dock
+SUITE PASS reinsert without unlocking
+SUITE PASS clockwise 90 stop from hallway
+SUITE PASS latch opens at full turn: 9.99997
+SUITE PASS key springs home in its barrel
+SUITE PASS spring does not close leaf
+SUITE PASS close by the silver pull
+SUITE PASS closed door catches again
+SUITE PASS clockwise 90 stop from hallway
+SUITE PASS latch opens at full turn: 9.99997
+SUITE PASS key springs home in its barrel
+SUITE PASS spring does not close leaf
+SUITE PASS open from gallery 88
+SUITE PASS back through 606 (16.333, 20.400, 3.055)
+SUITE PASS inside (16.795, 20.400, 3.554)
+SUITE PASS C desk (16.840, 20.400, 6.834)
+SUITE PASS C drawer
+SUITE PASS balcony (16.840, 20.400, 8.954)
+SUITE PASS return from balcony (16.801, 20.400, 7.074)
+SUITE END checks=57 failures=0
+
+--- WindowsTests/stateProbe ---
+STATE PASS initial occupancy
+STATE PASS reversed room sideboard rail
+STATE PASS reversed room drawer drag
+STATE PASS C drawer extension and handle
+STATE PASS actual rotated water stream reaches correct cup: 0.328, cup=(-33.4310, 63.9830, 13.2990), tap=(-33.4310, 64.1670, 13.2990)
+STATE PASS preview light independent
+STATE PASS door lock independent
+STATE PASS fresh key docked and locked
+STATE PASS fresh storage positions
+STATE PASS fresh water and lamps
+STATE PASS fresh chair
+STATE PASS recover loose key and open door: False g=True p=(-33.0500, 63.5300, 10.7000) expected=(-33.0500, 63.5300, 10.7000) a=312.00
+STATE PASS chair pose roundtrip
+STATE PASS water level and controls roundtrip
+STATE PASS storage travel roundtrip
+STATE PASS moving prop position and velocity: (-32.1400, 64.0900, 10.6000) expected=(-32.1400, 64.0900, 10.6000) v=(0.3700, 0.2000, -0.1300)
+STATE PASS two and only two migrated objects
+STATE PASS carried cup and key are distinct from fresh suite
+STATE PASS native spare cup has no copied water
+STATE PASS traveler can refill in another room
+STATE PASS only nearby original key reunites: 1 missing=1 key=(-32.8200, 64.0200, 14.5500) cup=(16.6310, 79.3830, -6.7990)
+STATE PASS one original cup returns with new water
+STATE PASS second cycle after cup returns
+STATE END checks=23 failures=0
+
+--- WindowsTests/furnitureCheck ---
+FIXTURE PASS no old handle target
+FIXTURE PASS cannot lock open door
+FIXTURE PASS pause on bolt 46.06999
+FIXTURE PASS shut by bolt 0
+FIXTURE PASS open mouth and blind stop, no external keeper
+FIXTURE PASS four solid mortise walls
+FIXTURE PASS tip enters jamb (17.36, 21.32, 8.14)
+FIXTURE PASS bolt stops door
+FIXTURE PASS no unlocking from outside
+FIXTURE PASS retract
+FIXTURE PASS reopen from exterior stile
+FIXTURE PASS close from exterior stile
+FIXTURE PASS reopen by bolt 82.62001
+FIXTURE PASS switch off 1
+FIXTURE PASS switch off 2
+FIXTURE PASS both on
+FIXTURE PASS valves initially closed
+FIXTURE PASS cold runs to empty tray
+FIXTURE PASS both taps free-flow
+FIXTURE PASS independent hot shutoff
+FIXTURE PASS hold spare cup
+FIXTURE PASS dispensing (17.7310, 20.9849, 2.6410)
+FIXTURE PASS full and tap still running 0.03496
+FIXTURE PASS RMB closes while holding cup
+FIXTURE PASS RMB restarts without releasing cup
+FIXTURE PASS stable on tray (17.73, 20.98, 2.64)
+FIXTURE PASS shut off without emptying cup
+FIXTURE PASS lift chair (16.08, 20.56, 6.47)
+FIXTURE PASS chair on floor
+FIXTURE PASS sit (16.08, 21.59, 6.47)
+FIXTURE PASS stand
+FIXTURE PASS Bed1/Wardrobe open 90.70001
+FIXTURE PASS Bed1/Wardrobe shut
+FIXTURE PASS Bed1/Cupboard open 92
+FIXTURE PASS Bed1/Cupboard shut
+FIXTURE PASS Entry/Locker1 open 81.99999
+FIXTURE PASS Entry/Locker1 shut
+FIXTURE PASS Bed1/Upper extend (17.61, 20.75, 3.80)
+FIXTURE PASS Bed1/Upper return
+FIXTURE PASS Bed1/Lower extend (17.61, 20.57, 3.80)
+FIXTURE PASS Bed1/Lower return
+FIXTURE PASS Bed1/Drawer extend (17.61, 21.08, 4.22)
+FIXTURE PASS Bed1/Drawer return
+FIXTURE PASS Bed2/Wardrobe open 90.70001
+FIXTURE PASS Bed2/Wardrobe shut
+FIXTURE PASS Bed2/Cupboard open 92
+FIXTURE PASS Bed2/Cupboard shut
+FIXTURE PASS Entry/Locker2 open 81.99999
+FIXTURE PASS Entry/Locker2 shut
+FIXTURE PASS Bed2/Upper extend (17.61, 20.75, 7.42)
+FIXTURE PASS Bed2/Upper return
+FIXTURE PASS Bed2/Lower extend (17.61, 20.57, 7.42)
+FIXTURE PASS Bed2/Lower return
+FIXTURE PASS Bed2/Drawer extend (17.61, 21.08, 7.00)
+FIXTURE PASS Bed2/Drawer return
+FIXTURE PASS Bed3/Wardrobe open 90.70001
+FIXTURE PASS Bed3/Wardrobe shut
+FIXTURE PASS Bed3/Cupboard open 92
+FIXTURE PASS Bed3/Cupboard shut
+FIXTURE PASS Entry/Locker3 open 81.99999
+FIXTURE PASS Entry/Locker3 shut
+FIXTURE PASS Bed3/Upper extend (15.99, 20.75, 7.42)
+FIXTURE PASS Bed3/Upper return
+FIXTURE PASS Bed3/Lower extend (15.99, 20.57, 7.42)
+FIXTURE PASS Bed3/Lower return
+FIXTURE PASS Bed4/Wardrobe open 90.70001
+FIXTURE PASS Bed4/Wardrobe shut
+FIXTURE PASS Bed4/Cupboard open 92
+FIXTURE PASS Bed4/Cupboard shut
+FIXTURE PASS Entry/Locker4 open 81.99999
+FIXTURE PASS Entry/Locker4 shut
+FIXTURE PASS Bed4/Upper extend (15.99, 20.75, 3.80)
+FIXTURE PASS Bed4/Upper return
+FIXTURE PASS Bed4/Lower extend (15.99, 20.57, 3.80)
+FIXTURE PASS Bed4/Lower return
+FIXTURE PASS Bed4/Drawer extend (15.99, 21.08, 4.22)
+FIXTURE PASS Bed4/Drawer return
+FIXTURE PASS sideboard 1 slide (18.00, 20.80, 3.02)
+FIXTURE PASS sideboard 1 close
+FIXTURE PASS sideboard 2 slide (18.02, 20.80, 2.77)
+FIXTURE PASS sideboard 2 close
+FIXTURE END checks=81 failures=0
+
+--- WindowsTests/corridorProbe ---
+HALL PASS 320 dorm addresses plus commons
+HALL PASS 21/0F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 21/0F electrical panels and three cabinets
+HALL PASS 21/0F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 21/0F both stair mouths clear; solid plain wall opposite service end
+HALL PASS no 105 in bridge 21
+HALL PASS 21/1F physical pair count 8 (left/center/right corridor sightlines)
+HALL PASS 21/1F electrical panels and three cabinets
+HALL PASS 21/1F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 21/1F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 21/2F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 21/2F electrical panels and three cabinets
+HALL PASS 21/2F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 21/2F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 21/3F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 21/3F electrical panels and three cabinets
+HALL PASS 21/3F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 21/3F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 21/4F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 21/4F electrical panels and three cabinets
+HALL PASS 21/4F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 21/4F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 21/5F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 21/5F electrical panels and three cabinets
+HALL PASS 21/5F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 21/5F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 21/6F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 21/6F electrical panels and three cabinets
+HALL PASS 21/6F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 21/6F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 20/0F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 20/0F electrical panels and three cabinets
+HALL PASS 20/0F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 20/0F both stair mouths clear; solid plain wall opposite service end
+HALL PASS no 105 in bridge 20
+HALL PASS 20/1F physical pair count 8 (left/center/right corridor sightlines)
+HALL PASS 20/1F electrical panels and three cabinets
+HALL PASS 20/1F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 20/1F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 20/2F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 20/2F electrical panels and three cabinets
+HALL PASS 20/2F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 20/2F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 20/3F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 20/3F electrical panels and three cabinets
+HALL PASS 20/3F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 20/3F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 20/4F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 20/4F electrical panels and three cabinets
+HALL PASS 20/4F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 20/4F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 20/5F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 20/5F electrical panels and three cabinets
+HALL PASS 20/5F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 20/5F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 20/6F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 20/6F electrical panels and three cabinets
+HALL PASS 20/6F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 20/6F both stair mouths clear; solid plain wall opposite service end
+HALL PASS actual leaf alignment pairs=124, including 2 preserved 103/104 bays outside map
+HALL PASS spawn 21/606
+HALL PASS 606 swing space
+HALL PASS open 606 from inside
+HALL PASS 606 centered inside
+HALL PASS 21_6F_606 align
+HALL PASS 21_6F_606 leave
+HALL PASS 21_6F_605 approach
+HALL PASS 21_6F_605 independent lock intercept
+HALL PASS 21_6F_605 quarter-turn
+HALL PASS 21_6F_605 bow pull, key back at rest
+HALL PASS 21_6F_605 walk inside
+HALL PASS 21_6F_605 floor supported
+HALL PASS 21_6F_605 full interior
+HALL PASS 21_6F_605 align
+HALL PASS 21_6F_605 leave
+HALL PASS 605 corridor
+HALL PASS 21 toward high numbers
+HALL PASS 21 END628
+HALL PASS 21 near double panels
+HALL PASS 21 face tail stair
+HALL PASS 21 628 landing
+HALL PASS 21/628 6F to 5F landing
+HALL PASS 21/628 6F to 5F flight
+HALL PASS 21/628 6F to 5F turn
+HALL PASS 21/628 6F to 5F reached
+HALL PASS 21/628 5F to 6F landing
+HALL PASS 21/628 5F to 6F flight
+HALL PASS 21/628 5F to 6F turn
+HALL PASS 21/628 5F to 6F reached
+HALL PASS 21 628 top
+HALL PASS 21 return from 628
+HALL PASS 21 pass midline
+HALL PASS 21 before head
+HALL PASS 21 END602
+HALL PASS 21 at 602
+HALL PASS 21 602 stair overlook
+HALL PASS 21 align head
+HALL PASS 21/602 6F to 5F landing
+HALL PASS 21/602 6F to 5F flight
+HALL PASS 21/602 6F to 5F turn
+HALL PASS 21/602 6F to 5F reached
+HALL PASS 21/602 5F to 4F landing
+HALL PASS 21/602 5F to 4F flight
+HALL PASS 21/602 5F to 4F turn
+HALL PASS 21/602 5F to 4F reached
+HALL PASS 21/602 4F to 3F landing
+HALL PASS 21/602 4F to 3F flight
+HALL PASS 21/602 4F to 3F turn
+HALL PASS 21/602 4F to 3F reached
+HALL PASS 21/602 3F to 2F landing
+HALL PASS 21/602 3F to 2F flight
+HALL PASS 21/602 3F to 2F turn
+HALL PASS 21/602 3F to 2F reached
+HALL PASS 21/602 2F to 1F landing
+HALL PASS 21/602 2F to 1F flight
+HALL PASS 21/602 2F to 1F turn
+HALL PASS 21/602 2F to 1F reached
+HALL PASS 21/602 1F to 0F landing
+HALL PASS 21/602 1F to 0F flight
+HALL PASS 21/602 1F to 0F turn
+HALL PASS 21/602 1F to 0F reached
+HALL PASS 21 lower gallery
+HALL PASS 21/602 0F to 1F landing
+HALL PASS 21/602 0F to 1F flight
+HALL PASS 21/602 0F to 1F turn
+HALL PASS 21/602 0F to 1F reached
+HALL PASS 21 link level
+HALL PASS 21-1F-102 approach
+HALL PASS 21-1F-102 clear sightlines to both sill and glass
+HALL PASS 21-1F-102 service bay
+HALL PASS 21-1F-102 at window
+HALL PASS 21-1F-128 approach
+HALL PASS 21-1F-128 clear sightlines to both sill and glass
+HALL PASS 21-1F-128 service bay
+HALL PASS 21-1F-128 at window
+HALL PASS 21 link approach
+HALL PASS 21 connector
+HALL PASS midpoint
+HALL PASS bridge evicts all interiors
+HALL PASS 20 connector
+HALL PASS 20 gallery
+HALL PASS 20_1F_108 approach
+HALL PASS 20_1F_108 independent lock intercept
+HALL PASS 20_1F_108 quarter-turn
+HALL PASS 20_1F_108 bow pull, key back at rest
+HALL PASS 20_1F_108 walk inside
+HALL PASS 20_1F_108 floor supported
+HALL PASS 20_1F_108 full interior
+HALL PASS 20_1F_108 align
+HALL PASS 20_1F_108 leave
+HALL PASS 20 turn
+HALL PASS 20-1F-102 approach
+HALL PASS 20-1F-102 clear sightlines to both sill and glass
+HALL PASS 20-1F-102 service bay
+HALL PASS 20-1F-102 at window
+HALL PASS 20-1F-128 approach
+HALL PASS 20-1F-128 clear sightlines to both sill and glass
+HALL PASS 20-1F-128 service bay
+HALL PASS 20-1F-128 at window
+HALL PASS 20 head
+HALL PASS 20/602 1F to 0F landing
+HALL PASS 20/602 1F to 0F flight
+HALL PASS 20/602 1F to 0F turn
+HALL PASS 20/602 1F to 0F reached
+HALL PASS 20 lower gallery
+HALL PASS 20/602 0F to 1F landing
+HALL PASS 20/602 0F to 1F flight
+HALL PASS 20/602 0F to 1F turn
+HALL PASS 20/602 0F to 1F reached
+HALL PASS 20/602 1F to 2F landing
+HALL PASS 20/602 1F to 2F flight
+HALL PASS 20/602 1F to 2F turn
+HALL PASS 20/602 1F to 2F reached
+HALL PASS 20/602 2F to 3F landing
+HALL PASS 20/602 2F to 3F flight
+HALL PASS 20/602 2F to 3F turn
+HALL PASS 20/602 2F to 3F reached
+HALL PASS 20/602 3F to 4F landing
+HALL PASS 20/602 3F to 4F flight
+HALL PASS 20/602 3F to 4F turn
+HALL PASS 20/602 3F to 4F reached
+HALL PASS 20/602 4F to 5F landing
+HALL PASS 20/602 4F to 5F flight
+HALL PASS 20/602 4F to 5F turn
+HALL PASS 20/602 4F to 5F reached
+HALL PASS 20/602 5F to 6F landing
+HALL PASS 20/602 5F to 6F flight
+HALL PASS 20/602 5F to 6F turn
+HALL PASS 20/602 5F to 6F reached
+HALL PASS 20 gallery top
+HALL PASS 20 toward high numbers
+HALL PASS 20 END628
+HALL PASS 20 near double panels
+HALL PASS 20 face tail stair
+HALL PASS 20 628 landing
+HALL PASS 20/628 6F to 5F landing
+HALL PASS 20/628 6F to 5F flight
+HALL PASS 20/628 6F to 5F turn
+HALL PASS 20/628 6F to 5F reached
+HALL PASS 20/628 5F to 6F landing
+HALL PASS 20/628 5F to 6F flight
+HALL PASS 20/628 5F to 6F turn
+HALL PASS 20/628 5F to 6F reached
+HALL PASS 20 628 top
+HALL PASS 20 return from 628
+HALL PASS 20 pass midline
+HALL PASS 20 before head
+HALL PASS 20 END602
+HALL PASS 20 at 602
+HALL PASS 20 602 stair overlook
+HALL PASS 20 align head
+HALL PASS 20 opposite dorm 606
+HALL PASS 20_6F_606 approach
+HALL PASS 20_6F_606 independent lock intercept
+HALL PASS 20_6F_606 quarter-turn
+HALL PASS 20_6F_606 bow pull, key back at rest
+HALL PASS 20_6F_606 walk inside
+HALL PASS 20_6F_606 floor supported
+HALL PASS 20_6F_606 full interior
+HALL PASS 20/606 desk
+HALL PASS 20/606 journal pickup, entire route without teleport
+HALL PASS all staircase ends and 3 independently opened rooms
+HALL END checks=222 failures=0 pairs=124 mapped=122 extras=2 maxOffsetMm=0.0019 legs=18 entered=3
+
+--- WindowsTests/roomsProbe ---
+ROOMTEST PASS all unique 320 authored bays match Dorm20/Dorm21 source map, excluding bridges
+ROOMTEST PASS spawn in 21/606
+ROOMTEST PASS clear interior swing
+ROOMTEST PASS open 606 from inside
+ROOMTEST PASS 21_6F_606 align
+ROOMTEST PASS 21_6F_606 leave
+ROOMTEST PASS 21_6F_608 approach
+ROOMTEST PASS 21_6F_608 ready before sill
+ROOMTEST PASS 21_6F_608 quarter-turn
+ROOMTEST PASS 21_6F_608 bow pull opens
+ROOMTEST PASS 21_6F_608 cross open sill
+ROOMTEST PASS 21_6F_608 interior
+ROOMTEST PASS 21_6F_608 independent default layout
+ROOMTEST PASS 21_6F_608 align
+ROOMTEST PASS 21_6F_608 leave
+ROOMTEST PASS 606 door approach, leave 608 open
+ROOMTEST PASS 606 stayed open while in 608
+ROOMTEST PASS reenter 606
+ROOMTEST PASS 606 aisle
+ROOMTEST PASS 606 C desk
+ROOMTEST PASS pick red journal in 606
+ROOMTEST PASS carry to entrance
+ROOMTEST PASS 21_6F_606 align
+ROOMTEST PASS 21_6F_606 leave
+ROOMTEST PASS carry to 608
+ROOMTEST PASS continuous grip in gallery
+ROOMTEST PASS carry across 608 sill
+ROOMTEST PASS carry to 608 aisle
+ROOMTEST PASS carry inside 608
+ROOMTEST PASS single journal held throughout 606 to 608
+ROOMTEST PASS 608 has native journal and placed 606 journal (12.631, 20.400, 5.438)
+ROOMTEST PASS 608 door while journal remains
+ROOMTEST PASS 21_6F_608 align
+ROOMTEST PASS 21_6F_608 leave
+ROOMTEST PASS corridor center
+ROOMTEST PASS opposite side 603
+ROOMTEST PASS 21_6F_603 approach
+ROOMTEST PASS 21_6F_603 ready before sill
+ROOMTEST PASS 21_6F_603 quarter-turn
+ROOMTEST PASS 21_6F_603 bow pull opens
+ROOMTEST PASS 21_6F_603 cross open sill
+ROOMTEST PASS 21_6F_603 interior
+ROOMTEST PASS 21_6F_603 independent default layout
+ROOMTEST PASS 603 switch position
+ROOMTEST PASS 603 opposite-side room light off
+ROOMTEST PASS 603 dispenser position
+ROOMTEST PASS 603 cold tap flowing
+ROOMTEST PASS 603 aisle
+ROOMTEST PASS 603 opposite-side C desk
+ROOMTEST PASS 603 mirrored drawer moves toward aisle 0.405
+ROOMTEST PASS 603 walk back
+ROOMTEST PASS 21_6F_603 align
+ROOMTEST PASS 21_6F_603 leave
+ROOMTEST PASS independent corridor stations 320/320 entered
+ROOMTEST PASS bounded previews and active props max=5/23
+ROOMTEST PASS one player, one interaction rig, one camera after sweep
+ROOMTEST PASS far in Commons: no active suite, preview, or loose prop
+ROOMTEST PASS all 320 exterior shells restored in Commons
+ROOMTEST PASS 603 open drawer restored after sweep
+ROOMTEST PASS 603 lighting and cold tap restored
+ROOMTEST PASS 20/603 lighting and tap independent
+ROOMTEST PASS other building 603 independent, drawer closed
+ROOMTEST PASS distant transfer released
+ROOMTEST PASS 606 no duplicate on desk upon return
+ROOMTEST PASS both independent 608 books after long eviction
+ROOMTEST PASS re-grab migrated journal after full sweep
+ROOMTEST END checks=66 failures=0 anchors=320 entered=320 minPreview=0 maxPreview=5 peakActiveBodies=23
+
+--- vr ---
+SUITEVR PASS both skins body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS spawn at 606 body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS no solid torso body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS skin wall clearances L=0.0042 R=0.0042 body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.764)/(16.690, 21.780, 2.764)
+SUITEVR PASS closed fists L=0.0044 R=0.0044 body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.764)/(16.690, 21.780, 2.764)
+SUITEVR PASS passes wall without capsule body=(16.880, 20.400, 2.520) hands=(17.070, 21.780, 2.173)/(16.690, 21.780, 2.764)
+SUITEVR PASS walk (16.88, 20.40, 3.36) body=(16.880, 20.400, 3.407) hands=(17.070, 21.780, 2.967)/(16.690, 21.780, 2.967)
+SUITEVR PASS analog fast=0.560 slow=0.262 body=(16.880, 20.400, 3.704) hands=(17.070, 21.780, 3.264)/(16.690, 21.780, 3.264)
+SUITEVR PASS walk (16.88, 20.40, 3.36) body=(16.880, 20.400, 3.331) hands=(17.070, 21.780, 2.891)/(16.690, 21.780, 2.891)
+SUITEVR PASS walk (17.15, 20.40, 2.83) body=(17.168, 20.400, 2.797) hands=(17.358, 21.780, 2.357)/(16.978, 21.780, 2.357)
+SUITEVR PASS unlock body=(17.168, 20.400, 2.797) hands=(17.358, 21.780, 2.357)/(16.748, 21.343, 2.306)
+SUITEVR PASS pull into room body=(17.168, 20.400, 2.797) hands=(17.358, 21.780, 2.357)/(15.972, 21.343, 3.068)
+SUITEVR PASS walk (16.81, 20.40, 3.59) body=(16.803, 20.400, 3.605) hands=(16.993, 21.550, 3.165)/(16.613, 21.550, 3.165)
+SUITEVR PASS walk (16.33, 20.40, 3.59) body=(16.290, 20.400, 3.589) hands=(16.480, 21.550, 3.149)/(16.100, 21.550, 3.149)
+SUITEVR PASS walk (16.33, 20.40, 0.76) body=(16.330, 20.400, 0.742) hands=(16.520, 21.550, 0.302)/(16.140, 21.550, 0.302)
+SUITEVR PASS enter sixth-floor gallery body=(16.330, 20.400, 0.742) hands=(16.520, 21.550, 0.302)/(16.140, 21.550, 0.302)
+SUITEVR PASS walk (16.37, 20.40, 2.04) body=(16.366, 20.400, 2.049) hands=(16.556, 21.550, 1.609)/(16.176, 21.550, 1.609)
+SUITEVR PASS close with outside pull, key follows: 0 body=(16.366, 20.400, 1.683) hands=(16.556, 21.550, 1.243)/(16.725, 21.448, 2.018)
+SUITEVR PASS walk (16.68, 20.40, 1.57) body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.526, 21.550, 1.112)
+SUITEVR PASS counterclockwise does not unlock body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 2.024)
+SUITEVR PASS partial rotation 69 body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 2.024)
+SUITEVR PASS partial rotation springs back body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 2.024)
+SUITEVR PASS tracking loss releases a partial turn body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 2.024)
+SUITEVR PASS physical extraction to right hand (16.748, 21.343, 1.986) body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.849)
+SUITEVR PASS right pinch error=0.0000 axis=1.000 gap=0.0222 body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.849)
+SUITEVR PASS released index still carrying body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.849)
+SUITEVR PASS release key on landing body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.849)
+SUITEVR PASS index-only pickup from floor body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.745)
+SUITEVR PASS floor pickup pinch error=0.0000 axis=1.000 gap=0.0222 body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.745)
+SUITEVR PASS grip takes ownership from index body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.745)
+SUITEVR PASS two normal key contacts body=(16.716, 20.400, 1.552) hands=(16.718, 21.306, 1.725)/(16.748, 21.343, 1.745)
+SUITEVR PASS right to left handoff body=(16.716, 20.400, 1.552) hands=(16.718, 21.306, 1.725)/(16.748, 21.343, 1.745)
+SUITEVR PASS left pinch error=0.0000 axis=1.000 gap=0.0222 body=(16.716, 20.400, 1.552) hands=(16.718, 21.306, 1.725)/(16.476, 21.530, 1.212)
+SUITEVR PASS left hand releases blade into socket body=(16.716, 20.400, 1.552) hands=(16.748, 21.343, 1.967)/(16.476, 21.530, 1.212)
+SUITEVR PASS clockwise 90 from left wrist opens the door: 90 / 9.99997 body=(16.716, 20.400, 1.552) hands=(16.748, 21.343, 2.024)/(16.526, 21.550, 1.112)
+SUITEVR PASS barrel springs back without reclosing body=(16.716, 20.400, 1.552) hands=(16.748, 21.343, 2.024)/(16.526, 21.550, 1.112)
+SUITEVR PASS walk (16.34, 20.40, 1.83) body=(16.303, 20.400, 1.857) hands=(16.493, 21.550, 1.417)/(16.113, 21.550, 1.417)
+SUITEVR PASS push by fixed pull: 87.00001 body=(16.303, 20.400, 1.857) hands=(16.493, 21.550, 1.417)/(16.003, 21.448, 3.047)
+SUITEVR PASS walk (16.33, 20.40, 3.46) body=(16.331, 20.400, 3.490) hands=(16.521, 21.550, 3.050)/(16.141, 21.550, 3.050)
+SUITEVR PASS walk (16.33, 20.40, 1.19) body=(16.330, 20.400, 1.157) hands=(16.520, 21.550, 0.717)/(16.140, 21.550, 0.717)
+SUITEVR PASS walk (12.13, 20.40, 1.19) body=(12.083, 20.400, 1.190) hands=(12.273, 21.550, 0.750)/(11.893, 21.550, 0.750)
+SUITEVR PASS walk (12.48, 20.40, 1.57) body=(12.491, 20.400, 1.575) hands=(12.681, 21.550, 1.135)/(12.301, 21.550, 1.135)
+SUITEVR PASS neighbor 608 independently locked body=(12.491, 20.400, 1.575) hands=(12.681, 21.550, 1.135)/(12.301, 21.550, 1.135)
+SUITEVR PASS same hands and camera; no duplicate rig body=(12.491, 20.400, 1.575) hands=(12.681, 21.550, 1.135)/(12.301, 21.550, 1.135)
+SUITEVR PASS 608 left wrist opens the door: 90 / 9.99997 body=(12.491, 20.400, 1.575) hands=(12.548, 21.343, 2.024)/(12.301, 21.550, 1.135)
+SUITEVR PASS walk (12.14, 20.40, 1.83) body=(12.113, 20.400, 1.850) hands=(12.303, 21.550, 1.410)/(11.923, 21.550, 1.410)
+SUITEVR PASS 608 right hand pushes the leaf: 86.99998 body=(12.113, 20.400, 1.850) hands=(12.303, 21.550, 1.410)/(11.803, 21.448, 3.047)
+SUITEVR PASS walk (12.13, 20.40, 3.46) body=(12.130, 20.400, 3.483) hands=(12.320, 21.550, 3.043)/(11.940, 21.550, 3.043)
+SUITEVR PASS 608 interior physics active on entry body=(12.130, 20.400, 3.483) hands=(12.320, 21.550, 3.043)/(11.940, 21.550, 3.043)
+SUITEVR PASS walk (12.13, 20.40, 1.19) body=(12.130, 20.400, 1.149) hands=(12.320, 21.550, 0.709)/(11.940, 21.550, 0.709)
+SUITEVR PASS walk (16.33, 20.40, 1.19) body=(16.376, 20.400, 1.190) hands=(16.566, 21.550, 0.750)/(16.186, 21.550, 0.750)
+SUITEVR PASS walk (16.33, 20.40, 3.46) body=(16.330, 20.400, 3.477) hands=(16.520, 21.550, 3.037)/(16.140, 21.550, 3.037)
+SUITEVR PASS 606 retained its own open door and seated key body=(16.330, 20.400, 3.477) hands=(16.520, 21.550, 3.037)/(16.140, 21.550, 3.037)
+SUITEVR PASS stairs 16.33 20.4 0.3 body=(16.330, 20.400, 0.257) hands=(16.520, 21.550, -0.183)/(16.140, 21.550, -0.183)
+SUITEVR PASS stairs 23.48 20.4 0.3 body=(23.516, 20.400, 0.300) hands=(23.706, 21.550, -0.140)/(23.326, 21.550, -0.140)
+SUITEVR PASS stairs 23.48 20.4 -5 body=(23.480, 20.400, -5.020) hands=(23.670, 21.550, -5.460)/(23.290, 21.550, -5.460)
+SUITEVR PASS stairs 29.26 18.7 -5 body=(29.267, 18.700, -5.000) hands=(29.457, 19.850, -5.440)/(29.077, 19.850, -5.440)
+SUITEVR PASS stairs 29.26 18.7 -7 body=(29.260, 18.700, -7.007) hands=(29.450, 19.850, -7.447)/(29.070, 19.850, -7.447)
+SUITEVR PASS stairs 23.48 17 -7 body=(23.473, 17.000, -7.000) hands=(23.663, 18.150, -7.440)/(23.283, 18.150, -7.440)
+SUITEVR PASS stairs 29.26 18.7 -7 body=(29.307, 18.700, -7.000) hands=(29.497, 19.850, -7.440)/(29.117, 19.850, -7.440)
+SUITEVR PASS stairs 29.26 18.7 -5 body=(29.260, 18.700, -4.994) hands=(29.450, 19.850, -5.434)/(29.070, 19.850, -5.434)
+SUITEVR PASS stairs 23.48 20.4 -5 body=(23.473, 20.400, -5.000) hands=(23.663, 21.550, -5.440)/(23.283, 21.550, -5.440)
+SUITEVR END failures=0
+
+--- ZipTest/suiteCheck ---
+SUITE PASS one key starts in barrel
+SUITE PASS spawn
+SUITE PASS approach (16.361, 20.400, 3.322)
+SUITE PASS closed leaf blocks (16.335, 20.400, 2.468)
+SUITE PASS stand clear (16.841, 20.400, 3.422)
+SUITE PASS unlock Turn
+SUITE PASS outside does not spin with thumbturn
+SUITE PASS open from inside 88
+SUITE PASS line up (16.356, 20.400, 3.069)
+SUITE PASS walk into gallery (16.330, 20.400, 1.629)
+SUITE PASS close from gallery 0
+SUITE PASS back away (16.330, 20.400, 0.149)
+SUITE PASS head stairs (23.448, 20.400, 0.001)
+SUITE PASS landing (23.480, 20.400, -3.119)
+SUITE PASS turn (23.480, 20.400, -4.959)
+SUITE PASS half landing (29.240, 18.700, -5.000)
+SUITE PASS return flight (29.260, 18.700, -6.960)
+SUITE PASS down to 5F (23.500, 17.000, -7.000)
+SUITE PASS climb (29.220, 18.700, -7.000)
+SUITE PASS half turn (29.259, 18.700, -5.040)
+SUITE PASS back on 6F (23.499, 20.400, -5.000)
+SUITE PASS back in gallery (23.480, 20.400, 0.200)
+SUITE PASS find 606 (16.440, 20.400, 0.220)
+SUITE PASS outside handle (16.460, 20.400, 1.180)
+SUITE PASS docked key followed moving leaf
+SUITE PASS pull alone cannot open a locked door
+SUITE PASS reverse turn blocked
+SUITE PASS key springs home in its barrel
+SUITE PASS 89 degrees still closed: 89
+SUITE PASS key springs home in its barrel
+SUITE PASS extract directly into a normal grip
+SUITE PASS ordinary free rotation
+SUITE PASS ordinary free motion
+SUITE PASS drop and settle on corridor floor: (16.290, 20.412, 1.680)
+SUITE PASS no key, no entry
+SUITE PASS regrab same key from floor
+SUITE PASS throw key at floor, no tunnelling: (16.188, 20.402, 1.864)
+SUITE PASS recover after F throw
+SUITE PASS off-target secondary click cannot dock
+SUITE PASS reinsert without unlocking
+SUITE PASS clockwise 90 stop from hallway
+SUITE PASS latch opens at full turn: 9.99997
+SUITE PASS key springs home in its barrel
+SUITE PASS spring does not close leaf
+SUITE PASS close by the silver pull
+SUITE PASS closed door catches again
+SUITE PASS clockwise 90 stop from hallway
+SUITE PASS latch opens at full turn: 9.99997
+SUITE PASS key springs home in its barrel
+SUITE PASS spring does not close leaf
+SUITE PASS open from gallery 88
+SUITE PASS back through 606 (16.333, 20.400, 3.055)
+SUITE PASS inside (16.795, 20.400, 3.554)
+SUITE PASS C desk (16.840, 20.400, 6.834)
+SUITE PASS C drawer
+SUITE PASS balcony (16.840, 20.400, 8.954)
+SUITE PASS return from balcony (16.801, 20.400, 7.074)
+SUITE END checks=57 failures=0
+
+--- RestorePico / clean source verification / Win64 ---
+CORRIDOR VERIFIED 320 addresses; one rig and paired spawns; renderer dependencies resolved
+CORRIDOR BUILD Succeeded errors=0 bytes=319497617
+PASS suiteCheck exit=0 completed=True SUITE END checks=57 failures=0
+PASS stateProbe exit=0 completed=True STATE END checks=23 failures=0
+PASS furnitureCheck exit=0 completed=True FIXTURE END checks=81 failures=0
+PASS corridorProbe exit=0 completed=True HALL END checks=222 failures=0 pairs=124 mapped=122 extras=2 maxOffsetMm=0.0019 legs=18 entered=3
+PASS roomsProbe exit=0 completed=True ROOMTEST END checks=66 failures=0 anchors=320 entered=320 minPreview=0 maxPreview=5 peakActiveBodies=23

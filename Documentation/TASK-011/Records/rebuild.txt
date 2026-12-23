@@ -1,0 +1,31 @@
+CAMPUS BAKED
+CAMPUS nodes=3483 meshes=354 renderers=354 materials=19 triangles=83046 boxes=3040 ramps=50 rays=8546 failures=0
+VIEW 01_Campus frustumObjects=354 frustumTris=83046 renderReadbackMs=76.23
+VIEW 02_Court frustumObjects=354 frustumTris=83046 renderReadbackMs=35.24
+VIEW 03_Entry frustumObjects=350 frustumTris=81514 renderReadbackMs=28.37
+VIEW 04_Room frustumObjects=266 frustumTris=21958 renderReadbackMs=23.39
+VIEW 05_Spawn frustumObjects=136 frustumTris=63626 renderReadbackMs=24.95
+VIEW 06_Door frustumObjects=301 frustumTris=34642 renderReadbackMs=17.10
+VIEW 07_Gallery frustumObjects=74 frustumTris=55166 renderReadbackMs=5.73
+VIEW 08_Window frustumObjects=11 frustumTris=18118 renderReadbackMs=5.58
+VIEW 09_Stair frustumObjects=56 frustumTris=64478 renderReadbackMs=6.16
+VIEW 10_Flights frustumObjects=117 frustumTris=35704 renderReadbackMs=6.17
+VIEW 11_Landing frustumObjects=60 frustumTris=65248 renderReadbackMs=5.93
+VIEW 12_Link frustumObjects=49 frustumTris=59616 renderReadbackMs=6.36
+VIEW 13_Bridge frustumObjects=32 frustumTris=42242 renderReadbackMs=5.87
+VIEW 14_Void frustumObjects=17 frustumTris=26506 renderReadbackMs=5.88
+VIEW 15_North frustumObjects=343 frustumTris=77680 renderReadbackMs=6.62
+VIEW 16_South frustumObjects=56 frustumTris=60116 renderReadbackMs=6.62
+VIEW 17_Desk frustumObjects=340 frustumTris=76014 renderReadbackMs=7.00
+VIEW 18_Lobby frustumObjects=348 frustumTris=80430 renderReadbackMs=6.27
+VIEW 19_Exit frustumObjects=14 frustumTris=20582 renderReadbackMs=5.93
+VIEW 20_Finish frustumObjects=1 frustumTris=5858 renderReadbackMs=5.66
+VIEW 21_Base frustumObjects=48 frustumTris=53896 renderReadbackMs=5.93
+VIEW 22_West frustumObjects=202 frustumTris=74358 renderReadbackMs=6.27
+VIEW 23_Balcony frustumObjects=16 frustumTris=16378 renderReadbackMs=5.68
+CAMPUS SHOTS DONE
+Shader warning in 'o_com_shader_code': floating point division by zero at 4U/Shader/o_com_shader_code.shader(72) (on d3d11)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(91) (on d3d11)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(175) (on d3d11)
+CAMPUS BUILD Succeeded errors=0 bytes=272516821
+Call to StopSubsystems without an initialized manager.Please make sure wait for initialization to complete before calling this API.

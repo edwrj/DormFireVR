@@ -1,0 +1,163 @@
+WET source verified assets=224 scene=Assets/DormFire/Scenes/DormBuilding_Corridor.unity
+WET 14 suites floor and capsule samples PASS 8029
+WET Android 320 rooms, 14 suites, 56 sections and maps verified
+DFVR hand L joints=26
+DFVR hand R joints=26
+CORRIDOR APK Succeeded errors=0 warnings=9 bytes=684635527
+CORRIDOR BUILD Succeeded errors=0 bytes=331269157
+PASS suiteCheck exit=0 completed=True SUITE END checks=60 failures=0
+PASS stateProbe exit=0 completed=True STATE END checks=23 failures=0
+PASS furnitureCheck exit=0 completed=True FIXTURE END checks=81 failures=0
+PASS corridorProbe exit=0 completed=True HALL END checks=264 failures=0 pairs=124 mapped=122 extras=2 maxOffsetMm=0.0019 legs=18 entered=3
+PASS roomsProbe exit=0 completed=True ROOMTEST END checks=66 failures=0 anchors=320 entered=320 minPreview=0 maxPreview=5 peakActiveBodies=23
+HALL PASS 21 wet hall approach
+HALL PASS 21 wet opposite 624
+HALL PASS 21 wet entry
+HALL PASS 21 wet washers
+HALL PASS 21 wet rear counter
+HALL PASS 21 wet between taps
+HALL PASS 21 wet to changing area
+HALL PASS 21 wet lockers
+HALL PASS 21 wet first curtain
+HALL PASS 21 wet inside shower
+HALL PASS 21 wet out of shower
+HALL PASS 21 wet bath window
+HALL PASS 21 wet between curtains
+HALL PASS 21 wet return past lockers
+HALL PASS 21 wet return to laundry
+HALL PASS 21 wet to restroom
+HALL PASS 21 wet stall 1
+HALL PASS 21 wet restroom window
+HALL PASS 21 wet return past urinals
+HALL PASS 21 wet exit restroom
+HALL PASS 21 wet back to corridor
+HALL PASS 20 wet hall approach
+HALL PASS 20 wet opposite 624
+HALL PASS 20 wet entry
+HALL PASS 20 wet washers
+HALL PASS 20 wet rear counter
+HALL PASS 20 wet between taps
+HALL PASS 20 wet to changing area
+HALL PASS 20 wet lockers
+HALL PASS 20 wet first curtain
+HALL PASS 20 wet inside shower
+HALL PASS 20 wet out of shower
+HALL PASS 20 wet bath window
+HALL PASS 20 wet between curtains
+HALL PASS 20 wet return past lockers
+HALL PASS 20 wet return to laundry
+HALL PASS 20 wet to restroom
+HALL PASS 20 wet stall 1
+HALL PASS 20 wet restroom window
+HALL PASS 20 wet return past urinals
+HALL PASS 20 wet exit restroom
+HALL PASS 20 wet back to corridor
+SUITEVR PASS both skins body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS spawn at 606 body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS no solid torso body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS exterior shells culled inside 309 body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS B opens balanced profile body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS high enables real reflection body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS mirror culled while facing away body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS mirror restores on turn body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS smooth disables contact loop and reflection body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS custom reflection body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS counter outside menu body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS B saves without snap or walking body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS skin wall clearances L=0.0042 R=0.0042 body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.764)/(16.690, 21.780, 2.764)
+SUITEVR PASS closed fists L=0.0044 R=0.0044 body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.764)/(16.690, 21.780, 2.764)
+SUITEVR PASS passes wall without capsule body=(16.880, 20.400, 2.520) hands=(17.070, 21.780, 2.173)/(16.690, 21.780, 2.764)
+SUITEVR PASS walk (16.88, 20.40, 3.36) body=(16.880, 20.400, 3.407) hands=(17.070, 21.780, 2.967)/(16.690, 21.780, 2.967)
+SUITEVR PASS analog fast=0.560 slow=0.262 body=(16.880, 20.400, 3.704) hands=(17.070, 21.780, 3.264)/(16.690, 21.780, 3.264)
+SUITEVR PASS walk (16.88, 20.40, 3.36) body=(16.880, 20.400, 3.331) hands=(17.070, 21.780, 2.891)/(16.690, 21.780, 2.891)
+SUITEVR PASS walk (17.15, 20.40, 2.83) body=(17.168, 20.400, 2.797) hands=(17.358, 21.780, 2.357)/(16.978, 21.780, 2.357)
+SUITEVR PASS unlock body=(17.168, 20.400, 2.797) hands=(17.358, 21.780, 2.357)/(16.748, 21.343, 2.306)
+SUITEVR PASS pull into room body=(17.168, 20.400, 2.797) hands=(17.358, 21.780, 2.357)/(15.972, 21.343, 3.068)
+SUITEVR PASS walk (16.81, 20.40, 3.59) body=(16.803, 20.400, 3.605) hands=(16.993, 21.550, 3.165)/(16.613, 21.550, 3.165)
+SUITEVR PASS walk (16.33, 20.40, 3.59) body=(16.290, 20.400, 3.589) hands=(16.480, 21.550, 3.149)/(16.100, 21.550, 3.149)
+SUITEVR PASS walk (16.33, 20.40, 0.76) body=(16.330, 20.400, 0.742) hands=(16.520, 21.550, 0.302)/(16.140, 21.550, 0.302)
+SUITEVR PASS enter sixth-floor gallery body=(16.330, 20.400, 0.742) hands=(16.520, 21.550, 0.302)/(16.140, 21.550, 0.302)
+SUITEVR PASS walk (16.37, 20.40, 2.04) body=(16.366, 20.400, 2.049) hands=(16.556, 21.550, 1.609)/(16.176, 21.550, 1.609)
+SUITEVR PASS close with outside pull, key follows: 0 body=(16.366, 20.400, 1.683) hands=(16.556, 21.550, 1.243)/(16.725, 21.448, 2.018)
+SUITEVR PASS walk (16.68, 20.40, 1.57) body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.526, 21.550, 1.112)
+SUITEVR PASS counterclockwise does not unlock body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 2.024)
+SUITEVR PASS partial rotation 69 body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 2.024)
+SUITEVR PASS partial rotation springs back body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 2.024)
+SUITEVR PASS tracking loss releases a partial turn body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 2.024)
+SUITEVR PASS physical extraction to right hand (16.748, 21.343, 1.986) body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.849)
+SUITEVR PASS right pinch error=0.0000 axis=1.000 gap=0.0222 body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.849)
+SUITEVR PASS released index still carrying body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.849)
+SUITEVR PASS release key on landing body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.849)
+SUITEVR PASS index-only pickup from floor body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.745)
+SUITEVR PASS floor pickup pinch error=0.0000 axis=1.000 gap=0.0222 body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.745)
+SUITEVR PASS grip takes ownership from index body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.745)
+SUITEVR PASS two normal key contacts body=(16.716, 20.400, 1.552) hands=(16.718, 21.306, 1.725)/(16.748, 21.343, 1.745)
+SUITEVR PASS right to left handoff body=(16.716, 20.400, 1.552) hands=(16.718, 21.306, 1.725)/(16.748, 21.343, 1.745)
+SUITEVR PASS left pinch error=0.0000 axis=1.000 gap=0.0222 body=(16.716, 20.400, 1.552) hands=(16.718, 21.306, 1.725)/(16.476, 21.530, 1.212)
+SUITEVR PASS left hand releases blade into socket body=(16.716, 20.400, 1.552) hands=(16.748, 21.343, 1.967)/(16.476, 21.530, 1.212)
+SUITEVR PASS clockwise 90 from left wrist opens the door: 90 / 9.99997 body=(16.716, 20.400, 1.552) hands=(16.748, 21.343, 2.024)/(16.526, 21.550, 1.112)
+SUITEVR PASS barrel springs back without reclosing body=(16.716, 20.400, 1.552) hands=(16.748, 21.343, 2.024)/(16.526, 21.550, 1.112)
+SUITEVR PASS walk (16.34, 20.40, 1.83) body=(16.303, 20.400, 1.857) hands=(16.493, 21.550, 1.417)/(16.113, 21.550, 1.417)
+SUITEVR PASS push by fixed pull: 87.00001 body=(16.303, 20.400, 1.857) hands=(16.493, 21.550, 1.417)/(16.003, 21.448, 3.047)
+SUITEVR PASS walk (16.33, 20.40, 3.46) body=(16.331, 20.400, 3.490) hands=(16.521, 21.550, 3.050)/(16.141, 21.550, 3.050)
+SUITEVR PASS walk (16.33, 20.40, 1.19) body=(16.330, 20.400, 1.157) hands=(16.520, 21.550, 0.717)/(16.140, 21.550, 0.717)
+SUITEVR PASS exterior shells restored outside body=(16.330, 20.400, 1.157) hands=(16.520, 21.550, 0.717)/(16.140, 21.550, 0.717)
+SUITEVR PASS walk (12.13, 20.40, 1.19) body=(12.083, 20.400, 1.190) hands=(12.273, 21.550, 0.750)/(11.893, 21.550, 0.750)
+SUITEVR PASS walk (12.48, 20.40, 1.57) body=(12.491, 20.400, 1.575) hands=(12.681, 21.550, 1.135)/(12.301, 21.550, 1.135)
+SUITEVR PASS neighbor 608 independently locked body=(12.491, 20.400, 1.575) hands=(12.681, 21.550, 1.135)/(12.301, 21.550, 1.135)
+SUITEVR PASS same hands and camera; no duplicate rig body=(12.491, 20.400, 1.575) hands=(12.681, 21.550, 1.135)/(12.301, 21.550, 1.135)
+SUITEVR PASS 608 left wrist opens the door: 90 / 9.99997 body=(12.491, 20.400, 1.575) hands=(12.548, 21.343, 2.024)/(12.301, 21.550, 1.135)
+SUITEVR PASS walk (12.14, 20.40, 1.83) body=(12.113, 20.400, 1.850) hands=(12.303, 21.550, 1.410)/(11.923, 21.550, 1.410)
+SUITEVR PASS 608 right hand pushes the leaf: 86.99998 body=(12.113, 20.400, 1.850) hands=(12.303, 21.550, 1.410)/(11.803, 21.448, 3.047)
+SUITEVR PASS walk (12.13, 20.40, 3.46) body=(12.130, 20.400, 3.483) hands=(12.320, 21.550, 3.043)/(11.940, 21.550, 3.043)
+SUITEVR PASS 608 interior physics active on entry body=(12.130, 20.400, 3.483) hands=(12.320, 21.550, 3.043)/(11.940, 21.550, 3.043)
+SUITEVR PASS walk (12.13, 20.40, 1.19) body=(12.130, 20.400, 1.149) hands=(12.320, 21.550, 0.709)/(11.940, 21.550, 0.709)
+SUITEVR PASS walk (16.33, 20.40, 1.19) body=(16.376, 20.400, 1.190) hands=(16.566, 21.550, 0.750)/(16.186, 21.550, 0.750)
+SUITEVR PASS walk (16.33, 20.40, 3.46) body=(16.330, 20.400, 3.477) hands=(16.520, 21.550, 3.037)/(16.140, 21.550, 3.037)
+SUITEVR PASS 606 retained its own open door and seated key body=(16.330, 20.400, 3.477) hands=(16.520, 21.550, 3.037)/(16.140, 21.550, 3.037)
+SUITEVR PASS waypoint 16.33 20.4 0.3 body=(16.330, 20.400, 0.257) hands=(16.520, 21.550, -0.183)/(16.140, 21.550, -0.183)
+SUITEVR PASS photo wet rooms present opposite 624 body=(16.330, 20.400, 0.257) hands=(16.520, 21.550, -0.183)/(16.140, 21.550, -0.183)
+SUITEVR PASS waypoint 12.13 20.4 0.3 body=(12.084, 20.400, 0.300) hands=(12.274, 21.550, -0.140)/(11.894, 21.550, -0.140)
+SUITEVR PASS waypoint 7.93 20.4 0.3 body=(7.884, 20.400, 0.300) hands=(8.074, 21.550, -0.140)/(7.694, 21.550, -0.140)
+SUITEVR PASS waypoint 3.73 20.4 0.3 body=(3.684, 20.400, 0.300) hands=(3.874, 21.550, -0.140)/(3.494, 21.550, -0.140)
+SUITEVR PASS waypoint -0.4699993 20.4 0.3 body=(-0.516, 20.400, 0.300) hands=(-0.326, 21.550, -0.140)/(-0.706, 21.550, -0.140)
+SUITEVR PASS waypoint -4.669999 20.4 0.3 body=(-4.716, 20.400, 0.300) hands=(-4.526, 21.550, -0.140)/(-4.906, 21.550, -0.140)
+SUITEVR PASS waypoint -8.869999 20.4 0.3 body=(-8.916, 20.400, 0.300) hands=(-8.726, 21.550, -0.140)/(-9.106, 21.550, -0.140)
+SUITEVR PASS waypoint -13.07 20.4 0.3 body=(-13.117, 20.400, 0.300) hands=(-12.927, 21.550, -0.140)/(-13.307, 21.550, -0.140)
+SUITEVR PASS waypoint -17.27 20.4 0.3 body=(-17.317, 20.400, 0.300) hands=(-17.127, 21.550, -0.140)/(-17.507, 21.550, -0.140)
+SUITEVR PASS waypoint -22.08 20.4 0.3 body=(-22.123, 20.400, 0.300) hands=(-21.933, 21.550, -0.140)/(-22.313, 21.550, -0.140)
+SUITEVR PASS waypoint -22.08 20.4 -2.9 body=(-22.080, 20.400, -2.920) hands=(-21.890, 21.550, -3.360)/(-22.270, 21.550, -3.360)
+SUITEVR PASS waypoint -21.29 20.4 -2.9 body=(-21.240, 20.400, -2.899) hands=(-21.050, 21.550, -3.339)/(-21.430, 21.550, -3.339)
+SUITEVR PASS waypoint -21.29 20.4 -7.77 body=(-21.290, 20.400, -7.798) hands=(-21.100, 21.550, -8.238)/(-21.480, 21.550, -8.238)
+SUITEVR PASS waypoint -21.29 20.4 -2.91 body=(-21.290, 20.400, -2.899) hands=(-21.100, 21.550, -3.339)/(-21.480, 21.550, -3.339)
+SUITEVR PASS waypoint -17.6 20.4 -2.91 body=(-17.557, 20.400, -2.910) hands=(-17.367, 21.550, -3.350)/(-17.747, 21.550, -3.350)
+SUITEVR PASS waypoint -17.6 20.4 -3.96 body=(-17.601, 20.400, -3.983) hands=(-17.411, 21.550, -4.423)/(-17.791, 21.550, -4.423)
+SUITEVR PASS waypoint -16.36 20.4 -3.96 body=(-16.341, 20.400, -3.960) hands=(-16.151, 21.550, -4.400)/(-16.531, 21.550, -4.400)
+SUITEVR PASS waypoint -17.6 20.4 -3.96 body=(-17.648, 20.400, -3.960) hands=(-17.458, 21.550, -4.400)/(-17.838, 21.550, -4.400)
+SUITEVR PASS waypoint -17.6 20.4 -8.35 body=(-17.600, 20.400, -8.393) hands=(-17.410, 21.550, -8.833)/(-17.790, 21.550, -8.833)
+SUITEVR PASS waypoint -17.6 20.4 -2.91 body=(-17.600, 20.400, -2.886) hands=(-17.410, 21.550, -3.326)/(-17.790, 21.550, -3.326)
+SUITEVR PASS waypoint -21.29 20.4 -2.91 body=(-21.333, 20.400, -2.910) hands=(-21.143, 21.550, -3.350)/(-21.523, 21.550, -3.350)
+SUITEVR PASS waypoint -22.08 20.4 -2.56 body=(-22.094, 20.400, -2.554) hands=(-21.904, 21.550, -2.994)/(-22.284, 21.550, -2.994)
+SUITEVR PASS waypoint -24.59 20.4 -2.56 body=(-24.614, 20.400, -2.560) hands=(-24.424, 21.550, -3.000)/(-24.804, 21.550, -3.000)
+SUITEVR PASS waypoint -24.59 20.4 -8.32 body=(-24.590, 20.400, -8.347) hands=(-24.400, 21.550, -8.787)/(-24.780, 21.550, -8.787)
+SUITEVR PASS waypoint -24.59 20.4 -2.56 body=(-24.590, 20.400, -2.513) hands=(-24.400, 21.550, -2.953)/(-24.780, 21.550, -2.953)
+SUITEVR PASS waypoint -22.08 20.4 -2.56 body=(-22.070, 20.400, -2.560) hands=(-21.880, 21.550, -3.000)/(-22.260, 21.550, -3.000)
+SUITEVR PASS waypoint -22.08 20.4 0.3 body=(-22.080, 20.400, 0.333) hands=(-21.890, 21.550, -0.107)/(-22.270, 21.550, -0.107)
+SUITEVR PASS waypoint -17.27 20.4 0.3 body=(-17.227, 20.400, 0.300) hands=(-17.037, 21.550, -0.140)/(-17.417, 21.550, -0.140)
+SUITEVR PASS waypoint -13.07 20.4 0.3 body=(-13.027, 20.400, 0.300) hands=(-12.837, 21.550, -0.140)/(-13.217, 21.550, -0.140)
+SUITEVR PASS waypoint -8.869999 20.4 0.3 body=(-8.827, 20.400, 0.300) hands=(-8.637, 21.550, -0.140)/(-9.017, 21.550, -0.140)
+SUITEVR PASS waypoint -4.669999 20.4 0.3 body=(-4.627, 20.400, 0.300) hands=(-4.437, 21.550, -0.140)/(-4.817, 21.550, -0.140)
+SUITEVR PASS waypoint -0.4699993 20.4 0.3 body=(-0.427, 20.400, 0.300) hands=(-0.237, 21.550, -0.140)/(-0.617, 21.550, -0.140)
+SUITEVR PASS waypoint 3.73 20.4 0.3 body=(3.773, 20.400, 0.300) hands=(3.963, 21.550, -0.140)/(3.583, 21.550, -0.140)
+SUITEVR PASS waypoint 7.93 20.4 0.3 body=(7.973, 20.400, 0.300) hands=(8.163, 21.550, -0.140)/(7.783, 21.550, -0.140)
+SUITEVR PASS waypoint 12.13 20.4 0.3 body=(12.173, 20.400, 0.300) hands=(12.363, 21.550, -0.140)/(11.983, 21.550, -0.140)
+SUITEVR PASS waypoint 16.33 20.4 0.3 body=(16.373, 20.400, 0.300) hands=(16.563, 21.550, -0.140)/(16.183, 21.550, -0.140)
+SUITEVR PASS waypoint 23.48 20.4 0.3 body=(23.513, 20.400, 0.300) hands=(23.703, 21.550, -0.140)/(23.323, 21.550, -0.140)
+SUITEVR PASS waypoint 23.48 20.4 -5 body=(23.480, 20.400, -5.020) hands=(23.670, 21.550, -5.460)/(23.290, 21.550, -5.460)
+SUITEVR PASS waypoint 29.26 18.7 -5 body=(29.267, 18.700, -5.000) hands=(29.457, 19.850, -5.440)/(29.077, 19.850, -5.440)
+SUITEVR PASS waypoint 29.26 18.7 -7 body=(29.260, 18.700, -7.007) hands=(29.450, 19.850, -7.447)/(29.070, 19.850, -7.447)
+SUITEVR PASS waypoint 23.48 17 -7 body=(23.473, 17.000, -7.000) hands=(23.663, 18.150, -7.440)/(23.283, 18.150, -7.440)
+SUITEVR PASS waypoint 29.26 18.7 -7 body=(29.307, 18.700, -7.000) hands=(29.497, 19.850, -7.440)/(29.117, 19.850, -7.440)
+SUITEVR PASS waypoint 29.26 18.7 -5 body=(29.260, 18.700, -4.994) hands=(29.450, 19.850, -5.434)/(29.070, 19.850, -5.434)
+SUITEVR PASS waypoint 23.48 20.4 -5 body=(23.473, 20.400, -5.000) hands=(23.663, 21.550, -5.440)/(23.283, 21.550, -5.440)
+SUITEVR END failures=0

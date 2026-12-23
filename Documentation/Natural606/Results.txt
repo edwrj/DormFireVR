@@ -1,0 +1,91 @@
+2026-12-20   BuildingNatural606  ·  21_6F_606
+
+BuildingFlightStick   957A30D13FDDDA0841E93CF446518967B229C24C94046C6BB03FD07E4D808EC9
+Source                D751BFB8C652A5C3D35DFE1981F6E39B68F11819618FD4AE05DC0AA2B60A63EA
+Scene SHA256          153883D82258697BF1492AEA2F8EB387992B5BA0155CA90F5DD1E7723F20FBE8
+Windows Data SHA256   0AFC6F75ABCFA1D80A0F7F9E9700EEA8734D1CDB928125E1C89FE6227C828F20
+level0 SHA256         9C39348C722B5C4E978174B0231348D646F8869E4A62691EF9C9446DBD9E6A08
+Neo3 APK SHA256       0BE265F58865F5F7D1D0B26E7DD4D51D1004F7B2AA48B65F9E2A68E4C1E845E2
+
+NATURAL606 90 pieces 105556 triangles + 78100 mirror, 15 props stowed
+MAINLINE D751BFB8C652A5C3D35DFE1981F6E39B68F11819618FD4AE05DC0AA2B60A63EA files=1567 scene=153883D82258697BF1492AEA2F8EB387992B5BA0155CA90F5DD1E7723F20FBE8
+CORRIDOR BUILD Succeeded errors=0 bytes=420069196
+MAINLINE D751BFB8C652A5C3D35DFE1981F6E39B68F11819618FD4AE05DC0AA2B60A63EA files=1567 scene=153883D82258697BF1492AEA2F8EB387992B5BA0155CA90F5DD1E7723F20FBE8
+CORRIDOR APK Succeeded errors=0 warnings=9 bytes=797054075
+Android   com.dormfire.buildingcorridor  arm64-v8a
+Verified using v2 scheme (APK Signature Scheme v2): true
+Signer #1 certificate SHA-256 digest: e8921dd932e2c8c694c5d3d7640e560bc9308b2f0391862a47ff6489ae310758
+Neo3 warnings
+appID is not configured
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(91) (on gles3)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(91) (on vulkan)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(175) (on gles3)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(175) (on vulkan)
+Plugin 'Packages/com.unity.xr.picoxr/Platform/Plugins/Android64/libpxrplatformloader.so' is not 16KB-aligned. This may cause issues on ARM64 devices running Android 15+.
+Plugin 'Packages/com.unity.xr.picoxr/SpatialAudio/Plugins/Android/libs/arm64-v8a/libPicoSpatializer.so' is not 16KB-aligned. This may cause issues on ARM64 devices running Android 15+.
+Plugin 'Packages/com.unity.xr.picoxr/SpatialAudio/Plugins/Android/libs/arm64-v8a/libPicoAmbisonicDecoder.so' is not 16KB-aligned. This may cause issues on ARM64 devices running Android 15+.
+Plugin 'Packages/com.unity.xr.picoxr/SpatialAudio/Plugins/Android/libs/arm64-v8a/libPicoAudioRouter.so' is not 16KB-aligned. This may cause issues on ARM64 devices running Android 15+.
+Windows shader messages
+Shader warning in 'o_com_shader_code': floating point division by zero at 4U/Shader/o_com_shader_code.shader(72) (on d3d11)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(91) (on d3d11)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(175) (on d3d11)
+
+Windows candidate
+PASS suiteCheck exit=0 completed=True SUITE END checks=80 failures=0
+PASS stateProbe exit=0 completed=True STATE END checks=23 failures=0
+PASS furnitureCheck exit=0 completed=True FIXTURE END checks=81 failures=0
+PASS corridorProbe exit=0 completed=True HALL END checks=293 failures=0 pairs=124 mapped=122 extras=2 maxOffsetMm=0.0019 legs=18 entered=3
+PASS roomsProbe exit=0 completed=True ROOMTEST END checks=67 failures=0 anchors=320 entered=320 minPreview=0 maxPreview=5 peakActiveBodies=23
+PASS porchStart exit=0 completed=True HALL END checks=7 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS landingStart exit=0 completed=True HALL END checks=3 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS kaiwuEntrance exit=0 completed=True HALL END checks=6 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS bridgeStart exit=0 completed=True HALL END checks=10 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS flightCheck exit=0 completed=True HALL END checks=30 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS courtStart exit=0 completed=True HALL END checks=12 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+
+Windows delivered
+PASS suiteCheck exit=0 completed=True SUITE END checks=80 failures=0
+PASS stateProbe exit=0 completed=True STATE END checks=23 failures=0
+PASS furnitureCheck exit=0 completed=True FIXTURE END checks=81 failures=0
+PASS corridorProbe exit=0 completed=True HALL END checks=293 failures=0 pairs=124 mapped=122 extras=2 maxOffsetMm=0.0019 legs=18 entered=3
+PASS roomsProbe exit=0 completed=True ROOMTEST END checks=67 failures=0 anchors=320 entered=320 minPreview=0 maxPreview=5 peakActiveBodies=23
+PASS porchStart exit=0 completed=True HALL END checks=7 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS landingStart exit=0 completed=True HALL END checks=3 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS kaiwuEntrance exit=0 completed=True HALL END checks=6 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS bridgeStart exit=0 completed=True HALL END checks=10 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS flightCheck exit=0 completed=True HALL END checks=30 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS courtStart exit=0 completed=True HALL END checks=12 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+SUITE SAMPLE room calls=104 tris=566170 frustumMeshes=159 frustumTriangles=571732
+SUITE PASS journal rests on shelf (-1.665, 1.264, 4.370)
+SUITE PASS C drawer
+FIXTURE PASS lift chair (16.08, 20.56, 6.47)
+FIXTURE PASS chair on floor
+FIXTURE PASS sit (16.08, 21.59, 6.47)
+ROOMTEST PASS 608 has native journal and placed 606 journal (12.614, 20.400, 5.437)
+ROOMTEST PASS both independent 608 books after long eviction
+ROOMTEST PASS re-grab migrated journal after full sweep
+
+Editor XRI simulation / Win64
+SUITEVR PASS count = 185
+SUITEVR END failures=0
+Neo3 未安装、未测帧率和双手柄。
+
+Blender 5.2.1
+ASSEMBLY 97 Unity objects 107006 triangles 105556 room triangles 138 parts
+CHECK 139 107018 [('Creases.png', (1024, 1024)), ('Finish.png', (1024, 1024))]
+SHA256 A6F71D88CB86FF173816D4F4772F1C113233E092005329E49C515E5E52589F5B  Natural606.blend
+
+BuildingFlightStick recovery
+Verified assets 1369. Reversed 1 scene change and excluded the 198 additions in the new project copy.
+D:\projects\DormFireVR-Backups\BuildingFlightStick-Rehearsal-20261220-204221-215
+PASS suiteCheck exit=0 completed=True SUITE END checks=60 failures=0
+PASS stateProbe exit=0 completed=True STATE END checks=23 failures=0
+PASS furnitureCheck exit=0 completed=True FIXTURE END checks=81 failures=0
+PASS corridorProbe exit=0 completed=True HALL END checks=293 failures=0 pairs=124 mapped=122 extras=2 maxOffsetMm=0.0019 legs=18 entered=3
+PASS roomsProbe exit=0 completed=True ROOMTEST END checks=67 failures=0 anchors=320 entered=320 minPreview=0 maxPreview=5 peakActiveBodies=23
+PASS porchStart exit=0 completed=True HALL END checks=7 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS landingStart exit=0 completed=True HALL END checks=3 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS kaiwuEntrance exit=0 completed=True HALL END checks=6 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS bridgeStart exit=0 completed=True HALL END checks=10 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS flightCheck exit=0 completed=True HALL END checks=30 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS courtStart exit=0 completed=True HALL END checks=12 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0

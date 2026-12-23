@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+<rect x="0" y="0" width="1440" height="900" fill="#faf9f4" stroke="none" stroke-width="1.6"/>
+<text x="64" y="54" fill="#13736a" text-anchor="start" font-size="17" font-family="Microsoft YaHei, sans-serif">DORM FIRE    /    011     +     DESIGN     /     5</text>
+<text x="64" y="110" fill="#153443" text-anchor="start" font-size="37" font-family="Microsoft YaHei, sans-serif">楼梯与大厅剖面</text>
+<text x="1370" y="106" fill="#bc5a3c" text-anchor="end" font-size="19" font-family="Microsoft YaHei, sans-serif">折返梯为展开投影    /    大厅沿直梯剖切</text>
+<path d="M64 141 L1376 141" fill="none" stroke="#153443" stroke-width="2"/>
+<text x="78" y="746" fill="#153443" text-anchor="middle" font-size="18" font-family="Microsoft YaHei, sans-serif">0F</text>
+<text x="152" y="746" fill="#13736a" text-anchor="middle" font-size="16" font-family="Microsoft YaHei, sans-serif">+0.00</text>
+<path d="M205 740 L295 740" fill="none" stroke="#153443" stroke-width="5"/>
+<path d="M295 740 L465 697.5" fill="none" stroke="#bc5a3c" stroke-width="4"/>
+<path d="M465 697.5 L550 697.5" fill="none" stroke="#153443" stroke-width="5"/>
+<path d="M550 697.5 L295 655" fill="none" stroke="#bc5a3c" stroke-width="4"/>
+<text x="78" y="661" fill="#153443" text-anchor="middle" font-size="18" font-family="Microsoft YaHei, sans-serif">1F</text>
+<text x="152" y="661" fill="#13736a" text-anchor="middle" font-size="16" font-family="Microsoft YaHei, sans-serif">+3.40</text>
+<path d="M205 655 L295 655" fill="none" stroke="#153443" stroke-width="5"/>
+<path d="M295 655 L465 612.5" fill="none" stroke="#bc5a3c" stroke-width="4"/>
+<path d="M465 612.5 L550 612.5" fill="none" stroke="#153443" stroke-width="5"/>
+<path d="M550 612.5 L295 570" fill="none" stroke="#bc5a3c" stroke-width="4"/>
+<text x="78" y="576" fill="#153443" text-anchor="middle" font-size="18" font-family="Microsoft YaHei, sans-serif">2F</text>
+<text x="152" y="576" fill="#13736a" text-anchor="middle" font-size="16" font-family="Microsoft YaHei, sans-serif">+6.80</text>
+<path d="M205 570 L295 570" fill="none" stroke="#153443" stroke-width="5"/>
+<path d="M295 570 L465 527.5" fill="none" stroke="#bc5a3c" stroke-width="4"/>
+<path d="M465 527.5 L550 527.5" fill="none" stroke="#153443" stroke-width="5"/>
+<path d="M550 527.5 L295 485" fill="none" stroke="#bc5a3c" stroke-width="4"/>
+<text x="78" y="491" fill="#153443" text-anchor="middle" font-size="18" font-family="Microsoft YaHei, sans-serif">3F</text>
+<text x="152" y="491" fill="#13736a" text-anchor="middle" font-size="16" font-family="Microsoft YaHei, sans-serif">+10.20</text>
+<path d="M205 485 L295 485" fill="none" stroke="#153443" stroke-width="5"/>
+<path d="M295 485 L465 442.5" fill="none" stroke="#bc5a3c" stroke-width="4"/>
+<path d="M465 442.5 L550 442.5" fill="none" stroke="#153443" stroke-width="5"/>
+<path d="M550 442.5 L295 400" fill="none" stroke="#bc5a3c" stroke-width="4"/>
+<text x="78" y="406" fill="#153443" text-anchor="middle" font-size="18" font-family="Microsoft YaHei, sans-serif">4F</text>
+<text x="152" y="406" fill="#13736a" text-anchor="middle" font-size="16" font-family="Microsoft YaHei, sans-serif">+13.60</text>
+<path d="M205 400 L295 400" fill="none" stroke="#153443" stroke-width="5"/>
+<path d="M295 400 L465 357.5" fill="none" stroke="#bc5a3c" stroke-width="4"/>
+<path d="M465 357.5 L550 357.5" fill="none" stroke="#153443" stroke-width="5"/>
+<path d="M550 357.5 L295 315" fill="none" stroke="#bc5a3c" stroke-width="4"/>
+<text x="78" y="321" fill="#153443" text-anchor="middle" font-size="18" font-family="Microsoft YaHei, sans-serif">5F</text>
+<text x="152" y="321" fill="#13736a" text-anchor="middle" font-size="16" font-family="Microsoft YaHei, sans-serif">+17.00</text>
+<path d="M205 315 L295 315" fill="none" stroke="#153443" stroke-width="5"/>
+<path d="M295 315 L465 272.5" fill="none" stroke="#bc5a3c" stroke-width="4"/>
+<path d="M465 272.5 L550 272.5" fill="none" stroke="#153443" stroke-width="5"/>
+<path d="M550 272.5 L295 230" fill="none" stroke="#bc5a3c" stroke-width="4"/>
+<text x="78" y="236" fill="#153443" text-anchor="middle" font-size="18" font-family="Microsoft YaHei, sans-serif">6F</text>
+<text x="152" y="236" fill="#13736a" text-anchor="middle" font-size="16" font-family="Microsoft YaHei, sans-serif">+20.40</text>
+<path d="M205 230 L295 230" fill="none" stroke="#153443" stroke-width="5"/>
+<text x="395" y="792" fill="#153443" text-anchor="middle" font-size="19" font-family="Microsoft YaHei, sans-serif">每跑 10 级    /    中间平台 +1.70</text>
+<path d="M715 740 L1335 740" fill="none" stroke="#153443" stroke-width="7"/>
+<path d="M715 470 L1335 470" fill="none" stroke="#153443" stroke-width="7"/>
+<path d="M715 470 L715 740" fill="none" stroke="#153443" stroke-width="2"/>
+<path d="M715 605 L843 605" fill="none" stroke="#13736a" stroke-width="8"/>
+<path d="M843 605 L1163 740" fill="none" stroke="#bc5a3c" stroke-width="6"/>
+<path d="M843 562 L1163 697" fill="none" stroke="#153443" stroke-width="3"/>
+<path d="M843 562 L843 605" fill="none" stroke="#153443" stroke-width="2"/>
+<path d="M1335 470 L1335 620" fill="none" stroke="#153443" stroke-width="2"/>
+<text x="775" y="580" fill="#153443" text-anchor="middle" font-size="19" font-family="Microsoft YaHei, sans-serif">连廊</text>
+<text x="1090" y="535" fill="#13736a" text-anchor="middle" font-size="23" font-family="Microsoft YaHei, sans-serif">两层挑空</text>
+<text x="1220" y="691" fill="#153443" text-anchor="middle" font-size="18" font-family="Microsoft YaHei, sans-serif">0F</text>
+<text x="1040" y="790" fill="#153443" text-anchor="middle" font-size="18" font-family="Microsoft YaHei, sans-serif">20 级 × 0.17    /    水平投影 8.00</text>
+<text x="715" y="239" fill="#13736a" text-anchor="start" font-size="24" font-family="Microsoft YaHei, sans-serif">宿舍楼层高 3.40，净高 3.20</text>
+<text x="715" y="311" fill="#153443" text-anchor="start" font-size="19" font-family="Microsoft YaHei, sans-serif">楼梯井两侧分别为上行和返回梯段。</text>
+<text x="715" y="365" fill="#153443" text-anchor="start" font-size="19" font-family="Microsoft YaHei, sans-serif">大厅两侧对称，均从 1F 接到地面。</text>
+<path d="M64 817 L1376 817" fill="none" stroke="#153443" stroke-width="2"/>
+<text x="64" y="861" fill="#13736a" text-anchor="start" font-size="18" font-family="Microsoft YaHei, sans-serif">建筑设计图    /    尺寸单位 m    /    场景 +X 向右，平面 +Z 向上</text>
+<text x="1376" y="861" fill="#153443" text-anchor="end" font-size="17" font-family="Microsoft YaHei, sans-serif">2026.12.13    ·    游戏空间推定，非现场测绘或疏散指引</text>
+</svg>

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宿舍楼走查 · 第三轮</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101d21;color:#e8f0ed;font:16px/1.62 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1720px;margin:auto;padding:2vh 3vw}
+header,footer,nav,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #3c5154;padding-bottom:16px}
+small,output{letter-spacing:.06em;color:#a2ccc2}h1{font-size:24px;margin:2px 0 0}
+select,button{color:inherit;font:inherit;border:1px solid #526467;background:#1b3035;border-radius:6px;padding:7px 12px;cursor:pointer;max-width:90vw}
+button:hover,select:hover{background:#255351}
+nav{padding:16px 0}nav button{font-weight:600}a{color:#97dcca}
+section{display:grid;gap:1.4vw;grid-template-columns:1fr}
+section.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+figure{margin:0;min-width:0}figcaption{color:#b1d4cc;font-size:14px;margin:0 0 6px}
+img{display:block;width:100%;object-fit:contain;height:60vh;background:#091417;border-radius:5px}
+.two img{height:auto}
+label{cursor:pointer}input{accent-color:#81dbbe}input[type=range]{flex:1;min-width:120px}
+#scrub{margin:14px 0;display:flex;gap:18px;align-items:center}
+p{font-size:17px;margin:15px 0}footer{font-size:14px;color:#adbfbb;border-top:1px solid #3c5154;padding-top:14px}
+[hidden]{display:none!important}
+@media(max-width:840px){section.two{grid-template-columns:1fr}img{height:auto;max-height:55vh}button,select{font-size:14px}main{padding:15px}p{font-size:15px}}
+</style>
+<main>
+<header><div><small>DormFireVR　 /　TASK-011　 /　R3</small><h1>21 栋与 20 栋 · 建筑走查</h1></div>
+<div class="controls"><button id="plan">看平面</button><button id="door">逐帧看 416</button>
+<label><input id="compare" type="checkbox"> 第二轮对照</label></div></header>
+<nav><select id="views" aria-label="观察位置"></select><div class="controls"><output id="count"></output><button id="prev">← 上一处</button><button id="next">下一处 →</button></div></nav>
+<section id="panel"><figure><figcaption id="label"></figcaption><a id="link" target="_blank"><img id="scene" alt="第三轮场景"></a></figure>
+<figure id="old" hidden><figcaption>第二轮 · 对应区域</figcaption><a id="older" target="_blank"><img id="previous" alt="第二轮场景"></a></figure></section>
+<div id="scrub" hidden><span>室内</span><input aria-label="独立版门口帧序号" type="range" min="0" max="19" value="0" id="frame"><span>门口</span><output id="index"></output></div>
+<p id="description"></p>
+<footer><span>左右方向键切换视角。聚焦滑块时可逐帧移动。点击图片查看全尺寸。</span><a href="README.md">交付说明</a></footer>
+</main>
+<script>
+const pictures={
+  "Door/Door00": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door00.jpg",
+  "Door/Door01": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door01.jpg",
+  "Door/Door02": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door02.jpg",
+  "Door/Door03": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door03.jpg",
+  "Door/Door04": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door04.jpg",
+  "Door/Door05": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door05.jpg",
+  "Door/Door06": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door06.jpg",
+  "Door/Door07": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door07.jpg",
+  "Door/Door08": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door08.jpg",
+  "Door/Door09": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door09.jpg",
+  "Door/Door10": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door10.jpg",
+  "Door/Door11": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door11.jpg",
+  "Door/Door12": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door12.jpg",
+  "Door/Door13": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door13.jpg",
+  "Door/Door14": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door14.jpg",
+  "Door/Door15": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door15.jpg",
+  "Door/Door16": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door16.jpg",
+  "Door/Door17": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door17.jpg",
+  "Door/Door18": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door18.jpg",
+  "Door/Door19": "../../../Refs/17_416寝室/截图_TASK-011_R3_Door_Door19.jpg",
+  "Views/01_Hallway": "../../../Refs/12_寝室走廊/截图_TASK-011_R3_Views_01_Hallway.jpg",
+  "Views/02_416": "../../../Refs/17_416寝室/截图_TASK-011_R3_Views_02_416.jpg",
+  "Views/03_Inside": "../../../Refs/17_416寝室/截图_TASK-011_R3_Views_03_Inside.jpg",
+  "Views/04_Hardware": "../../../Refs/17_416寝室/截图_TASK-011_R3_Views_04_Hardware.jpg",
+  "Views/05_HeadEntry": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R3_Views_05_HeadEntry.jpg",
+  "Views/06_Straight": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R3_Views_06_Straight.jpg",
+  "Views/07_LeftTurn": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R3_Views_07_LeftTurn.jpg",
+  "Views/08_Landing": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R3_Views_08_Landing.jpg",
+  "Views/09_BaseHead": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R3_Views_09_BaseHead.jpg",
+  "Views/10_BaseTail": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R3_Views_10_BaseTail.jpg",
+  "Views/11_Tail": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R3_Views_11_Tail.jpg",
+  "Views/12_WetEntry": "../../../Refs/13_洗衣间与盥洗区/截图_TASK-011_R3_Views_12_WetEntry.jpg",
+  "Views/13_Wash": "../../../Refs/13_洗衣间与盥洗区/截图_TASK-011_R3_Views_13_Wash.jpg",
+  "Views/14_WC": "../../../Refs/16_卫生间/截图_TASK-011_R3_Views_14_WC.jpg",
+  "Views/15_Shower": "../../../Refs/15_淋浴间/截图_TASK-011_R3_Views_15_Shower.jpg",
+  "Views/16_Link": "../../../Refs/10_连廊/截图_TASK-011_R3_Views_16_Link.jpg",
+  "Views/17_Atrium": "../../../Refs/05_宿舍大厅/截图_TASK-011_R3_Views_17_Atrium.jpg",
+  "Views/18_DoorPair": "../../../Refs/12_寝室走廊/截图_TASK-011_R3_Views_18_DoorPair.jpg",
+  "Views/19_20Head": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R3_Views_19_20Head.jpg",
+  "Views/20_20Window": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R3_Views_20_20Window.jpg",
+  "Views/24_6F": "../../../Refs/22_楼层平面与剖面/截图_TASK-011_R3_Views_24_6F.jpg",
+  "Views/25_1F": "../../../Refs/22_楼层平面与剖面/截图_TASK-011_R3_Views_25_1F.jpg",
+  "Views/26_Wet": "../../../Refs/22_楼层平面与剖面/截图_TASK-011_R3_Views_26_Wet.jpg",
+  "Views/27_Head": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R3_Views_27_Head.jpg",
+  "R2/01_Head": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_01_Head.jpg",
+  "R2/02_HeadReturn": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_02_HeadReturn.jpg",
+  "R2/03_Tail": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_03_Tail.jpg",
+  "R2/04_HeadWell": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_04_HeadWell.jpg",
+  "R2/05_TailWell": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_05_TailWell.jpg",
+  "R2/06_Window": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_06_Window.jpg",
+  "R2/07_Base": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_07_Base.jpg",
+  "R2/08_Down": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_08_Down.jpg",
+  "R2/09_Door": "../../../Refs/12_寝室走廊/截图_TASK-011_R2_Views_09_Door.jpg",
+  "R2/10_Transom": "../../../Refs/12_寝室走廊/截图_TASK-011_R2_Views_10_Transom.jpg",
+  "R2/11_Cabinet": "../../../Refs/12_寝室走廊/截图_TASK-011_R2_Views_11_Cabinet.jpg",
+  "R2/12_Up": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_12_Up.jpg",
+  "R2/13_Down": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_13_Down.jpg",
+  "R2/14_Void": "../../../Refs/10_连廊/截图_TASK-011_R2_Views_14_Void.jpg",
+  "R2/15_Entrance": "../../../Refs/13_洗衣间与盥洗区/截图_TASK-011_R2_Views_15_Entrance.jpg",
+  "R2/16_Laundry": "../../../Refs/13_洗衣间与盥洗区/截图_TASK-011_R2_Views_16_Laundry.jpg",
+  "R2/17_Wash": "../../../Refs/13_洗衣间与盥洗区/截图_TASK-011_R2_Views_17_Wash.jpg",
+  "R2/18_Bath": "../../../Refs/15_淋浴间/截图_TASK-011_R2_Views_18_Bath.jpg",
+  "R2/19_WC": "../../../Refs/16_卫生间/截图_TASK-011_R2_Views_19_WC.jpg",
+  "R2/20_Compact": "../../../Refs/13_洗衣间与盥洗区/截图_TASK-011_R2_Views_20_Compact.jpg",
+  "R2/21_416": "../../../Refs/17_416寝室/截图_TASK-011_R2_Views_21_416.jpg",
+  "R2/22_Lobby": "../../../Refs/05_宿舍大厅/截图_TASK-011_R2_Views_22_Lobby.jpg",
+  "R2/23_Link": "../../../Refs/10_连廊/截图_TASK-011_R2_Views_23_Link.jpg",
+  "R2/24_6F": "../../../Refs/22_楼层平面与剖面/截图_TASK-011_R2_Views_24_6F.jpg",
+  "R2/25_1F": "../../../Refs/22_楼层平面与剖面/截图_TASK-011_R2_Views_25_1F.jpg",
+  "R2/26_Wet": "../../../Refs/22_楼层平面与剖面/截图_TASK-011_R2_Views_26_Wet.jpg",
+  "R2/27_Stall": "../../../Refs/16_卫生间/截图_TASK-011_R2_Views_27_Stall.jpg",
+  "R2/28_Shower": "../../../Refs/15_淋浴间/截图_TASK-011_R2_Views_28_Shower.jpg",
+  "R2/29_BaseTail": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_29_BaseTail.jpg",
+  "R2/30_Under": "../../../Refs/05_宿舍大厅/截图_TASK-011_R2_Views_30_Under.jpg"
+};
+const rows=`24_6F|6F 标准层|24_6F|从左到右为尾梯、厕所、盥洗、浴室、619 至 603、头梯。上方为 628 至 602。剖切图带临时门号与墙体截面。
+25_1F|1F 连接层|25_1F|连廊沿用原来位置，在 107 和 103 之间穿过标准层的 105 开间。
+01_Hallway|五格走廊||净宽 3.04 米，地砖横向分为五格。两栋楼均向远离庭院的一侧扩宽。
+18_DoorPair|416 与 414||同一套门框、格栅和上亮窗。416 的门扇向室内开启。
+02_416|416 走廊侧|21_416|旧单间入口已从楼群实例移除，门牌位于上亮窗下方。
+03_Inside|416 室内||从室内看向 413。保留寝室原有家具和出生点的局部关系。
+04_Hardware|416 把手与合页侧||门扇保留开启姿态，五金暂时不提供交互。
+frames|416 独立版连续帧||拖动滑块查看沿寝室中线走向房门时的 20 帧。每帧来自 Windows 独立版玩家相机，未做插帧。
+05_HeadEntry|21 栋头梯入口|03_Tail|头梯靠近大厅，从走廊进门后再左转。
+06_Straight|头梯进门直视||正面是楼层平台，梯段在左手边。
+07_LeftTurn|头梯向左看|05_TailWell|上行在右，下行在左。梯段沿走廊长轴延伸。
+27_Head|头梯平面||剖切视角可查看入口和两跑楼梯之间的直角转向。
+08_Landing|头梯休息平台|06_Window|21 栋的半层窗位于端墙。
+09_BaseHead|0F 头梯|29_BaseTail|拆除梯下旧锁门和框墙，连续铺地。走廊尽端门保留。
+10_BaseTail|0F 尾梯|07_Base|尾梯下方开放，适合检查坡底净空。
+11_Tail|尾梯入口|04_HeadWell|尾梯正对入口，靠近洗浴区。
+12_WetEntry|洗浴总入口|15_Entrance|总入口为无门开口，面对 424。
+13_Wash|盥洗和洗衣|17_Wash|面向窗户时左侧为浴室，右侧为厕所。
+26_Wet|洗浴区平面|26_Wet|从左向右依次是尾梯、厕所、盥洗、浴室。
+14_WC|厕所|19_WC|从窗边回看入口。
+15_Shower|淋浴区|18_Bath|首间淋浴留有开口。
+16_Link|1F 连廊|23_Link|从 21 栋进入连廊，通往 20 栋和大厅。
+17_Atrium|俯看大厅|14_Void|两座大厅转角梯和前台保留。
+19_20Head|20 栋头梯||从 20 栋走廊进入后同样左转。
+20_20Window|20 栋半层窗||20 栋头梯半层靠近相邻宿舍，窗户朝向庭院。`.split('\n').map(r=>r.split('|'));
+const $=id=>document.getElementById(id),views=$('views');
+rows.forEach((r,i)=>views.add(new Option(String(i+1).padStart(2,'0')+'　'+r[1],i)));
+function show(n){
+ n=(n+rows.length)%rows.length;views.selectedIndex=n;
+ const [key,title,ref,note]=rows[n],seq=key==='frames',paired=!!ref&&$('compare').checked;
+ $('compare').disabled=!ref;$('panel').classList.toggle('two',paired);$('old').hidden=!paired;
+ $('scrub').hidden=!seq;$('count').textContent=(n+1)+' / '+rows.length;
+ $('label').textContent=(seq?'Windows · ':'第三轮 · ')+title;$('description').textContent=note;
+ const f=Number($('frame').value);$('index').textContent=(f+1)+' / 20';
+ $('scene').src=$('link').href=seq?pictures['Door/Door'+String(f).padStart(2,'0')]:pictures['Views/'+key];
+ if(paired)$('previous').src=$('older').href=pictures['R2/'+ref];
+}
+$('frame').oninput=$('compare').onchange=views.onchange=()=>show(views.selectedIndex);
+$('plan').onclick=()=>show(0);$('door').onclick=()=>show(rows.findIndex(r=>r[0]==='frames'));
+$('prev').onclick=()=>show(views.selectedIndex-1);$('next').onclick=()=>show(views.selectedIndex+1);
+document.onkeydown=e=>{if(e.target!==$('frame')&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();show(views.selectedIndex+(e.key==='ArrowLeft'?-1:1))}};show(0);
+</script></html>

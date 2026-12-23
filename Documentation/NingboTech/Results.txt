@@ -1,0 +1,37 @@
+Kaiwu.Build
+WET 14 suites floor and capsule samples PASS 8029
+KAIWU verified map and entrance path 552
+KAIWU build Succeeded errors=0 bytes=373290711
+FinalCampus
+HALL PASS NingboTech outbound 0
+HALL PASS NingboTech outbound 1
+HALL PASS NingboTech outbound 2
+HALL PASS NingboTech outbound 3
+HALL PASS NingboTech outbound 4
+HALL PASS NingboTech outbound 5
+HALL PASS NingboTech outbound 6
+HALL PASS NingboTech outbound 7
+HALL PASS NingboTech outbound 8
+HALL PASS NingboTech return 7
+HALL PASS NingboTech return 6
+HALL PASS NingboTech return 5
+HALL PASS NingboTech return 4
+HALL PASS NingboTech return 3
+HALL PASS NingboTech return 2
+HALL PASS NingboTech return 1
+HALL PASS NingboTech return 0
+HALL END checks=281 failures=0 pairs=124 mapped=122 extras=2 maxOffsetMm=0.0019 legs=18 entered=3
+StreetStart
+HALL PASS campus street start
+HALL PASS outside through lobby doors
+HALL PASS enter Dorm21
+HALL END checks=6 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+CampusRooms
+ROOMTEST END checks=66 failures=0 anchors=320 entered=320 minPreview=0 maxPreview=5 peakActiveBodies=23
+ProofCampus
+20 232 mesh objects
+21 232 mesh objects
+11B4618789E53C6CF19450123237BF15AF618D1AF8581265D53CB98E456019E1  D:\gptproject\NingboTech\deliver\Dorm20-21\NingboTech_Dorm20-21.blend
+95D388767288FFD90FBE47634078F9AF83891675A2D4BEE07749879431CF5E03  D:\projects\DormFireVR\Assets\DormFire\Scenes\DormBuilding_NingboTech.unity
+260E08A78524D875AF76B360BBDEC72493E8FC0C66F3FAC30F5B36999193F7F1  D:\gptproject\NingboTech\deliver\Dorm20-21\Windows\DormBuilding_Data\level0
+5B6BE05454E407724D01DD555738F09D927D3F722774F4899D0D8F5A74DF502E  D:\gptproject\NingboTech\deliver\Dorm20-21\Windows\DormBuilding_Data\Managed\Assembly-CSharp.dll

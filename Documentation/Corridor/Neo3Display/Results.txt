@@ -1,0 +1,138 @@
+SUITEVR PASS both skins body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS spawn at 606 body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS no solid torso body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS exterior shells culled inside 309 body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+DISPLAY candidate meshes door 381->34 triangles 250512->29026
+DISPLAY candidate meshes desk 66->47 triangles 62066->34386
+SUITEVR PASS B opens balanced profile body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS high enables real reflection body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS mirror culled while facing away body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS mirror restores on turn body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS smooth disables contact loop and reflection body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS custom reflection body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS counter outside menu body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS B saves without snap or walking body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS skin wall clearances L=0.0042 R=0.0042 body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.764)/(16.690, 21.780, 2.764)
+SUITEVR PASS closed fists L=0.0044 R=0.0044 body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.764)/(16.690, 21.780, 2.764)
+SUITEVR PASS passes wall without capsule body=(16.880, 20.400, 2.520) hands=(17.070, 21.780, 2.173)/(16.690, 21.780, 2.764)
+SUITEVR PASS walk (16.88, 20.40, 3.36) body=(16.880, 20.400, 3.407) hands=(17.070, 21.780, 2.967)/(16.690, 21.780, 2.967)
+SUITEVR PASS analog fast=0.560 slow=0.262 body=(16.880, 20.400, 3.704) hands=(17.070, 21.780, 3.264)/(16.690, 21.780, 3.264)
+SUITEVR PASS walk (16.88, 20.40, 3.36) body=(16.880, 20.400, 3.331) hands=(17.070, 21.780, 2.891)/(16.690, 21.780, 2.891)
+SUITEVR PASS walk (17.15, 20.40, 2.83) body=(17.168, 20.400, 2.797) hands=(17.358, 21.780, 2.357)/(16.978, 21.780, 2.357)
+SUITEVR PASS unlock body=(17.168, 20.400, 2.797) hands=(17.358, 21.780, 2.357)/(16.748, 21.343, 2.306)
+SUITEVR PASS pull into room body=(17.168, 20.400, 2.797) hands=(17.358, 21.780, 2.357)/(15.972, 21.343, 3.068)
+SUITEVR PASS walk (16.81, 20.40, 3.59) body=(16.803, 20.400, 3.605) hands=(16.993, 21.550, 3.165)/(16.613, 21.550, 3.165)
+SUITEVR PASS walk (16.33, 20.40, 3.59) body=(16.290, 20.400, 3.589) hands=(16.480, 21.550, 3.149)/(16.100, 21.550, 3.149)
+SUITEVR PASS walk (16.33, 20.40, 0.76) body=(16.330, 20.400, 0.742) hands=(16.520, 21.550, 0.302)/(16.140, 21.550, 0.302)
+SUITEVR PASS enter sixth-floor gallery body=(16.330, 20.400, 0.742) hands=(16.520, 21.550, 0.302)/(16.140, 21.550, 0.302)
+SUITEVR PASS walk (16.37, 20.40, 2.04) body=(16.366, 20.400, 2.049) hands=(16.556, 21.550, 1.609)/(16.176, 21.550, 1.609)
+SUITEVR PASS close with outside pull, key follows: 0 body=(16.366, 20.400, 1.683) hands=(16.556, 21.550, 1.243)/(16.725, 21.448, 2.018)
+SUITEVR PASS walk (16.68, 20.40, 1.57) body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.526, 21.550, 1.112)
+SUITEVR PASS counterclockwise does not unlock body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 2.024)
+SUITEVR PASS partial rotation 69 body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 2.024)
+SUITEVR PASS partial rotation springs back body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 2.024)
+SUITEVR PASS tracking loss releases a partial turn body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 2.024)
+SUITEVR PASS physical extraction to right hand (16.748, 21.343, 1.986) body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.849)
+SUITEVR PASS right pinch error=0.0000 axis=1.000 gap=0.0222 body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.849)
+SUITEVR PASS released index still carrying body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.849)
+SUITEVR PASS release key on landing body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.849)
+SUITEVR PASS index-only pickup from floor body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.745)
+SUITEVR PASS floor pickup pinch error=0.0000 axis=1.000 gap=0.0222 body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.745)
+SUITEVR PASS grip takes ownership from index body=(16.716, 20.400, 1.552) hands=(16.906, 21.550, 1.112)/(16.748, 21.343, 1.745)
+SUITEVR PASS two normal key contacts body=(16.716, 20.400, 1.552) hands=(16.718, 21.306, 1.725)/(16.748, 21.343, 1.745)
+SUITEVR PASS right to left handoff body=(16.716, 20.400, 1.552) hands=(16.718, 21.306, 1.725)/(16.748, 21.343, 1.745)
+SUITEVR PASS left pinch error=0.0000 axis=1.000 gap=0.0222 body=(16.716, 20.400, 1.552) hands=(16.718, 21.306, 1.725)/(16.476, 21.530, 1.212)
+SUITEVR PASS left hand releases blade into socket body=(16.716, 20.400, 1.552) hands=(16.748, 21.343, 1.967)/(16.476, 21.530, 1.212)
+SUITEVR PASS clockwise 90 from left wrist opens the door: 90 / 9.99997 body=(16.716, 20.400, 1.552) hands=(16.748, 21.343, 2.024)/(16.526, 21.550, 1.112)
+SUITEVR PASS barrel springs back without reclosing body=(16.716, 20.400, 1.552) hands=(16.748, 21.343, 2.024)/(16.526, 21.550, 1.112)
+SUITEVR PASS walk (16.34, 20.40, 1.83) body=(16.303, 20.400, 1.857) hands=(16.493, 21.550, 1.417)/(16.113, 21.550, 1.417)
+SUITEVR PASS push by fixed pull: 87.00001 body=(16.303, 20.400, 1.857) hands=(16.493, 21.550, 1.417)/(16.003, 21.448, 3.047)
+SUITEVR PASS walk (16.33, 20.40, 3.46) body=(16.331, 20.400, 3.490) hands=(16.521, 21.550, 3.050)/(16.141, 21.550, 3.050)
+SUITEVR PASS walk (16.33, 20.40, 1.19) body=(16.330, 20.400, 1.157) hands=(16.520, 21.550, 0.717)/(16.140, 21.550, 0.717)
+SUITEVR PASS exterior shells restored outside body=(16.330, 20.400, 1.157) hands=(16.520, 21.550, 0.717)/(16.140, 21.550, 0.717)
+SUITEVR PASS walk (12.13, 20.40, 1.19) body=(12.083, 20.400, 1.190) hands=(12.273, 21.550, 0.750)/(11.893, 21.550, 0.750)
+SUITEVR PASS walk (12.48, 20.40, 1.57) body=(12.491, 20.400, 1.575) hands=(12.681, 21.550, 1.135)/(12.301, 21.550, 1.135)
+SUITEVR PASS neighbor 608 independently locked body=(12.491, 20.400, 1.575) hands=(12.681, 21.550, 1.135)/(12.301, 21.550, 1.135)
+SUITEVR PASS same hands and camera; no duplicate rig body=(12.491, 20.400, 1.575) hands=(12.681, 21.550, 1.135)/(12.301, 21.550, 1.135)
+SUITEVR PASS 608 left wrist opens the door: 90 / 9.99997 body=(12.491, 20.400, 1.575) hands=(12.548, 21.343, 2.024)/(12.301, 21.550, 1.135)
+SUITEVR PASS walk (12.14, 20.40, 1.83) body=(12.113, 20.400, 1.850) hands=(12.303, 21.550, 1.410)/(11.923, 21.550, 1.410)
+SUITEVR PASS 608 right hand pushes the leaf: 86.99998 body=(12.113, 20.400, 1.850) hands=(12.303, 21.550, 1.410)/(11.803, 21.448, 3.047)
+SUITEVR PASS walk (12.13, 20.40, 3.46) body=(12.130, 20.400, 3.483) hands=(12.320, 21.550, 3.043)/(11.940, 21.550, 3.043)
+SUITEVR PASS 608 interior physics active on entry body=(12.130, 20.400, 3.483) hands=(12.320, 21.550, 3.043)/(11.940, 21.550, 3.043)
+SUITEVR PASS walk (12.13, 20.40, 1.19) body=(12.130, 20.400, 1.149) hands=(12.320, 21.550, 0.709)/(11.940, 21.550, 0.709)
+SUITEVR PASS walk (16.33, 20.40, 1.19) body=(16.376, 20.400, 1.190) hands=(16.566, 21.550, 0.750)/(16.186, 21.550, 0.750)
+SUITEVR PASS walk (16.33, 20.40, 3.46) body=(16.330, 20.400, 3.477) hands=(16.520, 21.550, 3.037)/(16.140, 21.550, 3.037)
+SUITEVR PASS 606 retained its own open door and seated key body=(16.330, 20.400, 3.477) hands=(16.520, 21.550, 3.037)/(16.140, 21.550, 3.037)
+SUITEVR PASS waypoint 16.33 20.4 0.3 body=(16.330, 20.400, 0.257) hands=(16.520, 21.550, -0.183)/(16.140, 21.550, -0.183)
+SUITEVR PASS waypoint 23.48 20.4 0.3 body=(23.516, 20.400, 0.300) hands=(23.706, 21.550, -0.140)/(23.326, 21.550, -0.140)
+SUITEVR PASS waypoint 23.48 20.4 -5 body=(23.480, 20.400, -5.020) hands=(23.670, 21.550, -5.460)/(23.290, 21.550, -5.460)
+SUITEVR PASS waypoint 29.26 18.7 -5 body=(29.267, 18.700, -5.000) hands=(29.457, 19.850, -5.440)/(29.077, 19.850, -5.440)
+SUITEVR PASS waypoint 29.26 18.7 -7 body=(29.260, 18.700, -7.007) hands=(29.450, 19.850, -7.447)/(29.070, 19.850, -7.447)
+SUITEVR PASS waypoint 23.48 17 -7 body=(23.473, 17.000, -7.000) hands=(23.663, 18.150, -7.440)/(23.283, 18.150, -7.440)
+SUITEVR PASS waypoint 29.26 18.7 -7 body=(29.307, 18.700, -7.000) hands=(29.497, 19.850, -7.440)/(29.117, 19.850, -7.440)
+SUITEVR PASS waypoint 29.26 18.7 -5 body=(29.260, 18.700, -4.994) hands=(29.450, 19.850, -5.434)/(29.070, 19.850, -5.434)
+SUITEVR PASS waypoint 23.48 20.4 -5 body=(23.473, 20.400, -5.000) hands=(23.663, 21.550, -5.440)/(23.283, 21.550, -5.440)
+SUITEVR END failures=0
+SUITE PASS F2 opens desktop display at high
+SUITE PASS arrows skip VR eye resolution and change reflection
+SUITE PASS F2 restores desktop play
+SUITE PASS one key starts in barrel
+SUITE PASS spawn
+SUITE PASS approach (16.361, 20.400, 3.322)
+SUITE PASS closed leaf blocks (16.335, 20.400, 2.468)
+SUITE PASS stand clear (16.841, 20.400, 3.422)
+SUITE PASS unlock Turn
+SUITE PASS outside does not spin with thumbturn
+SUITE PASS open from inside 88
+SUITE PASS line up (16.356, 20.400, 3.069)
+SUITE PASS walk into gallery (16.330, 20.400, 1.629)
+SUITE PASS close from gallery 0
+SUITE PASS back away (16.330, 20.400, 0.149)
+SUITE PASS head stairs (23.448, 20.400, 0.001)
+SUITE PASS landing (23.480, 20.400, -3.119)
+SUITE PASS turn (23.480, 20.400, -4.959)
+SUITE PASS half landing (29.240, 18.700, -5.000)
+SUITE PASS return flight (29.260, 18.700, -6.960)
+SUITE PASS down to 5F (23.500, 17.000, -7.000)
+SUITE PASS climb (29.220, 18.700, -7.000)
+SUITE PASS half turn (29.259, 18.700, -5.040)
+SUITE PASS back on 6F (23.499, 20.400, -5.000)
+SUITE PASS back in gallery (23.480, 20.400, 0.200)
+SUITE PASS find 606 (16.440, 20.400, 0.220)
+SUITE PASS outside handle (16.460, 20.400, 1.180)
+SUITE PASS docked key followed moving leaf
+SUITE PASS pull alone cannot open a locked door
+SUITE PASS reverse turn blocked
+SUITE PASS key springs home in its barrel
+SUITE PASS 89 degrees still closed: 89
+SUITE PASS key springs home in its barrel
+SUITE PASS extract directly into a normal grip
+SUITE PASS ordinary free rotation
+SUITE PASS ordinary free motion
+SUITE PASS drop and settle on corridor floor: (16.290, 20.412, 1.680)
+SUITE PASS no key, no entry
+SUITE PASS regrab same key from floor
+SUITE PASS throw key at floor, no tunnelling: (16.188, 20.402, 1.864)
+SUITE PASS recover after F throw
+SUITE PASS off-target secondary click cannot dock
+SUITE PASS reinsert without unlocking
+SUITE PASS clockwise 90 stop from hallway
+SUITE PASS latch opens at full turn: 9.99997
+SUITE PASS key springs home in its barrel
+SUITE PASS spring does not close leaf
+SUITE PASS close by the silver pull
+SUITE PASS closed door catches again
+SUITE PASS clockwise 90 stop from hallway
+SUITE PASS latch opens at full turn: 9.99997
+SUITE PASS key springs home in its barrel
+SUITE PASS spring does not close leaf
+SUITE PASS open from gallery 88
+SUITE PASS back through 606 (16.333, 20.400, 3.055)
+SUITE PASS inside (16.795, 20.400, 3.554)
+SUITE PASS C desk (16.840, 20.400, 6.834)
+SUITE PASS C drawer
+SUITE PASS balcony (16.840, 20.400, 8.954)
+SUITE PASS return from balcony (16.801, 20.400, 7.074)
+SUITE END checks=60 failures=0
+CORRIDOR BUILD Succeeded errors=0 bytes=321484521
+CORRIDOR APK Succeeded errors=0 warnings=5 bytes=673874551

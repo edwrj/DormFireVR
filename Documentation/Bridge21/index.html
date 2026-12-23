@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>21 幢连廊 · 宿舍楼实景对照</title>
+<style>
+:root{--ink:#163e39;--fine:#536c65;--teal:#145d53;--line:#cdd6ce;--paper:#f6f6f0;--accent:#b45432}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 "Microsoft YaHei","PingFang SC",sans-serif}
+main{max-width:1740px;margin:auto;padding:0 clamp(16px,3vw,64px) 22px}
+header,.row,.tabs,nav,.stack,.source,footer{display:flex;align-items:center;gap:10px}
+header,.row,footer{justify-content:space-between}
+header{padding:17px 0 14px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:13px}
+.logo{width:46px;height:43px}
+h1{font-size:clamp(21px,2vw,29px);letter-spacing:.04em;margin:0;font-weight:700}
+small,.micro{font:12px/1.5 Consolas,monospace;letter-spacing:.08em;color:var(--fine)}
+button,a{font:inherit;color:inherit;touch-action:manipulation}
+button{background:transparent;border:none;border-radius:6px;cursor:pointer;padding:7px 12px}
+button:hover{background:#e0e8e1}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+button[aria-pressed=true]{background:var(--teal);color:#fff}
+.tabs{padding:3px;gap:2px;border:1px solid var(--line);border-radius:9px;background:#edf0e9}
+.tabs button{font-size:14px;padding:6px 14px}
+#lead{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;padding:13px 0}
+.titleline{display:flex;align-items:center;gap:12px}
+.count{font:600 17px/1.2 Consolas,monospace;color:var(--accent);white-space:nowrap}
+h2{margin:0;font-size:clamp(18px,1.5vw,22px);font-weight:600}
+p{margin:4px 0 0;color:var(--fine);max-width:62em}
+#plan{height:91px;width:239px;border-left:1px solid var(--line);padding-left:14px}
+#plan text{font:11px "Microsoft YaHei",sans-serif;fill:var(--ink)}
+#plan[hidden]{display:none}
+.row{flex-wrap:wrap;padding:0 0 12px}
+nav{gap:4px;flex-wrap:wrap}
+nav button{font:600 15px/1.3 Consolas,monospace;min-width:37px;padding:8px 10px;background:#e8ece4}
+nav button[aria-current=true]{color:#fff;background:var(--teal)}
+#tools{display:flex;gap:8px;align-items:center}
+.arrow{border:1px solid #bfcfc6;background:#fff;line-height:1;font-size:18px;padding:8px 13px}
+#mode[hidden]{display:none}
+#photos{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.4vw,24px)}
+figure{min-width:0;margin:0}
+figcaption{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:6px;gap:8px}
+.source{font-size:14px;font-weight:600;gap:8px}
+.source::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+figure+figure .source::before{background:var(--teal)}
+.open{display:flex;align-items:center;justify-content:center;width:100%;height:min(34vw,calc(100dvh - 322px));min-height:320px;background:#e5e9e1;border-radius:7px;overflow:hidden;cursor:zoom-in}
+.open img{display:block;width:100%;height:100%;object-fit:contain}
+#photos.portrait .open{height:min(53vw,calc(100dvh - 315px))}
+#photos.single{grid-template-columns:1fr}
+#photos.single .open{height:min(55vw,calc(100dvh - 310px))}
+footer{margin-top:15px;border-top:1px solid var(--line);padding-top:12px;color:var(--fine);font-size:13px;flex-wrap:wrap}
+footer a{text-decoration:underline;text-underline-offset:4px}
+dialog{width:100vw;height:100dvh;max-height:none;max-width:none;padding:0;border:0;background:#102a26ed;color:white}
+dialog::backdrop{background:#12231e}
+dialog img{width:100%;height:100%;object-fit:contain;cursor:zoom-out}
+#close{position:absolute;right:16px;top:16px;border:1px solid #e9f4ea80;background:#142e2b;color:white;font-size:20px}
+@media(max-width:940px){
+#plan{width:201px}#tools{flex-wrap:wrap}.row{gap:9px}nav{gap:3px}nav button{padding:8px;min-width:32px}
+.open,#photos.portrait .open,#photos.single .open{height:36vw;min-height:255px}
+#photos.portrait .open{height:56vw}
+}
+@media(max-width:700px){
+header{flex-wrap:wrap;padding-top:12px;gap:12px}
+.logo{width:36px;height:36px}.tabs button{font-size:13px;padding:6px 10px}#lead{display:block;padding:14px 0}
+#plan,header small{display:none}#photos{display:block}figure+figure{margin-top:14px}
+.open,#photos.portrait .open,#photos.single .open{height:auto;min-height:0;max-height:76vh}
+.open img{height:auto;max-height:76vh}#tools{width:100%;gap:6px}#mode{margin-right:auto}
+nav{flex-wrap:nowrap;overflow:auto;padding:2px 0;width:100%}nav button{min-width:30px;flex:1;padding:8px 5px}
+p{font-size:14px}.micro{font-size:11px}footer{align-items:flex-start}
+}
+@media(max-width:399px){
+main{padding-inline:12px}nav{gap:2px}nav button{min-width:24px;font-size:13px;padding-inline:3px}
+.arrow{padding-inline:8px}#tools{gap:4px}#mode button{padding-inline:5px;font-size:12px}
+#mode{flex:1}#mode button{flex:auto}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 48 44" class="logo" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+      <path d="M2 41V4h11v37M35 41V4h11v37M13 22h22v11H13M0 41h48"/>
+      <path d="M5 10h5m-5 6h5m-5 6h5m-5 6h5m-5 6h5m28-24h5m-5 6h5m-5 6h5m-5 6h5m-5 6h5"/>
+      <path fill="#bb6845" stroke="none" d="M16 25h4v5h-4zm6 0h4v5h-4zm6 0h4v5h-4z"/>
+    </svg>
+    <h1>21 幢连廊</h1><small>DormFireVR　/　BuildingBridge21</small>
+  </div>
+  <div class="tabs" id="group" role="group" aria-label="查看范围">
+    <button>实拍对照</button><button>楼体巡查</button><button>Windows 走查</button>
+  </div>
+</header>
+<div id="lead">
+  <div aria-live="polite"><div class="titleline"><span class="count" id="count"></span><h2 id="title"></h2></div><p id="note"></p></div>
+  <svg id="plan" viewBox="0 0 228 100" role="img" aria-label="拍摄方向示意，上方是 21 幢，下方是 20 幢，校道在右">
+    <g fill="#dbe6db" stroke="#aac1b2"><rect x="6" y="3" width="183" height="21" rx="2"/><rect x="6" y="76" width="188" height="21" rx="2"/>
+      <rect x="21" y="34" width="35" height="32" rx="1"/><rect x="110" y="37" width="72" height="26" rx="2"/>
+    </g>
+    <path d="M146 14V86" stroke="#709e8f" stroke-width="9" opacity=".55"/>
+    <path d="M208 1V99" stroke="#d1dbce" stroke-width="12"/>
+    <g text-anchor="middle"><text x="78" y="17">21 幢</text><text x="78" y="91">20 幢</text>
+      <text x="38" y="54">驿站</text><text x="85" y="54">内院</text><text x="127" y="54">大厅</text>
+      <text x="221" y="45">校</text><text x="221" y="60">道</text></g>
+    <g id="pin"><path d="M0 0L22 -8V8Z" fill="#c45c35" opacity=".26"/><path d="M2 0H19l-5 -4m5 4l-5 4" stroke="#a74522" stroke-width="2" fill="none"/><circle r="4.3" fill="#b54b28" stroke="#fff" stroke-width="1.5"/></g>
+  </svg>
+</div>
+<div class="row">
+  <nav id="numbers" aria-label="视角编号"></nav>
+  <div id="tools"><div class="tabs" id="mode" role="group" aria-label="对照来源">
+    <button>实拍与新版</button><button>改前与新版</button><button>只看新版</button>
+  </div><button class="arrow" id="prev" aria-label="上一视角">←</button><button class="arrow" id="next" aria-label="下一视角">→</button></div>
+</div>
+<section id="photos" aria-label="画面对照"></section>
+<footer><span id="help"></span><span>← → 切换视角　·　点击放大　·　Esc 返回</span></footer>
+</main>
+<dialog id="zoom" aria-label="放大查看"><img alt=""><button id="close" aria-label="关闭大图">×</button></dialog>
+<script>
+const pictures={
+  "Before/01": "../../Refs/07_21栋桥下夹道/截图_Bridge21_Before_01.jpg",
+  "Before/02": "../../Refs/10_连廊/截图_Bridge21_Before_02.jpg",
+  "Before/03": "../../Refs/10_连廊/截图_Bridge21_Before_03.jpg",
+  "Before/04": "../../Refs/08_20栋桥下夹道/截图_Bridge21_Before_04.jpg",
+  "Before/05": "../../Refs/07_21栋桥下夹道/截图_Bridge21_Before_05.jpg",
+  "Before/06": "../../Refs/04_宿舍正门与雨棚/截图_Bridge21_Before_06.jpg",
+  "Before/07": "../../Refs/07_21栋桥下夹道/截图_Bridge21_Before_07.jpg",
+  "Before/08": "../../Refs/10_连廊/截图_Bridge21_Before_08.jpg",
+  "Before/09": "../../Refs/10_连廊/截图_Bridge21_Before_09.jpg",
+  "Before/10": "../../Refs/11_楼梯间与平台/截图_Bridge21_Before_10.jpg",
+  "Before/11": "../../Refs/10_连廊/截图_Bridge21_Before_11.jpg",
+  "Final/01": "../../Refs/07_21栋桥下夹道/截图_Bridge21_Final_01.jpg",
+  "Final/02": "../../Refs/10_连廊/截图_Bridge21_Final_02.jpg",
+  "Final/03": "../../Refs/10_连廊/截图_Bridge21_Final_03.jpg",
+  "Final/04": "../../Refs/08_20栋桥下夹道/截图_Bridge21_Final_04.jpg",
+  "Final/05": "../../Refs/07_21栋桥下夹道/截图_Bridge21_Final_05.jpg",
+  "Final/06": "../../Refs/04_宿舍正门与雨棚/截图_Bridge21_Final_06.jpg",
+  "Final/07": "../../Refs/07_21栋桥下夹道/截图_Bridge21_Final_07.jpg",
+  "Final/08": "../../Refs/10_连廊/截图_Bridge21_Final_08.jpg",
+  "Final/09": "../../Refs/10_连廊/截图_Bridge21_Final_09.jpg",
+  "Final/10": "../../Refs/11_楼梯间与平台/截图_Bridge21_Final_10.jpg",
+  "Final/11": "../../Refs/10_连廊/截图_Bridge21_Final_11.jpg",
+  "Final/Aerial": "../../Refs/03_宿舍楼外立面与屋顶/截图_Bridge21_Final_Aerial.jpg",
+  "Final/Court": "../../Refs/09_内院与驿站/截图_Bridge21_Final_Court.jpg",
+  "Final/Drain": "../../Refs/09_内院与驿站/截图_Bridge21_Final_Drain.jpg",
+  "Final/East": "../../Refs/03_宿舍楼外立面与屋顶/截图_Bridge21_Final_East.jpg",
+  "Final/Entrance": "../../Refs/04_宿舍正门与雨棚/截图_Bridge21_Final_Entrance.jpg",
+  "Final/Foyer": "../../Refs/05_宿舍大厅/截图_Bridge21_Final_Foyer.jpg",
+  "Final/Gallery": "../../Refs/10_连廊/截图_Bridge21_Final_Gallery.jpg",
+  "Final/Ground20": "../../Refs/08_20栋桥下夹道/截图_Bridge21_Final_Ground20.jpg",
+  "Final/Ground21": "../../Refs/07_21栋桥下夹道/截图_Bridge21_Final_Ground21.jpg",
+  "Final/North": "../../Refs/03_宿舍楼外立面与屋顶/截图_Bridge21_Final_North.jpg",
+  "Final/Outlook20": "../../Refs/10_连廊/截图_Bridge21_Final_Outlook20.jpg",
+  "Final/Rear": "../../Refs/03_宿舍楼外立面与屋顶/截图_Bridge21_Final_Rear.jpg",
+  "Final/Roof": "../../Refs/03_宿舍楼外立面与屋顶/截图_Bridge21_Final_Roof.jpg",
+  "Final/South": "../../Refs/03_宿舍楼外立面与屋顶/截图_Bridge21_Final_South.jpg",
+  "Final/Stair": "../../Refs/11_楼梯间与平台/截图_Bridge21_Final_Stair.jpg",
+  "Final/Tail": "../../Refs/12_寝室走廊/截图_Bridge21_Before_Tail.jpg",
+  "Final/Under": "../../Refs/07_21栋桥下夹道/截图_Bridge21_Final_Under.jpg",
+  "Final/West": "../../Refs/03_宿舍楼外立面与屋顶/截图_Bridge21_Final_West.jpg",
+  "Windows/20-606-Grab": "../../Refs/19_606寝室/截图_Bridge21_Windows_20-606-Grab.jpg",
+  "Windows/21-1F-Link": "../../Refs/10_连廊/截图_Bridge21_Windows_21-1F-Link.jpg",
+  "Windows/Bridge": "../../Refs/10_连廊/截图_Bridge21_Windows_Bridge.jpg",
+  "Windows/BridgeReturn": "../../Refs/10_连廊/截图_Bridge21_Windows_BridgeReturn.jpg",
+  "Windows/BridgeStart": "../../Refs/10_连廊/截图_Bridge21_Windows_BridgeStart.jpg",
+  "Windows/Campus-return": "../../Refs/02_校园与校道/截图_Bridge21_Windows_Campus-return.jpg",
+  "Windows/Court20": "../../Refs/08_20栋桥下夹道/截图_Bridge21_Windows_Court20.jpg",
+  "Windows/Court21": "../../Refs/07_21栋桥下夹道/截图_Bridge21_Windows_Court21.jpg",
+  "Windows/CourtDoor": "../../Refs/07_21栋桥下夹道/截图_Bridge21_Windows_CourtDoor.jpg",
+  "Windows/CourtStart": "../../Refs/07_21栋桥下夹道/截图_Bridge21_Windows_CourtStart.jpg",
+  "Windows/Glass-to-street": "../../Refs/10_连廊/截图_Bridge21_Windows_Glass-to-street.jpg",
+  "Windows/Glass-to-yard": "../../Refs/10_连廊/截图_Bridge21_Windows_Glass-to-yard.jpg",
+  "Windows/PorchStart": "../../Refs/04_宿舍正门与雨棚/截图_Bridge21_Windows_PorchStart.jpg",
+  "Windows/StairStart": "../../Refs/11_楼梯间与平台/截图_Bridge21_Windows_StairStart.jpg",
+  "ref/01": "../../Refs/07_21栋桥下夹道/实拍_Bridge21_01_内院方向.jpg",
+  "ref/02": "../../Refs/10_连廊/实拍_Bridge21_02_21栋往大厅.jpg",
+  "ref/03": "../../Refs/10_连廊/实拍_Bridge21_03_大厅交接处.jpg",
+  "ref/04": "../../Refs/08_20栋桥下夹道/实拍_Bridge21_04_20栋夹道.jpg",
+  "ref/05": "../../Refs/07_21栋桥下夹道/实拍_Bridge21_05_桥底侧门.jpg",
+  "ref/06": "../../Refs/04_宿舍正门与雨棚/实拍_Bridge21_06_平台回望校道.jpg",
+  "ref/07": "../../Refs/07_21栋桥下夹道/实拍_Bridge21_07_21栋夹道.jpg",
+  "ref/08": "../../Refs/10_连廊/实拍_Bridge21_08_东窗看校道.jpg",
+  "ref/09": "../../Refs/10_连廊/实拍_Bridge21_09_西窗看阳台.jpg",
+  "ref/10": "../../Refs/11_楼梯间与平台/实拍_Bridge21_10_半层平台.jpg",
+  "ref/11": "../../Refs/10_连廊/实拍_Bridge21_11_西窗看驿站.jpg"
+};
+const reference=[
+  ["沿桥下走进内院","站在 21 幢连廊下朝驿站看。左侧为低层附房，右侧依次是风管、弧形窗罩和空调外机。",149,30,180],
+  ["从 21 幢走向大厅","从 106 对面进入，方格吊顶和展板延伸到接缝。封闭段接上带窗桥跨，地面保持同一标高。",145,14,90],
+  ["连廊与大厅交接处","面向 20 幢，楼梯和浅青色柱子在左，消防柜在右。两排水桶靠左侧窗台，中间留出连续通道。",146,26,90],
+  ["20 幢一侧的夹道","“开物 20 舍”牌在左，右边是大厅。桥下的造型店招和另一侧的洗衣店分属不同入口。",205,70,180],
+  ["桥底与双扇侧门","从校道往里仰看，四扇窗在上，门、过梁和风管在下。首层可以直接通往内院。",163,30,180],
+  ["正门平台回看校道","沿花坛压顶看下去，踏步落到校道，另一侧保留通往正门的坡道。",185,55,68],
+  ["21 幢一侧的夹道","从校道往里看，大厅在左、21 幢在右。自行车沿墙停放，穿过上方的封闭连廊可到达驿站。",204,30,180],
+  ["连廊东窗望向校道","面对校道时，21 幢阳台出现在左边，大厅砖墙在右边。深绿窗框分成四格。",146,30,0],
+  ["西窗俯看 21 幢阳台","回身向内院看，右侧是白色挑沿、青绿栏杆与底层弧形窗罩。左边低屋顶留出视线，远处是驿站卷帘门。",142,30,184],
+  ["楼梯半层平台","靠外墙的整高玻璃窗前设有黑色护栏。窗台收边、侧墙出口牌与踏步方向保持一致。",184,18,15],
+  ["隔窗看向驿站","与第 9 张同侧，往后退一步。对楼、附房、内院和近处扇形防护架同时入镜。",147,30,180]
+];
+const survey=[
+  ["楼群与屋顶","两栋平行宿舍由大厅和两段短桥连接。连廊跨过两条夹道，低屋面和后方驿站之间保留内院。","Aerial","从校道一侧看楼群","Roof","俯看院落与屋顶"],
+  ["正门与大厅","正门台阶、坡道和门洞均可通行。大厅两侧的楼梯先上短梯段，再转向连廊。","Entrance","校道正面","Foyer","入口望向服务台"],
+  ["楼梯与栏杆","两段踏步在半层转角处衔接，栏杆沿楼梯坡度上行，到平台后接水平护栏。","Stair","半层仰看","Gallery","上层通道"],
+  ["两侧夹道","对照 21 幢与 20 幢的一层窗罩、沿墙设备和阳台挑沿，首层外窗与室内细节独立。","Ground21","21 幢首层","Ground20","20 幢首层"],
+  ["院内与驿站","夹道从低层附房两边穿过，在驿站前连通。远端建筑的深度按现有地图估算。","Court","回望连廊","Drain","通往驿站"],
+  ["双向看连廊","从 20 幢向 21 幢看，楼梯换到右侧。桥下反向的视角能看到靠墙停放的车辆。","Outlook20","从 20 幢回望","Under","桥下回望校道"],
+  ["山墙与楼梯窗","面向大厅时，20 幢在左，21 幢在右。两侧楼号、玻璃梯间和后端开窗分别核对。","East","校道侧","West","楼尾侧"],
+  ["外立面","复查阳台分隔、栏杆、空调外机及连续的层间板。","North","21 幢外侧","South","20 幢外侧"]
+];
+const player=[
+  ["走进 21 幢连廊","左图从走廊入口望向大厅。右图为连廊快捷起点，前方是 20 幢。","21-1F-Link","106 对面","BridgeStart","从 21 幢连廊开始"],
+  ["从桥上穿过大厅","沿连廊前进再转身，核对两侧的窗、栏杆与楼梯朝向。","Bridge","走向 20 幢","BridgeReturn","回望 21 幢"],
+  ["两面窗外的景象","站在同一段连廊上转身。校道和内院都由当前场景直接渲染。","Glass-to-street","朝校道","Glass-to-yard","朝内院"],
+  ["从校道走到桥下","从 21 幢桥下快捷起点出发，经过靠墙的自行车，走到连廊下方。","CourtStart","洗衣店一侧","CourtDoor","桥下入口"],
+  ["穿过内院到 20 幢","从 21 幢下方前行，绕过附房、经过驿站，再从另一边回到校道。","Court21","从 21 幢桥下向内","Court20","从校道回看 20 幢"],
+  ["从校道回到宿舍","两幢之间是共用大厅。正门前保留台阶与坡道，中央通行带正对服务台。","Campus-return","校园一侧","PorchStart","正门起点"],
+  ["从楼梯到寝室","检查楼梯平台与跨楼后进入寝室的操作。右图是到达 20 幢 606 后实际拿起的本子。","StairStart","四楼下方半层","20-606-Grab","20 幢 606"]
+];
+const lists=[reference,survey,player], $=id=>document.getElementById(id), two=i=>String(i).padStart(2,"0");
+let group=0, mode=0, current=[2,0,0];
+const counts=$("numbers"), controls=$("mode"), gallery=$("photos"), zoom=$("zoom");
+function panel(src,title,note){
+  const fig=document.createElement("figure"), cap=document.createElement("figcaption");
+  const label=document.createElement("span"), detail=document.createElement("span");
+  label.className="source";label.textContent=title;detail.className="micro";detail.textContent=note;
+  cap.append(label,detail);
+  const link=document.createElement("a"),img=new Image();
+  link.className="open";link.href=src;link.setAttribute("aria-label","放大"+title);
+  img.alt=title+" · "+$("title").textContent;img.src=src;
+  link.onclick=e=>{
+    e.preventDefault();
+    const full=zoom.querySelector("img");full.src=img.src;full.alt=img.alt;
+    zoom.showModal();
+  };
+  img.onerror=()=>{
+    if(!img.isConnected)return;
+    link.replaceWith(document.createTextNode("当前目录未找到"+title+"。可切换其他对照方式。"));
+  };
+  link.append(img);fig.append(cap,link);gallery.append(fig);
+}
+function draw(){
+  const list=lists[group], pos=current[group], item=list[pos], id=two(pos+1);
+  $("title").textContent=item[0];$("note").textContent=item[1];$("count").textContent=id+" / "+two(list.length);
+  $("plan").toggleAttribute("hidden",group!==0);controls.hidden=group!==0;
+  for(const [i,b] of [...$("group").children].entries())b.setAttribute("aria-pressed",i===group);
+  for(const [i,b] of [...controls.children].entries())b.setAttribute("aria-pressed",i===mode);
+  if(counts.childElementCount!==list.length){
+    counts.replaceChildren();
+    list.forEach((data,i)=>{
+      const button=document.createElement("button");
+      button.textContent=two(i+1);button.title=data[0];button.setAttribute("aria-label",two(i+1)+" "+data[0]);
+      button.onclick=()=>{current[group]=i;draw()};counts.append(button);
+    });
+  }
+  for(const [i,b] of [...counts.children].entries())b.setAttribute("aria-current",i===pos);
+  const active=counts.children[pos];
+  if(counts.scrollWidth>counts.clientWidth)counts.scrollLeft+=active.getBoundingClientRect().left-counts.getBoundingClientRect().left-counts.clientWidth/2+active.offsetWidth/2;
+  gallery.replaceChildren();
+  gallery.className=group!==0?"":mode===2?"single":[3,4,6].includes(pos)?"portrait":"";
+  if(group===0){
+    $("pin").setAttribute("transform","translate("+item[2]+" "+item[3]+") rotate("+item[4]+")");
+    if(mode===0)panel(pictures["ref/"+id],"现场照片","原图 "+id);
+    if(mode===1)panel(pictures["Before/"+id],"改前 · 编辑器","BuildingUnified");
+    panel(pictures["Final/"+id],"新版 · 编辑器","BuildingBridge21");
+    $("help").textContent=mode===1?"改前与新版的机位略有调整。旧视角中的遮挡按原样保留。":"编号对应原图顺序，示意图标出视线方向。尺寸按实拍和原楼体估算。";
+  }else{
+    const path=group===1?"Final/":"Windows/", label=group===1?"Unity 编辑器":"Windows 独立包";
+    panel(pictures[path+item[2]],item[3],label);panel(pictures[path+item[4]],item[5],label);
+    $("help").textContent=group===1?"从楼体外部和公共区域检查两栋楼的衔接。":"画面来自 Windows 独立包的键鼠走查。可从新版目录的快捷方式进入。";
+  }
+}
+function step(delta){
+  const n=lists[group].length;
+  current[group]=(current[group]+n+delta)%n;draw();
+}
+[...$("group").children].forEach((b,i)=>b.onclick=()=>{group=i;draw()});
+[...controls.children].forEach((b,i)=>b.onclick=()=>{mode=i;draw()});
+$("next").onclick=()=>step(1);$("prev").onclick=()=>step(-1);
+document.addEventListener("keydown",e=>{
+  if(zoom.open||e.altKey||e.metaKey||e.ctrlKey)return;
+  if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();step(e.key==="ArrowLeft"?-1:1)}
+});
+zoom.addEventListener("click",()=>zoom.close());
+draw();
+</script>
+</body>
+</html>

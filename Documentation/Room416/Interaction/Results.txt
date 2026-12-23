@@ -1,0 +1,61 @@
+Room 416 R3 / Unity 6000.3.21f1 / 2026-12-14
+Editor Play Mode / XRI simulated devices
+VR PASS both skins body=(0.080, 0.000, 1.220) hands=(-0.140, 1.380, 1.646)/(0.239, 1.380, 1.672)
+VR PASS locked body=(-0.120, 0.000, 0.720) hands=(0.170, 1.030, 0.340)/(-0.052, 0.943, 0.308)
+VR PASS twist body=(-0.120, 0.000, 0.720) hands=(0.170, 1.030, 0.340)/(-0.052, 0.943, 0.308)
+VR PASS pull 19.80528 body=(-0.120, 0.000, 0.720) hands=(0.170, 1.030, 0.340)/(-0.052, 0.943, 0.550)
+VR PASS released body=(-0.120, 0.000, 0.720) hands=(0.170, 1.030, 0.340)/(-0.052, 0.943, 0.550)
+VR PASS left regrab and close body=(-0.120, 0.000, 0.720) hands=(-0.090, 0.943, 0.250)/(-0.300, 1.000, 0.610)
+VR PASS exclusive body=(-0.085, 0.000, 0.510) hands=(-0.080, 0.940, 0.200)/(-0.050, 0.943, 0.202)
+VR PASS body stop 12.27596 body=(-0.085, 0.000, 0.510) hands=(-0.080, 0.940, 0.200)/(-0.050, 0.943, 0.432)
+VR PASS lost tracking body=(-0.085, 0.000, 0.510) hands=(-0.080, 0.940, 0.200)/(-0.050, 0.943, 0.432)
+VR PASS drawer open -0.8100001 body=(-0.470, 0.000, 4.680) hands=(-1.296, 0.910, 4.370)/(-0.667, 0.710, 4.860)
+VR PASS lift (-1.37, 0.92, 4.37) body=(-0.470, 0.000, 4.680) hands=(-1.296, 0.910, 4.370)/(-0.667, 0.710, 4.860)
+VR PASS insert (-0.96, 0.65, 4.86) body=(-0.470, 0.000, 4.680) hands=(-0.880, 0.942, 4.850)/(-0.667, 0.710, 4.860)
+VR PASS stored shut body=(-0.470, 0.000, 4.680) hands=(-0.880, 0.942, 4.850)/(-1.052, 0.710, 4.860)
+VR PASS stored re-open body=(-0.470, 0.000, 4.680) hands=(-0.880, 0.942, 4.850)/(-0.656, 0.710, 4.860)
+VR PASS retrieve body=(-0.470, 0.000, 4.680) hands=(-0.940, 0.781, 4.860)/(-0.710, 0.930, 5.100)
+VR PASS desk return (-1.37, 0.78, 4.37) body=(-0.470, 0.000, 4.680) hands=(-1.290, 0.956, 4.370)/(-0.710, 0.930, 5.100)
+VR PASS partial slide body=(-0.470, 0.000, 4.680) hands=(-1.290, 0.956, 4.370)/(-0.845, 0.706, 4.862)
+VR PASS focus loss requires fresh press body=(-0.470, 0.000, 4.680) hands=(-1.290, 0.956, 4.370)/(-0.859, 0.706, 4.862)
+VR PASS overreach releases body=(-0.470, 0.000, 4.680) hands=(-1.290, 0.956, 4.370)/(-0.769, 0.704, 4.862)
+VR PASS fresh regrab body=(-0.470, 0.000, 4.680) hands=(-1.290, 0.956, 4.370)/(-1.119, 0.704, 4.862)
+VR PASS hand blocked by front body=(-0.470, 0.000, 4.680) hands=(-1.290, 0.956, 4.370)/(-1.126, 0.678, 4.862)
+VR END failures=0
+Win64 standalone / synthetic mouse
+416BUILD Succeeded errors=0 bytes=293935271
+POINTER PASS unlock (-0.17, -0.50, -0.85)
+POINTER PASS pull (0.00, 335.50, 0.00)
+POINTER PASS shut
+POINTER PASS drawer (-0.81, 0.68, 4.86)
+POINTER PASS book (-1.39, 0.92, 4.36)
+POINTER PASS insert (-0.96, 0.65, 4.86)
+POINTER PASS close with book (-1.22, 0.68, 4.86)
+POINTER PASS reopen
+POINTER PASS retrieve
+POINTER PASS return
+POINTER END errors=0
+Win64 standalone / synthetic keyboard and mouse
+416CHECK PASS spawn (0.080, 0.000, 1.220)
+416CHECK PASS materials (0.080, 0.000, 1.220)
+416CHECK PASS approach door (-0.445, 0.000, 0.617)
+416CHECK PASS door closed (-0.459, 0.000, 0.328)
+416CHECK PASS turn (0.010, 0.000, 1.505)
+416CHECK PASS desk 1 (0.366, 0.000, 2.221)
+416CHECK PASS desk 4 (-0.366, 0.000, 2.268)
+416CHECK PASS ladder aisle (-0.007, 0.000, 3.448)
+416CHECK PASS desk 3 (-0.387, 0.000, 4.551)
+416CHECK PASS desk 2 (0.346, 0.000, 4.587)
+416CHECK PASS approach balcony (0.045, 0.000, 5.611)
+416CHECK PASS threshold (0.031, 0.000, 6.577)
+416CHECK PASS balcony right, former washer area (1.363, 0.000, 6.628)
+416CHECK PASS back to centre (0.063, 0.000, 6.630)
+416CHECK PASS balcony (0.033, 0.000, 7.162)
+416CHECK PASS railing (0.030, 0.000, 7.382)
+416CHECK PASS re-enter bedroom (0.030, 0.000, 5.515)
+416CHECK PASS back to entry (0.030, 0.000, 1.248)
+416CHECK DONE 18 errors 0
+Android build only / aapt2 manifest and native code
+VRBUILD Succeeded errors=0 bytes=683932452
+arm64-v8a / UnityPlayerActivity / use.pxr.sdk / XR Platform_3.4.0
+Room416-R3.apk SHA256 537828F7EEA332EDF35D028BD60B4DCEF1DB94B45D410B320E9C3CAAD8DC4854

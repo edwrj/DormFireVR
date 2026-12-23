@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+<rect x="0" y="0" width="1440" height="900" fill="#faf9f4" stroke="none" stroke-width="1.6"/>
+<text x="64" y="54" fill="#13736a" text-anchor="start" font-size="17" font-family="Microsoft YaHei, sans-serif">DORM FIRE    /    011     +     DESIGN     /     4</text>
+<text x="64" y="110" fill="#153443" text-anchor="start" font-size="37" font-family="Microsoft YaHei, sans-serif">地面层与共用大厅</text>
+<text x="1370" y="106" fill="#bc5a3c" text-anchor="end" font-size="19" font-family="Microsoft YaHei, sans-serif">21 栋    /    0F    +0.00</text>
+<path d="M64 141 L1376 141" fill="none" stroke="#153443" stroke-width="2"/>
+<rect x="90" y="192" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="90" y="192" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="135" y="281" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">002</text>
+<path d="M123 358 L147 358" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="90" y="414" width="90" height="166" fill="#d4e8df" stroke="#153443" stroke-width="1.6"/>
+<text x="135" y="503" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">淋浴</text>
+<path d="M123 414 L147 414" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="180" y="192" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="180" y="192" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="225" y="281" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">004</text>
+<path d="M213 358 L237 358" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="180" y="414" width="90" height="166" fill="#ccd5d8" stroke="#153443" stroke-width="1.6"/>
+<path d="M186 456 L264 456" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M186 464 L264 464" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M186 472 L264 472" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M186 480 L264 480" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M186 488 L264 488" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M186 496 L264 496" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M186 504 L264 504" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M186 512 L264 512" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M186 520 L264 520" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M186 528 L264 528" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M186 536 L264 536" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M225 456 L225 536" fill="none" stroke="#153443" stroke-width="2"/>
+<text x="225" y="564" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">西梯</text>
+<path d="M213 414 L237 414" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="270" y="192" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="270" y="192" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="315" y="281" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">006</text>
+<path d="M303 358 L327 358" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="270" y="414" width="90" height="166" fill="#d4e8df" stroke="#153443" stroke-width="1.6"/>
+<text x="315" y="503" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">盥洗</text>
+<path d="M303 414 L327 414" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="360" y="192" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="360" y="192" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="405" y="281" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">008</text>
+<path d="M393 358 L417 358" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="360" y="414" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="360" y="548" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="405" y="503" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">007</text>
+<path d="M393 414 L417 414" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="450" y="192" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="450" y="192" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="495" y="281" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">010</text>
+<path d="M483 358 L507 358" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="450" y="414" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="450" y="548" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="495" y="503" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">009</text>
+<path d="M483 414 L507 414" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="540" y="192" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="540" y="192" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="585" y="281" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">012</text>
+<path d="M573 358 L597 358" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="540" y="414" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="540" y="548" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="585" y="503" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">011</text>
+<path d="M573 414 L597 414" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="630" y="192" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="630" y="192" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="675" y="281" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">014</text>
+<path d="M663 358 L687 358" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="630" y="414" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="630" y="548" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="675" y="503" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">013</text>
+<path d="M663 414 L687 414" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="720" y="192" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="720" y="192" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="765" y="281" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">016</text>
+<path d="M753 358 L777 358" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="720" y="414" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="720" y="548" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="765" y="503" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">015</text>
+<path d="M753 414 L777 414" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="810" y="192" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="810" y="192" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="855" y="281" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">018</text>
+<path d="M843 358 L867 358" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="810" y="414" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="810" y="548" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="855" y="503" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">017</text>
+<path d="M843 414 L867 414" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="900" y="192" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="900" y="192" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="945" y="281" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">020</text>
+<path d="M933 358 L957 358" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="900" y="414" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="900" y="548" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="945" y="503" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">019</text>
+<path d="M933 414 L957 414" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="990" y="192" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="990" y="192" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="1035" y="281" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">022</text>
+<path d="M1023 358 L1047 358" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="990" y="414" width="90" height="166" fill="#d4e8df" stroke="#153443" stroke-width="1.6"/>
+<text x="1035" y="503" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">值班</text>
+<path d="M1023 414 L1047 414" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="1080" y="192" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="1080" y="192" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="1125" y="281" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">024</text>
+<path d="M1113 358 L1137 358" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="1080" y="414" width="90" height="166" fill="#d4e8df" stroke="#153443" stroke-width="1.6"/>
+<text x="1125" y="503" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">卫生间</text>
+<path d="M1113 414 L1137 414" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="1170" y="192" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="1170" y="192" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="1215" y="281" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">026</text>
+<path d="M1203 358 L1227 358" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="1170" y="414" width="90" height="166" fill="#ccd5d8" stroke="#153443" stroke-width="1.6"/>
+<path d="M1176 456 L1254 456" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M1176 464 L1254 464" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M1176 472 L1254 472" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M1176 480 L1254 480" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M1176 488 L1254 488" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M1176 496 L1254 496" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M1176 504 L1254 504" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M1176 512 L1254 512" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M1176 520 L1254 520" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M1176 528 L1254 528" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M1176 536 L1254 536" fill="none" stroke="#849194" stroke-width="1"/>
+<path d="M1215 456 L1215 536" fill="none" stroke="#153443" stroke-width="2"/>
+<text x="1215" y="564" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">东梯</text>
+<path d="M1203 414 L1227 414" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="1260" y="192" width="90" height="166" fill="#f2e7d7" stroke="#153443" stroke-width="1.6"/>
+<rect x="1260" y="192" width="90" height="32" fill="#e8c3b2" stroke="#153443" stroke-width="1.6"/>
+<text x="1305" y="281" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">028</text>
+<path d="M1293 358 L1317 358" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="1260" y="414" width="90" height="166" fill="#d4e8df" stroke="#153443" stroke-width="1.6"/>
+<text x="1305" y="503" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">清洁</text>
+<path d="M1293 414 L1317 414" fill="none" stroke="#13736a" stroke-width="6"/>
+<rect x="90" y="358" width="1260" height="56" fill="#fff7df" stroke="#153443" stroke-width="1.6"/>
+<text x="720" y="393" fill="#153443" text-anchor="middle" font-size="19" font-family="Microsoft YaHei, sans-serif">中央走廊    ·    2.44 净宽    /    两端封闭门</text>
+<rect x="253" y="408" width="15" height="6" fill="#bc5a3c" stroke="#153443" stroke-width="1.6"/>
+<rect x="1243" y="408" width="15" height="6" fill="#bc5a3c" stroke="#153443" stroke-width="1.6"/>
+<text x="720" y="178" fill="#153443" text-anchor="middle" font-size="17" font-family="Microsoft YaHei, sans-serif">14 × 4.20  =  58.80</text>
+<rect x="990" y="613" width="72" height="175" fill="#ccd5d8" stroke="#153443" stroke-width="1.6"/>
+<rect x="1062" y="613" width="270" height="175" fill="#f1ebdc" stroke="#153443" stroke-width="1.6"/>
+<rect x="1062" y="627" width="147" height="28" fill="#ccd5d8" stroke="#153443" stroke-width="1.6"/>
+<text x="1135" y="648" fill="#153443" text-anchor="middle" font-size="16" font-family="Microsoft YaHei, sans-serif">大厅楼梯</text>
+<rect x="1062" y="749" width="147" height="28" fill="#ccd5d8" stroke="#153443" stroke-width="1.6"/>
+<text x="1135" y="770" fill="#153443" text-anchor="middle" font-size="16" font-family="Microsoft YaHei, sans-serif">大厅楼梯</text>
+<text x="1026" y="708" fill="#153443" text-anchor="middle" font-size="16" font-family="Microsoft YaHei, sans-serif">底层</text>
+<text x="1184" y="708" fill="#153443" text-anchor="middle" font-size="20" font-family="Microsoft YaHei, sans-serif">前台</text>
+<text x="1290" y="708" fill="#153443" text-anchor="middle" font-size="16" font-family="Microsoft YaHei, sans-serif">入口</text>
+<text x="90" y="659" fill="#13736a" text-anchor="start" font-size="22" font-family="Microsoft YaHei, sans-serif">局部示意    /    右图为两栋之间的大厅</text>
+<text x="90" y="712" fill="#153443" text-anchor="start" font-size="20" font-family="Microsoft YaHei, sans-serif">两栋 0F 与大厅之间无直接开口。楼梯底为锁门。</text>
+<text x="90" y="764" fill="#153443" text-anchor="start" font-size="19" font-family="Microsoft YaHei, sans-serif">两座内部楼梯均独立于大厅两侧的直跑楼梯。</text>
+<path d="M64 817 L1376 817" fill="none" stroke="#153443" stroke-width="2"/>
+<text x="64" y="861" fill="#13736a" text-anchor="start" font-size="18" font-family="Microsoft YaHei, sans-serif">建筑设计图    /    尺寸单位 m    /    场景 +X 向右，平面 +Z 向上</text>
+<text x="1376" y="861" fill="#153443" text-anchor="end" font-size="17" font-family="Microsoft YaHei, sans-serif">2026.12.13    ·    游戏空间推定，非现场测绘或疏散指引</text>
+</svg>

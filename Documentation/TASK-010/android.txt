@@ -1,0 +1,29 @@
+VRBUILD Succeeded errors=0 bytes=653324023
+APK bytes 43318687
+SHA256 88B36ADAC8BE85640E8C707017B5DDD8B9ABEB96DE6CB5EFEF5FBEC989BF4771
+package: name='com.dormfire.dormfirevr' versionCode='1' versionName='0.1.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'29'
+targetSdkVersion:'36'
+launchable-activity: name='com.unity3d.player.UnityPlayerActivity'  label='' icon=''
+native-code: 'arm64-v8a'
+lib/arm64-v8a/libPICO_TOBAPI.so
+lib/arm64-v8a/libPicoAmbisonicDecoder.so
+lib/arm64-v8a/libPicoAudioRouter.so
+lib/arm64-v8a/libPicoAudioSDKUnityNativePlugin.so
+lib/arm64-v8a/libPicoSpatializer.so
+lib/arm64-v8a/libPxrPlatform.so
+lib/arm64-v8a/libil2cpp.so
+lib/arm64-v8a/libpxrplatformloader.so
+        A: android:name(0x01010003)="pvr.app.type" (Raw: "pvr.app.type")
+        A: android:name(0x01010003)="pvr.app.splash" (Raw: "pvr.app.splash")
+        A: android:name(0x01010003)="PICO.swift.feature" (Raw: "PICO.swift.feature")
+        A: android:name(0x01010003)="pvr.app.secure_mr" (Raw: "pvr.app.secure_mr")
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+APK scene string check: globalgamemanagers contains DormRoom_Graybox. level0 contains DormRoom_Graybox and C_Ground.

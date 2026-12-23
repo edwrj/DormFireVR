@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1440" viewBox="0 0 1200 1440"><g font-family="Microsoft YaHei,SimHei,sans-serif">
+<rect x="0" y="0" width="1200" height="1440" fill="#f9f8f3" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<rect x="0" y="0" width="1200" height="8" fill="#08786e" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<text x="46" y="59" font-size="34" font-weight="700" fill="#203949" text-anchor="start">01    四人间与独立阳台</text>
+<text x="1150" y="55" font-size="20" font-weight="600" fill="#597481" text-anchor="end">DormFireVR    /    TASK-004     •     P–01</text>
+<path d="M46 85 L1154 85" stroke="#597481" stroke-width="1"/>
+<rect x="190" y="150" width="600" height="225" fill="#e4edeb" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<rect x="190" y="375" width="600" height="930" fill="#fffcf5" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<rect x="407.5" y="375" width="165" height="765" fill="#d8eee8" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<rect x="174" y="150" width="16" height="1171" fill="#203949" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<rect x="790" y="150" width="16" height="1171" fill="#203949" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<rect x="174" y="1305" width="241" height="16" fill="#203949" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<rect x="565" y="1305" width="241" height="16" fill="#203949" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<path d="M190 150 L790 150" stroke="#08786e" stroke-width="9"/>
+<path d="M190 160 L790 160" stroke="#08786e" stroke-width="2"/>
+<path d="M190 150 L190 160" stroke="#08786e" stroke-width="2"/>
+<path d="M220 150 L220 160" stroke="#08786e" stroke-width="2"/>
+<path d="M250 150 L250 160" stroke="#08786e" stroke-width="2"/>
+<path d="M280 150 L280 160" stroke="#08786e" stroke-width="2"/>
+<path d="M310 150 L310 160" stroke="#08786e" stroke-width="2"/>
+<path d="M340 150 L340 160" stroke="#08786e" stroke-width="2"/>
+<path d="M370 150 L370 160" stroke="#08786e" stroke-width="2"/>
+<path d="M400 150 L400 160" stroke="#08786e" stroke-width="2"/>
+<path d="M430 150 L430 160" stroke="#08786e" stroke-width="2"/>
+<path d="M460 150 L460 160" stroke="#08786e" stroke-width="2"/>
+<path d="M490 150 L490 160" stroke="#08786e" stroke-width="2"/>
+<path d="M520 150 L520 160" stroke="#08786e" stroke-width="2"/>
+<path d="M550 150 L550 160" stroke="#08786e" stroke-width="2"/>
+<path d="M580 150 L580 160" stroke="#08786e" stroke-width="2"/>
+<path d="M610 150 L610 160" stroke="#08786e" stroke-width="2"/>
+<path d="M640 150 L640 160" stroke="#08786e" stroke-width="2"/>
+<path d="M670 150 L670 160" stroke="#08786e" stroke-width="2"/>
+<path d="M700 150 L700 160" stroke="#08786e" stroke-width="2"/>
+<path d="M730 150 L730 160" stroke="#08786e" stroke-width="2"/>
+<path d="M760 150 L760 160" stroke="#08786e" stroke-width="2"/>
+<path d="M790 150 L790 160" stroke="#08786e" stroke-width="2"/>
+<rect x="730" y="202.5" width="60" height="135" fill="#c1dedc" stroke="#08786e" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M740 218 L780 218" stroke="#08786e" stroke-width="1"/>
+<path d="M740 233 L780 233" stroke="#08786e" stroke-width="1"/>
+<path d="M740 248 L780 248" stroke="#08786e" stroke-width="1"/>
+<path d="M740 263 L780 263" stroke="#08786e" stroke-width="1"/>
+<path d="M740 278 L780 278" stroke="#08786e" stroke-width="1"/>
+<path d="M740 293 L780 293" stroke="#08786e" stroke-width="1"/>
+<path d="M740 308 L780 308" stroke="#08786e" stroke-width="1"/>
+<path d="M740 323 L780 323" stroke="#08786e" stroke-width="1"/>
+<text x="470" y="242" font-size="25" font-weight="700" fill="#203949" text-anchor="middle">独立阳台</text>
+<text x="470" y="275" font-size="20" font-weight="400" fill="#597481" text-anchor="middle">4.00 × 1.50</text>
+<rect x="190" y="368" width="120" height="14" fill="#203949" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<rect x="670" y="368" width="120" height="14" fill="#203949" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<rect x="310" y="370" width="90" height="6" fill="#b8e4dd" stroke="#08786e" stroke-width="2" stroke-dasharray="none"/>
+<rect x="400" y="374" width="90" height="6" fill="#b8e4dd" stroke="#08786e" stroke-width="2" stroke-dasharray="none"/>
+<rect x="490" y="374" width="90" height="6" fill="#b8e4dd" stroke="#08786e" stroke-width="2" stroke-dasharray="none"/>
+<rect x="580" y="370" width="90" height="6" fill="#b8e4dd" stroke="#08786e" stroke-width="2" stroke-dasharray="none"/>
+<path d="M310 350 L670 350" stroke="#08786e" stroke-width="2"/>
+<path d="M310 343 L310 357" stroke="#08786e" stroke-width="2"/>
+<path d="M670 343 L670 357" stroke="#08786e" stroke-width="2"/>
+<text x="490" y="341" font-size="18" font-weight="700" fill="#08786e" text-anchor="middle">2.40  玻璃门组</text>
+<path d="M285 389 L291 403" stroke="#986b48" stroke-width="4"/>
+<path d="M292 389 L298 403" stroke="#986b48" stroke-width="4"/>
+<path d="M299 389 L305 403" stroke="#986b48" stroke-width="4"/>
+<path d="M306 389 L312 403" stroke="#986b48" stroke-width="4"/>
+<path d="M313 389 L319 403" stroke="#986b48" stroke-width="4"/>
+<path d="M320 389 L326 403" stroke="#986b48" stroke-width="4"/>
+<path d="M327 389 L333 403" stroke="#986b48" stroke-width="4"/>
+<path d="M334 389 L340 403" stroke="#986b48" stroke-width="4"/>
+<path d="M341 389 L347 403" stroke="#986b48" stroke-width="4"/>
+<path d="M634 389 L640 403" stroke="#986b48" stroke-width="4"/>
+<path d="M641 389 L647 403" stroke="#986b48" stroke-width="4"/>
+<path d="M648 389 L654 403" stroke="#986b48" stroke-width="4"/>
+<path d="M655 389 L661 403" stroke="#986b48" stroke-width="4"/>
+<path d="M662 389 L668 403" stroke="#986b48" stroke-width="4"/>
+<path d="M669 389 L675 403" stroke="#986b48" stroke-width="4"/>
+<path d="M676 389 L682 403" stroke="#986b48" stroke-width="4"/>
+<path d="M683 389 L689 403" stroke="#986b48" stroke-width="4"/>
+<path d="M690 389 L696 403" stroke="#986b48" stroke-width="4"/>
+<text x="490" y="455" font-size="18" font-weight="600" fill="#08786e" text-anchor="middle">中央开口目标 1.20</text>
+<rect x="190" y="825" width="150" height="315" fill="#f3e9d8" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="190" y="1057.5" width="90" height="82.5" fill="#ebce9f" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="235" y="1105.5" font-size="17" font-weight="400" fill="#203949" text-anchor="middle">衣柜</text>
+<rect x="190" y="885" width="97.5" height="172.5" fill="#f3dab5" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="239" y="979" font-size="17" font-weight="400" fill="#203949" text-anchor="middle">书桌</text>
+<rect x="272.5" y="937.5" width="75" height="67.5" fill="#fffdf8" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="341.5" y="937.5" width="6" height="67.5" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="332.5" y="937.5" width="75" height="67.5" fill="none" stroke="#ac472e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="340" y="825" width="30" height="60" fill="#fbf8f2" stroke="#203949" stroke-width="3" stroke-dasharray="none"/>
+<rect x="340" y="840" width="30" height="2" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="340" y="855" width="30" height="2" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="340" y="870" width="30" height="2" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="190" y="825" width="150" height="315" fill="none" stroke="#597481" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="339" y="825" width="2" height="60" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="289" y="1075.5" width="44" height="44" fill="#203949" stroke="none" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="311" y="1105.5" font-size="23" font-weight="700" fill="white" text-anchor="middle">A</text>
+<rect x="190" y="510" width="150" height="315" fill="#f3e9d8" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="190" y="510" width="90" height="82.5" fill="#ebce9f" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="235" y="558" font-size="17" font-weight="400" fill="#203949" text-anchor="middle">衣柜</text>
+<rect x="190" y="592.5" width="97.5" height="172.5" fill="#f3dab5" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="239" y="686.5" font-size="17" font-weight="400" fill="#203949" text-anchor="middle">书桌</text>
+<rect x="272.5" y="645" width="75" height="67.5" fill="#fffdf8" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="341.5" y="645" width="6" height="67.5" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="332.5" y="645" width="75" height="67.5" fill="none" stroke="#ac472e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="340" y="765" width="30" height="60" fill="#fbf8f2" stroke="#203949" stroke-width="3" stroke-dasharray="none"/>
+<rect x="340" y="780" width="30" height="2" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="340" y="795" width="30" height="2" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="340" y="810" width="30" height="2" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="190" y="510" width="150" height="315" fill="none" stroke="#597481" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="339" y="765" width="2" height="60" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="289" y="528" width="44" height="44" fill="#ac472e" stroke="none" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="311" y="558" font-size="23" font-weight="700" fill="white" text-anchor="middle">C</text>
+<rect x="640" y="825" width="150" height="315" fill="#f3e9d8" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="700" y="1057.5" width="90" height="82.5" fill="#ebce9f" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="745" y="1105.5" font-size="17" font-weight="400" fill="#203949" text-anchor="middle">衣柜</text>
+<rect x="692.5" y="885" width="97.5" height="172.5" fill="#f3dab5" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="741.5" y="979" font-size="17" font-weight="400" fill="#203949" text-anchor="middle">书桌</text>
+<rect x="632.5" y="937.5" width="75" height="67.5" fill="#fffdf8" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="632.5" y="937.5" width="6" height="67.5" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="572.5" y="937.5" width="75" height="67.5" fill="none" stroke="#ac472e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="610" y="825" width="30" height="60" fill="#fbf8f2" stroke="#203949" stroke-width="3" stroke-dasharray="none"/>
+<rect x="610" y="840" width="30" height="2" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="610" y="855" width="30" height="2" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="610" y="870" width="30" height="2" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="640" y="825" width="150" height="315" fill="none" stroke="#597481" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="639" y="825" width="2" height="60" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="647" y="1075.5" width="44" height="44" fill="#203949" stroke="none" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="669" y="1105.5" font-size="23" font-weight="700" fill="white" text-anchor="middle">B</text>
+<rect x="640" y="510" width="150" height="315" fill="#f3e9d8" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="700" y="510" width="90" height="82.5" fill="#ebce9f" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="745" y="558" font-size="17" font-weight="400" fill="#203949" text-anchor="middle">衣柜</text>
+<rect x="692.5" y="592.5" width="97.5" height="172.5" fill="#f3dab5" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="741.5" y="686.5" font-size="17" font-weight="400" fill="#203949" text-anchor="middle">书桌</text>
+<rect x="632.5" y="645" width="75" height="67.5" fill="#fffdf8" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="632.5" y="645" width="6" height="67.5" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="572.5" y="645" width="75" height="67.5" fill="none" stroke="#ac472e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="610" y="765" width="30" height="60" fill="#fbf8f2" stroke="#203949" stroke-width="3" stroke-dasharray="none"/>
+<rect x="610" y="780" width="30" height="2" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="610" y="795" width="30" height="2" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="610" y="810" width="30" height="2" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="640" y="510" width="150" height="315" fill="none" stroke="#597481" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="639" y="765" width="2" height="60" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="647" y="528" width="44" height="44" fill="#203949" stroke="none" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="669" y="558" font-size="23" font-weight="700" fill="white" text-anchor="middle">D</text>
+<path d="M340 568 L640 568" stroke="#08786e" stroke-width="2"/>
+<path d="M340 561 L340 575" stroke="#08786e" stroke-width="2"/>
+<path d="M640 561 L640 575" stroke="#08786e" stroke-width="2"/>
+<text x="490" y="559" font-size="18" font-weight="700" fill="#08786e" text-anchor="middle">床沿间 2.00</text>
+<path d="M407.5 700 L572.5 700" stroke="#ac472e" stroke-width="2"/>
+<path d="M407.5 693 L407.5 707" stroke="#ac472e" stroke-width="2"/>
+<path d="M572.5 693 L572.5 707" stroke="#ac472e" stroke-width="2"/>
+<text x="490" y="691" font-size="18" font-weight="700" fill="#ac472e" text-anchor="middle">1.10</text>
+<path d="M370 826 L610 826" stroke="#08786e" stroke-width="2"/>
+<path d="M370 819 L370 833" stroke="#08786e" stroke-width="2"/>
+<path d="M610 819 L610 833" stroke="#08786e" stroke-width="2"/>
+<text x="490" y="817" font-size="18" font-weight="700" fill="#08786e" text-anchor="middle">梯间 1.60</text>
+<path d="M347.5 990 L632.5 990" stroke="#08786e" stroke-width="2"/>
+<path d="M347.5 983 L347.5 997" stroke="#08786e" stroke-width="2"/>
+<path d="M632.5 983 L632.5 997" stroke="#08786e" stroke-width="2"/>
+<text x="490" y="981" font-size="18" font-weight="700" fill="#08786e" text-anchor="middle">椅收拢 1.90</text>
+<path d="M415 1305 L415 1155" stroke="#203949" stroke-width="6"/>
+<path d="M415 1155 A150 150 0 0 1 565 1305" fill="none" stroke="#65757a" stroke-dasharray="7 5" stroke-width="2"/>
+<path d="M415 1364 L565 1364" stroke="#08786e" stroke-width="2"/>
+<path d="M415 1357 L415 1371" stroke="#08786e" stroke-width="2"/>
+<path d="M565 1357 L565 1371" stroke="#08786e" stroke-width="2"/>
+<text x="490" y="1355" font-size="18" font-weight="700" fill="#08786e" text-anchor="middle">入口 1.00</text>
+<path d="M190 131 L790 131" stroke="#08786e" stroke-width="2"/>
+<path d="M190 124 L190 138" stroke="#08786e" stroke-width="2"/>
+<path d="M790 124 L790 138" stroke="#08786e" stroke-width="2"/>
+<text x="490" y="122" font-size="18" font-weight="700" fill="#08786e" text-anchor="middle">净宽 4.00</text>
+<path d="M146 150 L146 375" stroke="#597481" stroke-width="1.5"/>
+<path d="M140 150 L152 150" stroke="#597481" stroke-width="2"/>
+<path d="M140 375 L152 375" stroke="#597481" stroke-width="2"/>
+<text x="136" y="268.5" font-size="17" font-weight="600" fill="#597481" text-anchor="end">1.50</text>
+<path d="M146 375 L146 510" stroke="#597481" stroke-width="1.5"/>
+<path d="M140 375 L152 375" stroke="#597481" stroke-width="2"/>
+<path d="M140 510 L152 510" stroke="#597481" stroke-width="2"/>
+<text x="136" y="448.5" font-size="17" font-weight="600" fill="#597481" text-anchor="end">0.90</text>
+<path d="M146 510 L146 825" stroke="#597481" stroke-width="1.5"/>
+<path d="M140 510 L152 510" stroke="#597481" stroke-width="2"/>
+<path d="M140 825 L152 825" stroke="#597481" stroke-width="2"/>
+<text x="136" y="673.5" font-size="17" font-weight="600" fill="#597481" text-anchor="end">2.10</text>
+<path d="M146 825 L146 1140" stroke="#597481" stroke-width="1.5"/>
+<path d="M140 825 L152 825" stroke="#597481" stroke-width="2"/>
+<path d="M140 1140 L152 1140" stroke="#597481" stroke-width="2"/>
+<text x="136" y="988.5" font-size="17" font-weight="600" fill="#597481" text-anchor="end">2.10</text>
+<path d="M146 1140 L146 1305" stroke="#597481" stroke-width="1.5"/>
+<path d="M140 1140 L152 1140" stroke="#597481" stroke-width="2"/>
+<path d="M140 1305 L152 1305" stroke="#597481" stroke-width="2"/>
+<text x="136" y="1228.5" font-size="17" font-weight="600" fill="#597481" text-anchor="end">1.10</text>
+<path d="M69 375 L69 1305" stroke="#597481" stroke-width="1.5"/>
+<path d="M63 375 L75 375" stroke="#597481" stroke-width="2"/>
+<path d="M63 1305 L75 1305" stroke="#597481" stroke-width="2"/>
+<text x="59" y="846" font-size="17" font-weight="600" fill="#597481" text-anchor="end">6.20</text>
+<text x="190" y="1350" font-size="17" font-weight="400" fill="#597481" text-anchor="middle">原点</text>
+<text x="850" y="172" font-size="23" font-weight="700" fill="#08786e" text-anchor="start">阳台端    +Z</text>
+<text x="850" y="208" font-size="18" font-weight="400" fill="#203949" text-anchor="start">外机右墙高挂，虚线为投影。</text>
+<text x="850" y="238" font-size="18" font-weight="400" fill="#203949" text-anchor="start">青绿框玻璃门，两侧收帘。</text>
+<text x="850" y="268" font-size="18" font-weight="400" fill="#203949" text-anchor="start">四扇中分为游戏方案，</text>
+<text x="850" y="298" font-size="18" font-weight="400" fill="#203949" text-anchor="start">开口须扣除框料与搭接。</text>
+<text x="850" y="430" font-size="23" font-weight="700" fill="#08786e" text-anchor="start">两侧各两套</text>
+<text x="850" y="466" font-size="18" font-weight="400" fill="#203949" text-anchor="start">虚线床架下设书桌、衣柜。</text>
+<text x="850" y="496" font-size="18" font-weight="400" fill="#203949" text-anchor="start">C 为建议起始床位，</text>
+<text x="850" y="526" font-size="18" font-weight="400" fill="#203949" text-anchor="start">枕端靠阳台，床梯靠中部。</text>
+<text x="850" y="690" font-size="23" font-weight="700" fill="#08786e" text-anchor="start">通行复核</text>
+<text x="850" y="726" font-size="18" font-weight="400" fill="#203949" text-anchor="start">浅绿带宽 1.10 m，示意双椅</text>
+<text x="850" y="756" font-size="18" font-weight="400" fill="#203949" text-anchor="start">同时拉出后的最窄室内段。</text>
+<text x="850" y="786" font-size="18" font-weight="400" fill="#203949" text-anchor="start">红虚线为拉出位置。</text>
+<text x="850" y="816" font-size="18" font-weight="400" fill="#203949" text-anchor="start">门框、把手及转身另验。</text>
+<text x="850" y="980" font-size="23" font-weight="700" fill="#08786e" text-anchor="start">入口端    Z = 0</text>
+<text x="850" y="1016" font-size="18" font-weight="400" fill="#203949" text-anchor="start">左铰内开，虚弧为扫掠区。</text>
+<text x="850" y="1046" font-size="18" font-weight="400" fill="#203949" text-anchor="start">开门后接楼层走廊。</text>
+<text x="850" y="1076" font-size="18" font-weight="400" fill="#203949" text-anchor="start">面向阳台，右为 +X。</text>
+<path d="M855 1250 L1005 1250" stroke="#08786e" stroke-width="2"/>
+<path d="M855 1243 L855 1257" stroke="#08786e" stroke-width="2"/>
+<path d="M1005 1243 L1005 1257" stroke="#08786e" stroke-width="2"/>
+<text x="930" y="1241" font-size="18" font-weight="700" fill="#08786e" text-anchor="middle">1 m</text>
+<text x="850" y="1300" font-size="17" font-weight="400" fill="#597481" text-anchor="start">按室内净面标注，墙厚示意。</text>
+<path d="M46 1383 L1154 1383" stroke="#597481" stroke-width="1"/>
+<text x="46" y="1418" font-size="18" font-weight="500" fill="#597481" text-anchor="start">C01   /   C00+       设计建议 · 单位 m · 无现场实测数据 · 非施工图</text></g></svg>

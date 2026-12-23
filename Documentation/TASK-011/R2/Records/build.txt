@@ -1,0 +1,4 @@
+Shader warning in 'o_com_shader_code': floating point division by zero at 4U/Shader/o_com_shader_code.shader(72) (on d3d11)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(91) (on d3d11)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(175) (on d3d11)
+CAMPUS BUILD Succeeded errors=0 bytes=281958949

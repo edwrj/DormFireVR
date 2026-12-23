@@ -1,0 +1,163 @@
+BuildingFlight / 2026-12-20 / Unity 6000.3.21f1
+Parent BuildingBridge21 8F7ED8C1B8501404EFD16D48FB37D1CB3934CE91371D588BE74A70100C0C202C
+Source 1A5D36E0547AC4AFD45C77E3F5A4EDA8F9397EEE48EFFD03396479F827790B7F
+Scene Assets/DormFire/Scenes/DormBuilding_Corridor.unity
+Scene SHA256 F0E17917196C190B646DDFBF12491A84F26FD31C14B4EE4210A817159EC33EC4
+Windows EXE SHA256 C8B0D73DC40E4F2CDDBF656CFB7257FCB8273DA22E44E12A8694CD8E275C6FB2
+Windows level0 SHA256 503F711B008018994A29B7D0FE3A57EEF40F0E722D0B5AF14C0CA6530C3DB411
+Windows data SHA256 A6967A2E347D17577336093764BCB32AB20B6994321C93265271F777E38C7F18
+Android APK SHA256 20AA5B80D74FC3FFDEE8A92A7371636282DC479453D528A2411E063DE64469BD
+
+恢复检查点与 BuildingBridge21 比对，8 个文件变化，新增 Flight416.cs 和同名 .meta。场景未改。
+本轮重新编译、生成运行包与截图，未修改恢复的运行时代码。两端构建前后均检查 Assets/DormFire 全树。
+
+[Windows x64] Builds/Windows/BuildingFlight/DormBuilding.exe
+CORRIDOR VERIFIED 320 addresses; one rig and paired spawns; renderer dependencies resolved
+BRIDGE FACADES PASS 302 terraces + 18 ground bays, separate planting
+MAINLINE 1A5D36E0547AC4AFD45C77E3F5A4EDA8F9397EEE48EFFD03396479F827790B7F files=1369 scene=F0E17917196C190B646DDFBF12491A84F26FD31C14B4EE4210A817159EC33EC4
+WET 14 suites floor and capsule samples PASS 8029
+CORRIDOR BUILD Succeeded errors=0 bytes=391485263
+BRIDGE FACADES PASS 302 terraces + 18 ground bays, separate planting
+MAINLINE 1A5D36E0547AC4AFD45C77E3F5A4EDA8F9397EEE48EFFD03396479F827790B7F files=1369 scene=F0E17917196C190B646DDFBF12491A84F26FD31C14B4EE4210A817159EC33EC4
+候选和实际交付目录各 574 项，11 组。以下为交付目录复测。
+PASS suiteCheck exit=0 completed=True SUITE END checks=60 failures=0
+PASS stateProbe exit=0 completed=True STATE END checks=23 failures=0
+PASS furnitureCheck exit=0 completed=True FIXTURE END checks=81 failures=0
+PASS corridorProbe exit=0 completed=True HALL END checks=293 failures=0 pairs=124 mapped=122 extras=2 maxOffsetMm=0.0019 legs=18 entered=3
+PASS roomsProbe exit=0 completed=True ROOMTEST END checks=67 failures=0 anchors=320 entered=320 minPreview=0 maxPreview=5 peakActiveBodies=23
+PASS porchStart exit=0 completed=True HALL END checks=7 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS landingStart exit=0 completed=True HALL END checks=3 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS kaiwuEntrance exit=0 completed=True HALL END checks=6 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS bridgeStart exit=0 completed=True HALL END checks=10 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS flightCheck exit=0 completed=True HALL END checks=12 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS courtStart exit=0 completed=True HALL END checks=12 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+从21幢连廊开始.lnk -> D:\projects\DormFireVR\Builds\Windows\BuildingFlight\DormBuilding.exe -bridgeStart
+从21幢桥下开始.lnk -> D:\projects\DormFireVR\Builds\Windows\BuildingFlight\DormBuilding.exe -courtStart
+从大厅正门开始.lnk -> D:\projects\DormFireVR\Builds\Windows\BuildingFlight\DormBuilding.exe -porchStart
+从校道看宿舍.lnk -> D:\projects\DormFireVR\Builds\Windows\BuildingFlight\DormBuilding.exe -kaiwuEntrance
+上楼看四楼平台.lnk -> D:\projects\DormFireVR\Builds\Windows\BuildingFlight\DormBuilding.exe -landingStart
+
+[Windows / flightCheck]  模拟键鼠和独立碰撞用例
+HALL PASS menu enables FPV
+HALL PASS boost and stationary pilot
+HALL PASS coasting
+HALL PASS brake
+HALL PASS flight exit restores camera
+HALL PASS 2mm wall at 24 m/s
+HALL PASS oblique slide uses remaining time
+HALL PASS graze retains momentum
+HALL PASS two-face crease
+HALL PASS 4mm slot
+HALL PASS porch passes between railing posts
+HALL PASS porch strikes railing post
+HALL END checks=12 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+截图来自本轮同一 Windows 候选包单独运行 flightCheck，1440 × 900。
+FlightBridge.jpg SHA256 1153D4A66ECD0A2A0F5A3783FD57B9AA3C1501252EF7DE479CFEAC935625929A
+FlightSettings.jpg SHA256 52C5235F1E9A4DCCEF435A4BBD70038E8A462FD97F11DCA1EB7DB52842913887
+
+[Win64 Editor / XRI]  178 项。以下摘录飞行相关记录。
+VR 6000.3.21f1 play=True camera=(16.880, 22.020, 3.360) mode=Floor
+SUITEVR PASS both skins body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS B opens balanced profile body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS B saves without snap or walking body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS flight hides hands body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS flight lift without walking body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS boost stops at ceiling, suite remains loaded body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS flight returns to launch body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR END failures=0
+
+[Win64 Editor / FlightAudit]  入射角从墙面法线起算，速度单位 m/s。
+FPVAUDIT PASS walk on boot
+FPVAUDIT PASS four bridge windows
+FPVAUDIT PASS real glass (15.17, 4.98, -28.47) side=1 clearanceToCenter=0.0495
+FPVAUDIT PASS real glass (15.17, 4.98, -28.47) side=-1 clearanceToCenter=0.0495
+FPVAUDIT PASS real glass (15.17, 4.98, -11.54) side=1 clearanceToCenter=0.0495
+FPVAUDIT PASS real glass (15.17, 4.98, -11.54) side=-1 clearanceToCenter=0.0495
+FPVAUDIT PASS real glass (18.43, 4.98, -28.47) side=1 clearanceToCenter=0.0495
+FPVAUDIT PASS real glass (18.43, 4.98, -28.47) side=-1 clearanceToCenter=0.0495
+FPVAUDIT PASS real glass (18.43, 4.98, -11.54) side=1 clearanceToCenter=0.0495
+FPVAUDIT PASS real glass (18.43, 4.98, -11.54) side=-1 clearanceToCenter=0.0495
+FPVAUDIT PASS 24m/s incident=0deg normalLoss=24.000 tangent=0.000
+FPVAUDIT PASS 24m/s incident=15deg normalLoss=23.182 tangent=6.212
+FPVAUDIT PASS 24m/s incident=30deg normalLoss=20.785 tangent=12.000
+FPVAUDIT PASS 24m/s incident=45deg normalLoss=16.971 tangent=16.971
+FPVAUDIT PASS 24m/s incident=60deg normalLoss=12.000 tangent=20.785
+FPVAUDIT PASS 24m/s incident=75deg normalLoss=6.212 tangent=23.182
+FPVAUDIT PASS 24m/s incident=85deg normalLoss=2.092 tangent=23.909
+FPVAUDIT PASS both hand visuals hidden
+FPVAUDIT PASS tracked camera, HUD only
+FPVAUDIT PASS peak rise=1.548m
+FPVAUDIT END checks=20 failures=0
+
+[Neo3 / Android IL2CPP] Builds/Android/BuildingFlight-Neo3.apk
+主工程和桌面验证使用 PICO 3.4.0，Android 沿用独立 Neo3Compat 2.5.3。
+MAINLINE 1A5D36E0547AC4AFD45C77E3F5A4EDA8F9397EEE48EFFD03396479F827790B7F files=1369 scene=F0E17917196C190B646DDFBF12491A84F26FD31C14B4EE4210A817159EC33EC4
+WET source verified assets=488 scene=Assets/DormFire/Scenes/DormBuilding_Corridor.unity
+WET 14 suites floor and capsule samples PASS 8029
+WET Android 320 rooms, 14 suites, 56 sections and maps verified
+DFVR hand L joints=26
+DFVR hand R joints=26
+CORRIDOR APK Succeeded errors=0 warnings=44 bytes=755611665
+MAINLINE 1A5D36E0547AC4AFD45C77E3F5A4EDA8F9397EEE48EFFD03396479F827790B7F files=1369 scene=F0E17917196C190B646DDFBF12491A84F26FD31C14B4EE4210A817159EC33EC4
+package: name='com.dormfire.buildingcorridor' versionCode='1' versionName='0.1.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'29'
+targetSdkVersion:'36'
+application-label:'DormFireVR Corridor'
+launchable-activity: name='com.unity3d.player.UnityPlayerActivity'  label='' icon=''
+native-code: 'arm64-v8a'
+Verified using v2 scheme (APK Signature Scheme v2): true
+Signer #1 certificate SHA-256 digest: e8921dd932e2c8c694c5d3d7640e560bc9308b2f0391862a47ff6489ae310758
+v2 签名校验通过，签名证书 SHA-256 与 BuildingBridge21 一致。
+        A: android:name(0x01010003)="pvr.app.type" (Raw: "pvr.app.type")
+        A: android:value(0x01010024)="vr" (Raw: "vr")
+        A: android:name(0x01010003)="pvr.sdk.version" (Raw: "pvr.sdk.version")
+        A: android:value(0x01010024)="XR Platform_2.5.3" (Raw: "XR Platform_2.5.3")
+lib/arm64-v8a/libPICO_TOBAPI.so
+lib/arm64-v8a/libPicoAmbisonicDecoder.so
+lib/arm64-v8a/libPicoAudioRouter.so
+lib/arm64-v8a/libPicoSpatializer.so
+lib/arm64-v8a/libPxrPlatform.so
+lib/arm64-v8a/libil2cpp.so
+lib/arm64-v8a/libpxr_api.so
+lib/arm64-v8a/libpxrplatformloader.so
+assets/bin/Data/level0.split0
+assets/bin/Data/level0.split1
+assets/bin/Data/level0.split2
+assets/bin/Data/level0.split3
+assets/bin/Data/level0.split4
+assets/bin/Data/level0.split5
+
+[打包内容]  Windows Assembly-CSharp.dll 和 APK 的 IL2CPP 元数据名称核对
+Flight416 Win=True APK=True
+DisplayPanel416 Win=True APK=True
+Display416 Win=True APK=True
+PrepareFlight Win=True APK=True
+RoomStream416 Win=True APK=True
+VRPlayer Win=True APK=True
+FlightAudit Win=False APK=False
+SuiteVRCheck Win=False APK=False
+
+[Android 构建警告]  以 Unity 构建报告为准，44 条。
+本次 Android Player 编译段有 33 条不同的 PICO C# 警告（CS0618 × 23、CS0162 × 8、CS0219 × 1、CS3021 × 1）。
+以下为日志中的平台、轮廓着色器和对齐提示。APK 文件大小 53673271 字节，Unity 报告的 bytes 为构建统计值。
+appID is not configured
+Plugin 'Packages/com.unity.xr.picoxr/Platform/Plugins/Android64/libpxrplatformloader.so' is not 16KB-aligned. This may cause issues on ARM64 devices running Android 15+.
+Plugin 'Packages/com.unity.xr.picoxr/SpatialAudio/Plugins/Android/libs/arm64-v8a/libPicoAmbisonicDecoder.so' is not 16KB-aligned. This may cause issues on ARM64 devices running Android 15+.
+Plugin 'Packages/com.unity.xr.picoxr/SpatialAudio/Plugins/Android/libs/arm64-v8a/libPicoAudioRouter.so' is not 16KB-aligned. This may cause issues on ARM64 devices running Android 15+.
+Plugin 'Packages/com.unity.xr.picoxr/SpatialAudio/Plugins/Android/libs/arm64-v8a/libPicoSpatializer.so' is not 16KB-aligned. This may cause issues on ARM64 devices running Android 15+.
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(175) (on d3d11)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(175) (on gles3)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(175) (on vulkan)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(91) (on d3d11)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(91) (on gles3)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(91) (on vulkan)
+
+[桌面日志提示]  包含 SDK 着色器、示例脚本编译警告和 XR 退出提示。
+Call to StopSubsystems without an initialized manager.Please make sure wait for initialization to complete before calling this API.
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(175) (on d3d11)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(91) (on d3d11)
+Shader warning in 'o_com_shader_code': floating point division by zero at 4U/Shader/o_com_shader_code.shader(72) (on d3d11)
+
+[范围]  ADB 未检出设备。没有装机，未验证 Neo3 的 PUI 兼容、双眼近墙显示、6DoF、手柄、触觉、舒适度、音量、性能或温升。
+原始证据在 .utmp/DroneFlight，含 build.log、neo.log、vr.log、shots.log、Candidate、Delivery、签名、清单和检查点差异。
+构建命令参考 Unity CLI 的 common-workflows.md 和 build-run-test.md。Windows 使用 BuildAndTest.ps1，Neo3 同步已有兼容工程后运行 CorridorAndroidBuild.Build。

@@ -1,0 +1,12 @@
+PASS suiteCheck exit=0 completed=True SUITE END checks=80 failures=0
+PASS stateProbe exit=0 completed=True STATE END checks=23 failures=0
+PASS furnitureCheck exit=0 completed=True FIXTURE END checks=81 failures=0
+PASS corridorProbe exit=0 completed=True HALL END checks=293 failures=0 pairs=124 mapped=122 extras=2 maxOffsetMm=0.0019 legs=18 entered=3
+PASS roomsProbe exit=0 completed=True ROOMTEST END checks=67 failures=0 anchors=320 entered=320 minPreview=0 maxPreview=5 peakActiveBodies=23
+PASS porchStart exit=0 completed=True HALL END checks=7 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS landingStart exit=0 completed=True HALL END checks=3 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS kaiwuEntrance exit=0 completed=True HALL END checks=6 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS bridgeStart exit=0 completed=True HALL END checks=10 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS flightCheck exit=0 completed=True HALL END checks=30 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS axisCheck exit=0 completed=True HALL END checks=11 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS courtStart exit=0 completed=True HALL END checks=12 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0

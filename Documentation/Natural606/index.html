@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>606 四人寝 · 同机位对照</title>
+<style>
+:root{--ink:#213a39;--quiet:#596761;--paper:#f5f4ef;--green:#2c5049;--rule:#cdd3cb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 "Segoe UI","Microsoft YaHei UI",sans-serif}
+main{max-width:1530px;margin:auto;padding:25px clamp(18px,4vw,62px) 28px}
+header,nav,footer,.caption,.controls{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+header{padding-bottom:17px;border-bottom:1px solid var(--rule)}
+h1{font-size:clamp(23px,3vw,34px);font-weight:550;letter-spacing:.04em;margin:0}
+small,.kicker{font-size:12px;letter-spacing:.11em;color:var(--quiet)}
+.kicker{margin:0 0 2px;font-weight:600}
+a{color:var(--green);text-underline-offset:5px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #c18045;outline-offset:3px}
+nav{gap:20px;font-size:14px}
+.controls{margin:18px 0 14px}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer;border-radius:5px;transition:background .14s}
+.mode{display:flex;gap:4px;border-radius:7px;background:#e8ebe4;padding:3px}
+.mode button{padding:6px 16px;font-size:14px;font-weight:500}
+.mode button[aria-pressed=true]{color:#fff;background:var(--green)}
+.mode button:hover:not([aria-pressed=true]),.item:hover{background:#dde2d7}
+button:disabled{opacity:.4;cursor:default}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 209px;align-items:start;gap:22px}
+figure{margin:0}
+#picture{width:100%;aspect-ratio:1.6;position:relative;overflow:hidden;border-radius:6px;background:#e2e3db;isolation:isolate;--cut:50%}
+#picture img{position:absolute;width:100%;height:100%;inset:0;object-fit:contain}
+#before{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#rule{position:absolute;left:var(--cut);transform:translateX(-50%);width:2px;height:100%;background:white;box-shadow:0 1px 5px #0005}
+#rule b{position:absolute;display:grid;place-items:center;top:50%;transform:translate(-50%,-50%);border-radius:50%;width:40px;height:40px;background:#fff;color:var(--ink);font:22px/1 sans-serif}
+#slider{appearance:none;position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
+#slider::-webkit-slider-thumb{appearance:none;width:1px;height:40px}
+#slider::-moz-range-thumb{width:1px}
+#picture:has(#slider:focus-visible){outline:3px solid #bf8148;outline-offset:4px}
+.badge{position:absolute;top:15px;font-size:12px;letter-spacing:.03em;font-weight:600;padding:4px 10px;border-radius:4px;color:white;background:#152b2aca}
+#leftTag{left:15px}#rightTag{right:15px}
+.caption{padding:12px 0 0;align-items:flex-start;gap:6px}
+h2{font-size:19px;font-weight:550;margin:0}
+.caption a{font-size:13px;margin:3px 0}
+p{margin:3px 0;color:var(--quiet)}
+#items{display:grid;gap:7px}
+.item{display:flex;align-items:center;gap:11px;padding:6px 8px;border:1px solid transparent;text-align:left;line-height:1.37}
+.item img{width:91px;aspect-ratio:1.6;object-fit:cover;border-radius:3px}
+.item[aria-pressed=true]{border-color:#92a599;background:#e3e8de}
+.item span{font-weight:550;white-space:nowrap;font-size:14px}
+.item small{display:block;font-size:11px;font-weight:400;letter-spacing:.1em;margin-bottom:4px}
+footer{margin-top:20px;padding-top:12px;border-top:1px solid var(--rule);font-size:12px;color:var(--quiet)}
+@media(max-width:1000px){
+ .grid{display:flex;flex-direction:column;gap:14px}
+ figure{width:100%}
+ #items{width:100%;display:flex;overflow-x:auto}
+ .item{flex-direction:column;gap:5px;padding:5px}
+ .item small{display:none}
+ .mode button{padding:6px 12px}
+}
+@media(max-width:540px){
+ main{padding:16px 12px}nav{gap:13px}.controls{gap:6px;margin:13px 0 9px}
+ .mode{width:100%}.mode button{flex:1;font-size:13px;padding:6px 2px}
+ #hint{font-size:12px}.badge{top:8px;font-size:10px}#leftTag{left:8px}#rightTag{right:8px}
+ .item img{width:72px}.item span{font-size:12px}h2{font-size:17px}.caption p{font-size:13px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><div class="kicker">DORMFIRE VR　/　21 幢 · 6 楼</div><h1>606 四人寝</h1></div>
+<nav><a href="../../Builds/Windows/BuildingWestGate/DormBuilding.exe">当前 Windows 版</a>
+<a href="../../Tools/Room606/Natural606.blend">Blender 模型</a>
+<a href="Results.txt">验证记录</a></nav>
+</header>
+<div class="controls">
+<div class="mode" role="group" aria-label="画面来源">
+<button data-mode="game">新版运行</button><button data-mode="split">拖动对比</button><button data-mode="old">旧版</button><button data-mode="blend">Blender</button>
+</div>
+<small id="hint" aria-live="polite"></small>
+</div>
+<section class="grid">
+<figure>
+<div id="picture">
+<img id="after" src="../../Refs/19_606寝室/截图_Natural606_Entrance.jpg" alt="门口看向阳台">
+<img id="before" hidden alt="改动前同一机位">
+<span id="leftTag" class="badge" hidden>旧版 · 编辑器</span>
+<span id="rightTag" class="badge">新版 · Windows</span>
+<div id="rule" hidden><b>↔</b></div>
+<input type="range" min="0" max="100" value="50" id="slider" aria-label="旧版画面占比" hidden>
+</div>
+<figcaption class="caption"><div><h2 id="title"></h2><p id="note"></p></div><a id="full" href="../../Refs/19_606寝室/截图_Natural606_Entrance.jpg" target="_blank" rel="noopener">查看原图 ↗</a></figcaption>
+</figure>
+<div id="items" role="group" aria-label="切换机位"></div>
+</section>
+<footer>
+<div>BuildingNatural606　/　Unity 6000.3.21f1</div>
+<div>旧版取自 BuildingFlightStick 编辑器，新版取自 Windows 独立包。Blender 使用单独布光，仅展示寝室。</div>
+</footer>
+</main>
+<script>
+const pictures={
+  "Before/Desk": "../../Refs/19_606寝室/截图_Natural606_Before_Desk.jpg",
+  "Before/Detail": "../../Refs/19_606寝室/截图_Natural606_Before_Detail.jpg",
+  "Before/Door": "../../Refs/19_606寝室/截图_Natural606_Before_Door.jpg",
+  "Before/Entrance": "../../Refs/19_606寝室/截图_Natural606_Before_Entrance.jpg",
+  "Before/Loft": "../../Refs/19_606寝室/截图_Natural606_Before_Loft.jpg",
+  "Blender-Desk": "../../Refs/19_606寝室/截图_Natural606_Blender-Desk.png",
+  "Blender-Detail": "../../Refs/19_606寝室/截图_Natural606_Blender-Detail.png",
+  "Blender-Door": "../../Refs/19_606寝室/截图_Natural606_Blender-Door.png",
+  "Blender-Entrance": "../../Refs/19_606寝室/截图_Natural606_Blender-Entrance.png",
+  "Blender-Loft": "../../Refs/19_606寝室/截图_Natural606_Blender-Loft.png",
+  "Desk": "../../Refs/19_606寝室/截图_Natural606_Desk.jpg",
+  "Detail": "../../Refs/19_606寝室/截图_Natural606_Detail.jpg",
+  "Door": "../../Refs/19_606寝室/截图_Natural606_Door.jpg",
+  "Drawer": "../../Refs/19_606寝室/截图_Natural606_Drawer.jpg",
+  "Entrance": "../../Refs/19_606寝室/截图_Natural606_Entrance.jpg",
+  "Loft": "../../Refs/19_606寝室/截图_Natural606_Loft.jpg",
+  "Mirror": "../../Refs/19_606寝室/截图_Natural606_Mirror.jpg"
+};
+const views=[
+ ['Entrance','全景','门口望向阳台','浅木桌柜与灰蓝床架分列两侧，窗边保留浅青色阳台门。'],
+ ['Desk','书桌','靠窗左侧书桌','桌面留空。红本子、绿植和白杯放在架子上，右侧留出两格空位。'],
+ ['Detail','层架','书架近景','层板边缘做了倒角，书脊、杯柄和叶片都能近看。'],
+ ['Loft','上铺','从左侧上铺看向窗边','四套被褥分别调整了翻边和褶皱，用灰蓝、亚麻色和灰绿区分床位。'],
+ ['Door','回望','从阳台回望门厅','床梯让出中间通道。此处辅助相机未触发镜面反射，实际效果见「镜面」。'],
+ ['Drawer','抽屉','抽屉拉开后','实测左侧靠窗书桌的抽屉可以拉出 39 厘米以上。'],
+ ['Mirror','镜面','门旁的穿衣镜','玩家面向饮水机时，能从穿衣镜看到身后的床架、桌椅和窗帘。']
+];
+const el=k=>document.getElementById(k), controls=[...document.querySelectorAll('[data-mode]')];
+let index=0, mode='game';
+const items=views.map(([file,label],i)=>{
+ const btn=document.createElement('button');
+ btn.className='item';
+ btn.innerHTML='<img alt="" src="'+pictures[file]+'"><span><small>0'+(i+1)+'</small>'+label+'</span>';
+ btn.onclick=()=>show(i,mode);
+ el('items').appendChild(btn);
+ return btn;
+});
+function show(i,next){
+ index=i;
+ const [file,label,title,note]=views[i], extra=i>=5;
+ mode=extra?'game':next;
+ const split=mode==='split';
+ for(const btn of controls){
+  btn.disabled=extra&&btn.dataset.mode!=='game';
+  btn.setAttribute('aria-pressed',String(btn.dataset.mode===mode));
+ }
+ items.forEach((btn,j)=>btn.setAttribute('aria-pressed',String(i===j)));
+ const picture=pictures[(mode==='blend'?'Blender-':mode==='old'?'Before/':'')+file];
+ el('after').src=picture;
+ el('after').alt=title;
+ el('full').href=picture;
+ el('full').textContent=split?'新版原图 ↗':'查看原图 ↗';
+ for(const id of ['before','rule','slider','leftTag'])el(id).hidden=!split;
+ if(split)el('before').src=pictures['Before/'+file];
+ el('rightTag').textContent=mode==='old'?'旧版 · 编辑器':mode==='blend'?'Blender · Cycles':'新版 · Windows';
+ el('hint').textContent=extra?'交互画面仅收录 Windows 截图':split?'左右拖动画面，左为旧版，右为新版':mode==='old'?'BuildingFlightStick · 编辑器':mode==='blend'?'静帧渲染 · 单独布光':'Windows 独立包 · 1280 × 800';
+ el('title').textContent=title;
+ el('note').textContent=note;
+}
+el('slider').oninput=e=>el('picture').style.setProperty('--cut',e.target.value+'%');
+controls.forEach(b=>b.onclick=()=>show(index,b.dataset.mode));
+document.addEventListener('keydown',e=>{
+ if(e.target===el('slider')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+  e.preventDefault();
+  show((index+(e.key==='ArrowRight'?1:views.length-1))%views.length,mode);
+  items[index].scrollIntoView({block:'nearest',inline:'nearest'});
+ }
+});
+show(0,'game');
+</script>
+</body>
+</html>

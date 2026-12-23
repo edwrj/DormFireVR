@@ -1,0 +1,251 @@
+Dorm21 (0.000, 0.000, 0.000)
+Dorm21/0F/Gallery (-33.840, -0.200, -9.060) (30.755, 3.400, 10.380) Campus Entry21_Gallery
+Dorm21/0F/Even (-31.500, -0.200, 1.456) (27.300, 3.200, 10.345) Campus Corridor21_0F_Even
+Dorm21/0F/Odd_Public (-15.640, -0.200, -9.745) (22.160, 3.200, -1.190) Campus Stream21_0F_Odd_Public
+Dorm21/0F/WestStair (-31.500, -0.200, -9.060) (-25.370, 5.100, -1.148) Campus Dorm21_0F_WestStair
+Dorm21/0F/ServiceReturn (-27.300, -0.200, -9.060) (-26.940, 3.400, -1.190) Campus WetPhoto_21_ReturnStandard
+Dorm21/0F/WetRooms/Shell (-26.940, -0.200, -9.060) (-15.640, 3.200, -1.190) WetInterior WetPhoto_Shell
+Dorm21/0F/WetRooms/Laundry (-23.024, 0.000, -8.898) (-18.528, 2.600, -1.500) WetInterior WetPhoto_Laundry
+Dorm21/0F/WetRooms/Showers (-19.441, -0.026, -8.930) (-15.759, 2.600, -1.503) WetInterior WetPhoto_Showers
+Dorm21/0F/WetRooms/Restroom (-26.830, 0.000, -8.977) (-23.139, 2.600, -1.547) WetInterior WetPhoto_Restroom
+Dorm21/0F/EastStair (22.160, -0.200, -9.060) (31.422, 4.475, -1.190) Campus Entry21_0F_Head
+Dorm21/1F/Gallery (-33.830, 3.200, -9.060) (30.720, 6.800, 10.380) Campus Corridor21_1F_Gallery
+Dorm21/1F/Even (-31.500, 3.200, 1.456) (27.300, 6.600, 10.345) Campus Corridor21_1F_Even
+Dorm21/1F/Odd_Public (-15.640, 3.200, -9.745) (22.160, 6.600, -1.190) Campus Stream21_1F_Odd_Public
+Dorm21/1F/LinkPassage (13.760, 3.200, -10.000) (17.960, 6.754, -1.190) Campus WetPhoto_21_Passage
+Dorm21/1F/WestStair (-31.500, 3.200, -9.060) (-25.370, 8.500, -1.148) Campus Dorm21_1F_WestStair
+Dorm21/1F/ServiceReturn (-27.300, 3.200, -10.017) (18.300, 6.800, -1.190) Campus WetPhoto_21_ReturnLink
+Dorm21/1F/WetRooms/Shell (-26.940, 3.200, -9.060) (-15.640, 6.600, -1.190) WetInterior WetPhoto_Shell
+Dorm21/1F/WetRooms/Laundry (-23.024, 3.400, -8.898) (-18.528, 6.000, -1.500) WetInterior WetPhoto_Laundry
+Dorm21/1F/WetRooms/Showers (-19.441, 3.374, -8.930) (-15.759, 6.000, -1.503) WetInterior WetPhoto_Showers
+Dorm21/1F/WetRooms/Restroom (-26.830, 3.400, -8.977) (-23.139, 6.000, -1.547) WetInterior WetPhoto_Restroom
+Dorm21/1F/EastStair (22.160, 3.200, -9.060) (31.422, 7.875, -1.190) Campus Entry21_1F_Head
+Dorm21/2F/WetRooms/Shell (-26.940, 6.600, -9.060) (-15.640, 10.000, -1.190) WetInterior WetPhoto_Shell
+Dorm21/2F/WetRooms/Laundry (-23.024, 6.800, -8.898) (-18.528, 9.400, -1.500) WetInterior WetPhoto_Laundry
+Dorm21/2F/WetRooms/Showers (-19.441, 6.774, -8.930) (-15.759, 9.400, -1.503) WetInterior WetPhoto_Showers
+Dorm21/2F/WetRooms/Restroom (-26.830, 6.800, -8.977) (-23.139, 9.400, -1.547) WetInterior WetPhoto_Restroom
+Dorm21/3F/WetRooms/Shell (-26.940, 10.000, -9.060) (-15.640, 13.400, -1.190) WetInterior WetPhoto_Shell
+Dorm21/3F/WetRooms/Laundry (-23.024, 10.200, -8.898) (-18.528, 12.800, -1.500) WetInterior WetPhoto_Laundry
+Dorm21/3F/WetRooms/Showers (-19.441, 10.174, -8.930) (-15.759, 12.800, -1.503) WetInterior WetPhoto_Showers
+Dorm21/3F/WetRooms/Restroom (-26.830, 10.200, -8.977) (-23.139, 12.800, -1.547) WetInterior WetPhoto_Restroom
+Dorm21/4F/WetRooms/Shell (-26.940, 13.400, -9.060) (-15.640, 16.800, -1.190) WetInterior WetPhoto_Shell
+Dorm21/4F/WetRooms/Laundry (-23.024, 13.600, -8.898) (-18.528, 16.200, -1.500) WetInterior WetPhoto_Laundry
+Dorm21/4F/WetRooms/Showers (-19.441, 13.574, -8.930) (-15.759, 16.200, -1.503) WetInterior WetPhoto_Showers
+Dorm21/4F/WetRooms/Restroom (-26.830, 13.600, -8.977) (-23.139, 16.200, -1.547) WetInterior WetPhoto_Restroom
+Dorm21/5F/WetRooms/Shell (-26.940, 16.800, -9.060) (-15.640, 20.200, -1.190) WetInterior WetPhoto_Shell
+Dorm21/5F/WetRooms/Laundry (-23.024, 17.000, -8.898) (-18.528, 19.600, -1.500) WetInterior WetPhoto_Laundry
+Dorm21/5F/WetRooms/Showers (-19.441, 16.974, -8.930) (-15.759, 19.600, -1.503) WetInterior WetPhoto_Showers
+Dorm21/5F/WetRooms/Restroom (-26.830, 17.000, -8.977) (-23.139, 19.600, -1.547) WetInterior WetPhoto_Restroom
+Dorm21/6F/WetRooms/Shell (-26.940, 20.200, -9.060) (-15.640, 23.600, -1.190) WetInterior WetPhoto_Shell
+Dorm21/6F/WetRooms/Laundry (-23.024, 20.400, -8.898) (-18.528, 23.000, -1.500) WetInterior WetPhoto_Laundry
+Dorm21/6F/WetRooms/Showers (-19.441, 20.374, -8.930) (-15.759, 23.000, -1.503) WetInterior WetPhoto_Showers
+Dorm21/6F/WetRooms/Restroom (-26.830, 20.400, -8.977) (-23.139, 23.000, -1.547) WetInterior WetPhoto_Restroom
+Dorm21/Roof (-33.970, 16.000, -9.920) (30.860, 25.960, 10.520) Campus Corridor21_Roof
+Dorm21/Gable finish (-33.830, -0.480, -9.870) (30.874, 23.850, 10.357) EntryWall Entry21_Gable
+Dorm21/Street steps (30.310, -0.540, -9.945) (35.000, 24.080, 10.370) Campus Entry21_Steps
+Dorm21/Stair glass (30.560, 0.000, -5.810) (31.360, 23.800, 1.450) EntryGlass Entry21_Windows
+Dorm20 (0.000, 0.000, -40.000)
+Dorm20/0F/Gallery (-33.840, -0.200, -50.380) (32.635, 3.400, -30.940) Campus Entry20_Gallery
+Dorm20/0F/Even (-31.500, -0.200, -50.345) (27.300, 3.200, -41.456) Campus Corridor20_0F_Even
+Dorm20/0F/Odd_Public (-13.760, -0.200, -38.810) (24.040, 3.200, -30.256) Campus Stream20_0F_Odd_Public
+Dorm20/0F/WestStair (-31.500, -0.200, -38.852) (-25.370, 5.100, -30.940) Campus Dorm20_0F_WestStair
+Dorm20/0F/ServiceReturn (-27.300, -0.200, -38.810) (-13.760, 3.400, -30.940) Campus WetPhoto_20_ReturnStandard
+Dorm20/0F/WetRooms/Shell (-26.940, -0.200, -38.810) (-15.640, 3.200, -30.940) WetInterior WetPhoto_Shell
+Dorm20/0F/WetRooms/Laundry (-24.052, 0.000, -38.500) (-19.556, 2.600, -31.102) WetInterior WetPhoto_Laundry
+Dorm20/0F/WetRooms/Showers (-26.821, -0.026, -38.498) (-23.139, 2.600, -31.070) WetInterior WetPhoto_Showers
+Dorm20/0F/WetRooms/Restroom (-19.441, 0.000, -38.454) (-15.751, 2.600, -31.023) WetInterior WetPhoto_Restroom
+Dorm20/0F/EastStair (24.040, -0.200, -38.810) (33.302, 4.475, -30.940) Campus Entry20_0F_Head
+Dorm20/1F/Gallery (-33.830, 3.200, -50.380) (32.600, 6.800, -30.940) Campus Corridor20_1F_Gallery
+Dorm20/1F/Even (-31.500, 3.200, -50.345) (27.300, 6.600, -41.456) Campus Corridor20_1F_Even
+Dorm20/1F/Odd_Public (-13.760, 3.200, -38.810) (24.040, 6.600, -30.256) Campus Stream20_1F_Odd_Public
+Dorm20/1F/LinkPassage (15.640, 3.200, -38.810) (19.840, 6.754, -30.000) Campus WetPhoto_20_Passage
+Dorm20/1F/WestStair (-31.500, 3.200, -38.852) (-25.370, 8.500, -30.940) Campus Dorm20_1F_WestStair
+Dorm20/1F/ServiceReturn (-27.300, 3.200, -38.810) (19.840, 6.800, -29.984) Campus WetPhoto_20_ReturnLink
+Dorm20/1F/WetRooms/Shell (-26.940, 3.200, -38.810) (-15.640, 6.600, -30.940) WetInterior WetPhoto_Shell
+Dorm20/1F/WetRooms/Laundry (-24.052, 3.400, -38.500) (-19.556, 6.000, -31.102) WetInterior WetPhoto_Laundry
+Dorm20/1F/WetRooms/Showers (-26.821, 3.374, -38.498) (-23.139, 6.000, -31.070) WetInterior WetPhoto_Showers
+Dorm20/1F/WetRooms/Restroom (-19.441, 3.400, -38.454) (-15.751, 6.000, -31.023) WetInterior WetPhoto_Restroom
+Dorm20/1F/EastStair (24.040, 3.200, -38.810) (33.302, 7.875, -30.940) Campus Entry20_1F_Head
+Dorm20/2F/WetRooms/Shell (-26.940, 6.600, -38.810) (-15.640, 10.000, -30.940) WetInterior WetPhoto_Shell
+Dorm20/2F/WetRooms/Laundry (-24.052, 6.800, -38.500) (-19.556, 9.400, -31.102) WetInterior WetPhoto_Laundry
+Dorm20/2F/WetRooms/Showers (-26.821, 6.774, -38.498) (-23.139, 9.400, -31.070) WetInterior WetPhoto_Showers
+Dorm20/2F/WetRooms/Restroom (-19.441, 6.800, -38.454) (-15.751, 9.400, -31.023) WetInterior WetPhoto_Restroom
+Dorm20/3F/WetRooms/Shell (-26.940, 10.000, -38.810) (-15.640, 13.400, -30.940) WetInterior WetPhoto_Shell
+Dorm20/3F/WetRooms/Laundry (-24.052, 10.200, -38.500) (-19.556, 12.800, -31.102) WetInterior WetPhoto_Laundry
+Dorm20/3F/WetRooms/Showers (-26.821, 10.174, -38.498) (-23.139, 12.800, -31.070) WetInterior WetPhoto_Showers
+Dorm20/3F/WetRooms/Restroom (-19.441, 10.200, -38.454) (-15.751, 12.800, -31.023) WetInterior WetPhoto_Restroom
+Dorm20/4F/WetRooms/Shell (-26.940, 13.400, -38.810) (-15.640, 16.800, -30.940) WetInterior WetPhoto_Shell
+Dorm20/4F/WetRooms/Laundry (-24.052, 13.600, -38.500) (-19.556, 16.200, -31.102) WetInterior WetPhoto_Laundry
+Dorm20/4F/WetRooms/Showers (-26.821, 13.574, -38.498) (-23.139, 16.200, -31.070) WetInterior WetPhoto_Showers
+Dorm20/4F/WetRooms/Restroom (-19.441, 13.600, -38.454) (-15.751, 16.200, -31.023) WetInterior WetPhoto_Restroom
+Dorm20/5F/WetRooms/Shell (-26.940, 16.800, -38.810) (-15.640, 20.200, -30.940) WetInterior WetPhoto_Shell
+Dorm20/5F/WetRooms/Laundry (-24.052, 17.000, -38.500) (-19.556, 19.600, -31.102) WetInterior WetPhoto_Laundry
+Dorm20/5F/WetRooms/Showers (-26.821, 16.974, -38.498) (-23.139, 19.600, -31.070) WetInterior WetPhoto_Showers
+Dorm20/5F/WetRooms/Restroom (-19.441, 17.000, -38.454) (-15.751, 19.600, -31.023) WetInterior WetPhoto_Restroom
+Dorm20/6F/WetRooms/Shell (-26.940, 20.200, -38.810) (-15.640, 23.600, -30.940) WetInterior WetPhoto_Shell
+Dorm20/6F/WetRooms/Laundry (-24.052, 20.400, -38.500) (-19.556, 23.000, -31.102) WetInterior WetPhoto_Laundry
+Dorm20/6F/WetRooms/Showers (-26.821, 20.374, -38.498) (-23.139, 23.000, -31.070) WetInterior WetPhoto_Showers
+Dorm20/6F/WetRooms/Restroom (-19.441, 20.400, -38.454) (-15.751, 23.000, -31.023) WetInterior WetPhoto_Restroom
+Dorm20/Roof (-33.970, 16.000, -50.520) (32.740, 25.960, -30.080) Campus Corridor20_Roof
+Dorm20/Gable finish (-33.830, -0.480, -50.357) (32.754, 23.830, -30.900) EntryWall Entry20_Gable
+Dorm20/Street steps (32.190, -0.540, -50.370) (35.000, 24.080, -30.930) Campus Entry20_Steps
+Dorm20/Stair glass (32.440, 0.000, -41.450) (33.240, 23.800, -34.190) EntryGlass Entry20_Windows
+Commons (4.200, 0.000, -20.000)
+Commons/Atrium (15.200, -0.200, -30.000) (30.584, 6.800, -10.000) Campus EntryAtrium
+Commons/Porch (29.379, -0.609, -27.280) (35.191, 3.561, -12.720) Campus EntryPorch
+Commons/Brickwork (15.200, -0.500, -30.940) (30.080, 8.090, -9.060) EntryWall EntryBrickwork
+Commons/Glass (29.400, 0.000, -26.880) (32.525, 6.030, -13.120) EntryGlass EntryGlazing
+21_6F_606 (16.800, 20.400, 2.140)
+DormRoomAnchors (0.000, 0.000, 0.000)
+DormRoomAnchors/21_0F_028/Exterior (-31.402, -0.130, 2.028) (-27.398, 3.300, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_026/Exterior (-27.202, -0.130, 2.028) (-23.198, 3.300, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_024/Exterior (-23.002, -0.130, 2.028) (-18.998, 3.300, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_022/Exterior (-18.802, -0.130, 2.028) (-14.798, 3.300, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_020/Exterior (-14.602, -0.130, 2.028) (-10.598, 3.300, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_018/Exterior (-10.402, -0.130, 2.028) (-6.398, 3.300, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_016/Exterior (-6.202, -0.130, 2.028) (-2.198, 3.300, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_014/Exterior (-2.002, -0.130, 2.028) (2.002, 3.300, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_012/Exterior (2.198, -0.130, 2.028) (6.202, 3.300, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_010/Exterior (6.398, -0.130, 2.028) (10.402, 3.300, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_008/Exterior (10.598, -0.130, 2.028) (14.602, 3.300, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_006/Exterior (14.798, -0.130, 2.028) (18.802, 3.300, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_004/Exterior (18.998, -0.130, 2.028) (23.002, 3.300, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_002/Exterior (23.198, -0.130, 2.028) (27.202, 3.300, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_019/Exterior (-15.542, -0.130, -9.807) (-11.538, 3.300, -1.428) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_017/Exterior (-11.342, -0.130, -9.807) (-7.338, 3.300, -1.428) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_015/Exterior (-7.142, -0.130, -9.807) (-3.138, 3.300, -1.428) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_013/Exterior (-2.942, -0.130, -9.807) (1.062, 3.300, -1.428) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_011/Exterior (1.258, -0.130, -9.807) (5.262, 3.300, -1.428) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_009/Exterior (5.458, -0.130, -9.807) (9.462, 3.300, -1.428) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_007/Exterior (9.658, -0.130, -9.807) (13.662, 3.300, -1.428) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_005/Exterior (13.858, -0.130, -9.807) (17.862, 3.300, -1.428) StreamExterior StreamExterior
+DormRoomAnchors/21_0F_003/Exterior (18.058, -0.130, -9.807) (22.062, 3.300, -1.428) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_128/Exterior (-31.402, 3.270, 2.028) (-27.398, 6.700, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_126/Exterior (-27.202, 3.270, 2.028) (-23.198, 6.700, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_124/Exterior (-23.002, 3.270, 2.028) (-18.998, 6.700, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_122/Exterior (-18.802, 3.270, 2.028) (-14.798, 6.700, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_120/Exterior (-14.602, 3.270, 2.028) (-10.598, 6.700, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_118/Exterior (-10.402, 3.270, 2.028) (-6.398, 6.700, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_116/Exterior (-6.202, 3.270, 2.028) (-2.198, 6.700, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_114/Exterior (-2.002, 3.270, 2.028) (2.002, 6.700, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_112/Exterior (2.198, 3.270, 2.028) (6.202, 6.700, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_110/Exterior (6.398, 3.270, 2.028) (10.402, 6.700, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_108/Exterior (10.598, 3.270, 2.028) (14.602, 6.700, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_106/Exterior (14.798, 3.270, 2.028) (18.802, 6.700, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_104/Exterior (18.998, 3.270, 2.028) (23.002, 6.700, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_102/Exterior (23.198, 3.270, 2.028) (27.202, 6.700, 10.407) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_119/Exterior (-15.542, 3.270, -9.807) (-11.538, 6.700, -1.428) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_117/Exterior (-11.342, 3.270, -9.807) (-7.338, 6.700, -1.428) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_115/Exterior (-7.142, 3.270, -9.807) (-3.138, 6.700, -1.428) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_113/Exterior (-2.942, 3.270, -9.807) (1.062, 6.700, -1.428) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_111/Exterior (1.258, 3.270, -9.807) (5.262, 6.700, -1.428) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_109/Exterior (5.458, 3.270, -9.807) (9.462, 6.700, -1.428) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_107/Exterior (9.658, 3.270, -9.807) (13.662, 6.700, -1.428) StreamExterior StreamExterior
+DormRoomAnchors/21_1F_103/Exterior (18.058, 3.270, -9.807) (22.062, 6.700, -1.428) StreamExterior StreamExterior
+NingboTech (0.000, -0.380, 0.000)
+NingboTech/03 Institutes/菜鸟驿站_1019041924 (-29.400, -0.525, -30.530) (12.600, 6.705, -9.470) Daylight 菜鸟驿站_1019041924
+NingboTech/09 Distant context/鄞州 · skyline studies (-2046.843, -1.125, -2294.489) (2761.066, 122.563, 2399.928) Daylight 鄞州 · skyline studies
+NingboTech/07 Street/Cycle stands and bench footings (-34.629, -0.538, -171.383) (677.976, 0.188, 522.680) Daylight Cycle stands and bench footings
+NingboTech/07 Street/Bridges · 府溪河 (-417.591, -1.525, -646.260) (1000.406, 0.740, 725.917) Daylight Bridges · 府溪河
+NingboTech/07 Street/Car 054 (10.424, -0.497, -56.046) (12.538, 0.922, -51.547) Daylight Sedan Pearl
+NingboTech/07 Street/路灯.208 (32.116, -0.525, -28.206) (35.484, 6.700, -26.994) Daylight Avenue lamps
+NingboTech/07 Street/路灯.209 (30.651, -0.525, 3.052) (34.049, 6.700, 3.663) Daylight Avenue lamps
+NingboTech/00 Ground/Water · 府溪河 (-391.430, -2.405, -647.232) (1064.859, -0.505, 846.217) Daylight Water · 府溪河
+NingboTech/00 Ground/Roads · 西溪 华家池 湖滨 (-533.869, -0.498, -677.449) (1185.513, -0.407, 965.804) Daylight Kaiwu · campus roads
+NingboTech/00 Ground/Footways and squares (-150.314, -0.513, -418.002) (1138.509, -0.484, 740.110) Daylight Footways and squares
+NingboTech/00 Ground/Terrain · 鄞州 (-4027.488, -4.925, -4351.855) (4764.915, -0.525, 4440.547) Daylight Terrain · 鄞州
+NingboTech/00 Ground/Kaiwu · entrance apron (29.174, -0.453, -30.245) (38.906, -0.453, -9.755) Daylight Kaiwu · entrance apron
+NingboTech/00 Ground/Kaiwu · doorstep (30.124, -0.455, -25.403) (34.241, -0.455, -14.597) Daylight Kaiwu · doorstep
+NingboTech/00 Ground/Kaiwu · post court (-36.708, -0.497, -35.327) (17.408, -0.497, -4.673) Daylight Kaiwu · post court
+NingboTech/06 Planting/Grove_0.887 (37.980, -0.587, -1.814) (46.223, 7.496, 6.568) Daylight Tree 0
+NingboTech/06 Planting/Grove_6.137 (36.365, -0.605, -12.097) (48.800, 9.335, 0.176) Daylight Tree 6
+NingboTech/06 Planting/Grove_3.163 (-3.197, -0.632, 13.784) (14.437, 13.302, 31.330) Daylight Tree 3
+NingboTech/06 Planting/Grove_6.140 (-1.169, -0.608, 11.056) (9.463, 9.652, 22.243) Daylight Tree 6
+NingboTech/06 Planting/Grove_0.923 (-10.973, -0.613, 10.567) (2.771, 10.862, 24.433) Daylight Tree 0
+NingboTech/06 Planting/Grove_3.166 (-20.512, -0.636, 10.305) (-2.406, 13.938, 28.588) Daylight Tree 3
+NingboTech/06 Planting/Grove_1.841 (-9.223, -0.589, -61.149) (0.313, 7.494, -51.208) Daylight Tree 1
+NingboTech/06 Planting/Grove_0.940 (-16.536, -0.632, -65.881) (-0.423, 13.305, -49.951) Daylight Tree 0
+NingboTech/06 Planting/Grove_2.195 (-32.810, -0.599, 10.345) (-21.405, 8.833, 22.112) Daylight Tree 2
+NingboTech/06 Planting/Grove_0.956 (-35.078, -0.599, -61.988) (-24.124, 9.096, -50.903) Daylight Tree 0
+NingboTech/06 Planting/Grove_0.971 (-53.771, -0.624, -20.894) (-37.471, 12.291, -4.686) Daylight Tree 0
+SLICE 34 -0.1 |clear|-16.423 Commons/Porch/Ramp guard
+SLICE 34 1.1 |clear|clear
+SLICE 34 4.97 |clear|clear
+SLICE 31 -0.1 |-9.755 Dorm21/Street steps/Porch deck|-12.775 Commons/Porch/Planter
+SLICE 31 1.1 |-5.850 Dorm21/0F/EastStair/Glass|clear
+SLICE 31 4.97 |-5.850 Dorm21/1F/EastStair/Glass|clear
+SLICE 29 -0.1 |-5.840 Dorm21/0F/EastStair/Underflight|-12.650 Commons/Atrium/Hall
+SLICE 29 1.1 |-9.060 Dorm21/0F/EastStair/Stair wall|-12.650 Commons/Atrium/Reveal
+SLICE 29 4.97 |-9.060 Dorm21/1F/EastStair/Stair wall|-12.650 Commons/Atrium/Reveal
+SLICE 27 -0.1 |-5.840 Dorm21/0F/EastStair/Underflight|-12.650 Commons/Atrium/Hall
+SLICE 27 1.1 |-10.860 Commons/Atrium/Side|-12.650 Commons/Atrium/Reveal
+SLICE 27 4.97 |-10.860 Commons/Atrium/Upper|-12.650 Commons/Atrium/Reveal
+SLICE 25 -0.1 |-5.840 Dorm21/0F/EastStair/Underflight|-14.874 Commons/Atrium/Ramp
+SLICE 25 1.1 |-10.995 Commons/Atrium/Guard|clear
+SLICE 25 4.97 |-10.860 Commons/Atrium/Upper|clear
+SLICE 23 -0.1 |-9.060 Dorm21/0F/EastStair/Landing|clear
+SLICE 23 1.1 |-10.860 Commons/Atrium/Side|-13.270 Commons/Atrium/Vending
+SLICE 23 4.97 |-10.860 Commons/Atrium/Upper|clear
+SLICE 21 -0.1 |-9.803 Dorm21/0F/Odd_Public/Slab|clear
+SLICE 21 1.1 |-10.860 Commons/Atrium/Side|-17.100 Commons/Atrium/Desk
+SLICE 21 4.97 |-10.860 Commons/Atrium/Upper|clear
+SLICE 19 -0.1 |-9.803 Dorm21/0F/Odd_Public/Slab|clear
+SLICE 19 1.1 |-10.860 Commons/Atrium/Side|-14.155 Commons/Atrium/Column
+SLICE 19 4.97 |-10.860 Commons/Atrium/Upper|-14.155 Commons/Atrium/Column
+SLICE 18 -0.1 |-9.803 Dorm21/0F/Odd_Public/Slab|clear
+SLICE 18 1.1 |-10.860 Commons/Atrium/Side|clear
+SLICE 18 4.97 |-10.000 Commons/Brickwork/Link cladding|clear
+SLICE 17 -0.1 |-9.803 Dorm21/0F/Odd_Public/Slab|clear
+SLICE 17 1.1 |-10.860 Commons/Atrium/Side|clear
+SLICE 17 4.97 |clear|clear
+SLICE 16 -0.1 |-9.803 Dorm21/0F/Odd_Public/Slab|clear
+SLICE 16 1.1 |-10.860 Commons/Atrium/Side|clear
+SLICE 16 4.97 |clear|clear
+SLICE 15 -0.1 |-9.803 Dorm21/0F/Odd_Public/Slab|clear
+SLICE 15 1.1 |-1.412 Dorm21/0F/Odd_Public/Reveal|clear
+SLICE 15 4.97 |-9.999 Dorm21/1F/ServiceReturn/Bridge return|clear
+SLICE 14 -0.1 |-9.803 Dorm21/0F/Odd_Public/Slab|clear
+SLICE 14 1.1 |-1.412 Dorm21/0F/Odd_Public/Reveal|clear
+SLICE 14 4.97 |-9.060 Dorm21/1F/LinkPassage/Reveal|clear
+SLICE 13 -0.1 |-9.803 Dorm21/0F/Odd_Public/Slab|clear
+SLICE 13 1.1 |-1.412 Dorm21/0F/Odd_Public/Reveal|clear
+SLICE 13 4.97 |-1.412 Dorm21/1F/Odd_Public/Reveal|clear
+SLICE 11 -0.1 |-9.803 Dorm21/0F/Odd_Public/Slab|clear
+SLICE 11 1.1 |-1.412 Dorm21/0F/Odd_Public/Reveal|clear
+SLICE 11 4.97 |-1.412 Dorm21/1F/Odd_Public/Reveal|clear
+SLICE 9 -0.1 |-9.803 Dorm21/0F/Odd_Public/Slab|-16.621 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE 9 1.1 |-1.412 Dorm21/0F/Odd_Public/Reveal|-16.621 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE 9 4.97 |-1.412 Dorm21/1F/Odd_Public/Reveal|clear
+SLICE 7 -0.1 |-9.803 Dorm21/0F/Odd_Public/Slab|-13.581 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE 7 1.1 |-1.412 Dorm21/0F/Odd_Public/Reveal|-13.495 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE 7 4.97 |-1.412 Dorm21/1F/Odd_Public/Reveal|clear
+SLICE 5 -0.1 |-9.803 Dorm21/0F/Odd_Public/Slab|-13.636 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE 5 1.1 |-1.412 Dorm21/0F/Odd_Public/Reveal|-13.636 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE 5 4.97 |-1.412 Dorm21/1F/Odd_Public/Reveal|clear
+SLICE 0 -0.1 |-9.803 Dorm21/0F/Odd_Public/Slab|-13.772 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE 0 1.1 |clear|-13.772 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE 0 4.97 |clear|clear
+SLICE -5 -0.1 |-9.803 Dorm21/0F/Odd_Public/Slab|-13.907 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE -5 1.1 |clear|-13.821 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE -5 4.97 |clear|clear
+SLICE -10 -0.1 |-9.803 Dorm21/0F/Odd_Public/Slab|-13.666 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE -10 1.1 |-1.412 Dorm21/0F/Odd_Public/Reveal|-13.666 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE -10 4.97 |-1.412 Dorm21/1F/Odd_Public/Reveal|-18.196 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE -15 -0.1 |-9.803 Dorm21/0F/Odd_Public/Slab|-14.179 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE -15 1.1 |-1.412 Dorm21/0F/Odd_Public/Reveal|-14.092 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE -15 4.97 |-1.412 Dorm21/1F/Odd_Public/Reveal|clear
+SLICE -20 -0.1 |-9.060 Dorm21/0F/WetRooms/Shell/Wet floor|-14.314 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE -20 1.1 |-9.060 Dorm21/0F/WetRooms/Shell/Reveal|-14.228 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE -20 4.97 |-9.060 Dorm21/1F/WetRooms/Shell/Reveal|clear
+SLICE -25 -0.1 |-9.060 Dorm21/0F/WetRooms/Shell/Wet floor|-14.450 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE -25 1.1 |-9.060 Dorm21/0F/WetRooms/Shell/Sill|-14.450 NingboTech/03 Institutes/菜鸟驿站_1019041924
+SLICE -25 4.97 |-9.020 Dorm21/1F/WetRooms/Shell/Glass|clear
+SLICE -30 -0.1 |-8.900 Dorm21/0F/WestStair/Underflight|clear
+SLICE -30 1.1 |-9.060 Dorm21/0F/WestStair/Base|clear
+SLICE -30 4.97 |-9.060 Dorm21/0F/WestStair/Lintel|clear
+SLICE -33 -0.1 |-1.360 Dorm21/0F/Gallery/Corridor|clear
+SLICE -33 1.1 |-9.060 Dorm21/0F/Gallery/Service facade|clear
+SLICE -33 4.97 |-9.060 Dorm21/1F/Gallery/Service facade|clear
+SLICE -35 -0.1 |clear|clear
+SLICE -35 1.1 |clear|clear
+SLICE -35 4.97 |clear|clear

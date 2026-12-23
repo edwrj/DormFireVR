@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880"><g font-family="Microsoft YaHei,SimHei,sans-serif">
+<rect x="0" y="0" width="1200" height="880" fill="#f9f8f3" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<rect x="0" y="0" width="1200" height="8" fill="#08786e" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<text x="46" y="59" font-size="34" font-weight="700" fill="#203949" text-anchor="start">02    横剖面与上铺视域</text>
+<text x="1150" y="55" font-size="20" font-weight="600" fill="#597481" text-anchor="end">DormFireVR    /    TASK-004     •     S–01</text>
+<path d="M46 85 L1154 85" stroke="#597481" stroke-width="1"/>
+<text x="46" y="128" font-size="20" font-weight="500" fill="#597481" text-anchor="start">从房门看向阳台    /    穿过 C、D 桌位，护栏及椅背为投影</text>
+<rect x="145" y="195" width="640" height="512" fill="#fffdf6" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<rect x="129" y="179" width="672" height="16" fill="#203949" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<rect x="129" y="707" width="672" height="17" fill="#203949" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<rect x="129" y="195" width="16" height="512" fill="#203949" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<rect x="785" y="195" width="16" height="512" fill="#203949" stroke="none" stroke-width="1" stroke-dasharray="none"/>
+<rect x="145" y="339" width="6" height="368" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="300" y="339" width="5" height="368" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="145" y="411" width="160" height="12" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="150" y="395" width="150" height="16" fill="#df9b7a" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="300" y="375" width="5" height="5" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="300" y="339" width="5" height="5" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="145" y="587" width="104" height="6" fill="#ebce9f" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="148" y="593" width="5" height="114" fill="#ebce9f" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="145" y="494" width="35.2" height="5" fill="#ebce9f" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="145" y="452" width="35.2" height="5" fill="#ebce9f" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="233" y="631" width="80" height="6" fill="#ebce9f" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="308" y="573" width="5" height="58" fill="#ebce9f" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="236" y="637" width="5" height="70" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="308" y="637" width="5" height="70" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="779" y="339" width="6" height="368" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="625" y="339" width="5" height="368" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="625" y="411" width="160" height="12" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="630" y="395" width="150" height="16" fill="#bacdd0" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="625" y="375" width="5" height="5" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="625" y="339" width="5" height="5" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="681" y="587" width="104" height="6" fill="#ebce9f" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="777" y="593" width="5" height="114" fill="#ebce9f" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="749.8" y="494" width="35.2" height="5" fill="#ebce9f" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="749.8" y="452" width="35.2" height="5" fill="#ebce9f" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="617" y="631" width="80" height="6" fill="#ebce9f" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="617" y="573" width="5" height="58" fill="#ebce9f" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="689" y="637" width="5" height="70" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="617" y="637" width="5" height="70" fill="#203949" stroke="#203949" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M98 195 L98 707" stroke="#597481" stroke-width="1.5"/>
+<path d="M92 195 L104 195" stroke="#597481" stroke-width="2"/>
+<path d="M92 707 L104 707" stroke="#597481" stroke-width="2"/>
+<text x="88" y="457" font-size="17" font-weight="600" fill="#597481" text-anchor="end">3.20</text>
+<path d="M258 195 L258 395" stroke="#597481" stroke-width="1.5"/>
+<path d="M252 195 L264 195" stroke="#597481" stroke-width="2"/>
+<path d="M252 395 L264 395" stroke="#597481" stroke-width="2"/>
+<text x="248" y="301" font-size="17" font-weight="600" fill="#597481" text-anchor="end">1.25</text>
+<path d="M313 667 L617 667" stroke="#08786e" stroke-width="2"/>
+<path d="M313 660 L313 674" stroke="#08786e" stroke-width="2"/>
+<path d="M617 660 L617 674" stroke="#08786e" stroke-width="2"/>
+<text x="465" y="658" font-size="18" font-weight="700" fill="#08786e" text-anchor="middle">收椅 1.90</text>
+<text x="465" y="264" font-size="22" font-weight="700" fill="#203949" text-anchor="middle">净高 3.20</text>
+<text x="465" y="345" font-size="18" font-weight="600" fill="#203949" text-anchor="middle">护栏顶 2.30</text>
+<text x="465" y="399" font-size="18" font-weight="600" fill="#ac472e" text-anchor="middle">床垫顶 1.95</text>
+<text x="465" y="436" font-size="18" font-weight="400" fill="#597481" text-anchor="middle">床板顶 1.85</text>
+<text x="465" y="586" font-size="18" font-weight="600" fill="#203949" text-anchor="middle">桌面 0.75</text>
+<text x="223" y="361" font-size="25" font-weight="700" fill="#ac472e" text-anchor="middle">C</text>
+<text x="706" y="361" font-size="25" font-weight="700" fill="#203949" text-anchor="middle">D</text>
+<path d="M145 765 L305 765" stroke="#08786e" stroke-width="2"/>
+<path d="M145 758 L145 772" stroke="#08786e" stroke-width="2"/>
+<path d="M305 758 L305 772" stroke="#08786e" stroke-width="2"/>
+<text x="225" y="756" font-size="18" font-weight="700" fill="#08786e" text-anchor="middle">1.00</text>
+<path d="M305 765 L625 765" stroke="#08786e" stroke-width="2"/>
+<path d="M305 758 L305 772" stroke="#08786e" stroke-width="2"/>
+<path d="M625 758 L625 772" stroke="#08786e" stroke-width="2"/>
+<text x="465" y="756" font-size="18" font-weight="700" fill="#08786e" text-anchor="middle">2.00</text>
+<path d="M625 765 L785 765" stroke="#08786e" stroke-width="2"/>
+<path d="M625 758 L625 772" stroke="#08786e" stroke-width="2"/>
+<path d="M785 758 L785 772" stroke="#08786e" stroke-width="2"/>
+<text x="705" y="756" font-size="18" font-weight="700" fill="#08786e" text-anchor="middle">1.00</text>
+<text x="850" y="195" font-size="23" font-weight="700" fill="#08786e" text-anchor="start">上铺的第一眼</text>
+<text x="850" y="231" font-size="18" font-weight="400" fill="#203949" text-anchor="start">枕端靠阳台，朝房门方向。</text>
+<text x="850" y="261" font-size="18" font-weight="400" fill="#203949" text-anchor="start">先看见近处栏杆和对床轮廓，</text>
+<text x="850" y="291" font-size="18" font-weight="400" fill="#203949" text-anchor="start">转头后再辨认门上亮窗。</text>
+<text x="850" y="321" font-size="18" font-weight="400" fill="#203949" text-anchor="start">夜间以帘隙光勾出床沿。</text>
+<text x="850" y="425" font-size="23" font-weight="700" fill="#08786e" text-anchor="start">床上空间</text>
+<text x="850" y="461" font-size="18" font-weight="400" fill="#203949" text-anchor="start">床垫至顶面 1.25 m。</text>
+<text x="850" y="491" font-size="18" font-weight="400" fill="#203949" text-anchor="start">护栏高出床垫 0.35 m。</text>
+<text x="850" y="521" font-size="18" font-weight="400" fill="#203949" text-anchor="start">需复核寝具厚度、坐起视点</text>
+<text x="850" y="551" font-size="18" font-weight="400" fill="#203949" text-anchor="start">和头顶灯具的局部影响。</text>
+<text x="850" y="647" font-size="23" font-weight="700" fill="#08786e" text-anchor="start">下铺空间</text>
+<text x="850" y="683" font-size="18" font-weight="400" fill="#203949" text-anchor="start">书桌下留出腿部空间。</text>
+<text x="850" y="713" font-size="18" font-weight="400" fill="#203949" text-anchor="start">床下净高另扣结构厚度，</text>
+<text x="850" y="743" font-size="18" font-weight="400" fill="#203949" text-anchor="start">床梯落点见平面图。</text>
+<path d="M46 823 L1154 823" stroke="#597481" stroke-width="1"/>
+<text x="46" y="858" font-size="18" font-weight="500" fill="#597481" text-anchor="start">C01   /   C00+       设计建议 · 单位 m · 无现场实测数据 · 非施工图</text></g></svg>

@@ -1,0 +1,15 @@
+Baseline F37F26488ECCF4BCBF6306F08273929A2557E5FA327F2B026FADF5A74095979F  files=1301
+Candidate DF75490D19B00D036E1662DEAFA790543B15DF56F434092F10A149B7AC875788  files=1365
+Scene 90961350B8C1F88919FFBF00C13C7B8C1B23C96273A9B9A6CF21175544C123BD
+Asset delta 87   Tool delta 7
+BridgeReview.Bake
+BRIDGE facades 302 terraces + 18 barred court bays
+CORRIDOR BRIDGE PASS 3 clear lanes, floor probes=1203
+CORRIDOR VERIFIED 320 addresses; one rig and paired spawns; renderer dependencies resolved
+BRIDGE SURVEY PASS 7055 points on five deck lanes, stairs, underpasses and 16 window rays
+BRIDGE overhead 606 Ceiling,Roof
+BRIDGE ENVELOPE PASS 42675 gallery and yard samples, 2880 slab, 3052 roof, 36 window guard, 98 ceiling checks
+CORRIDOR VERIFIED 320 addresses; one rig and paired spawns; renderer dependencies resolved
+WET 14 suites floor and capsule samples PASS 8029
+ENTRANCES PASS 3373 clear capsule and surface samples
+Exiting without the bug reporter. Application will terminate with return code 0

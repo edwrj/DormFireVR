@@ -1,0 +1,359 @@
+DormBuilding_Corridor | 2026-12-17 | Unity 6000.3.21f1 | StandaloneWindows64 D3D11
+
+DormBuilding.exe c8b0d73dc40e4f2cddbf656cfb7257fcb8273da22e44e12a8694cd8e275c6fb2
+DormBuilding_Data/Managed/Assembly-CSharp.dll 8027dacd25eb43ebb79fb8d2d8a90b5ebff3a96ff771ecbdf541599273ee4a18
+DormBuilding_Data/level0 2c8ad1397b7a40bc0c1ac41cf99089593084854bc8f5797e7931d3fa24ceb80a
+
+b2
+CORRIDOR SITE PASS shifted=22 trees, cleared=2929 outdoor quads
+ROOM SHELL PASS count=320 clearCapsules=960 floorProbes=2560
+CORRIDOR BRIDGE PASS 3 clear lanes, floor probes=1203
+CORRIDOR PAIRS 124 including 2 legacy 103/104; max centre error 0.0000029 m
+CORRIDOR VERIFIED 320 addresses; one rig and paired spawns; renderer dependencies resolved
+CORRIDOR BUILD Succeeded errors=0 bytes=319343993
+
+corridorProbe2
+HALL PASS 320 dorm addresses plus commons
+HALL PASS 21/0F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 21/0F electrical panels and three cabinets
+HALL PASS 21/0F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 21/0F both stair mouths clear; solid plain wall opposite service end
+HALL PASS no 105 in bridge 21
+HALL PASS 21/1F physical pair count 8 (left/center/right corridor sightlines)
+HALL PASS 21/1F electrical panels and three cabinets
+HALL PASS 21/1F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 21/1F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 21/2F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 21/2F electrical panels and three cabinets
+HALL PASS 21/2F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 21/2F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 21/3F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 21/3F electrical panels and three cabinets
+HALL PASS 21/3F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 21/3F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 21/4F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 21/4F electrical panels and three cabinets
+HALL PASS 21/4F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 21/4F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 21/5F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 21/5F electrical panels and three cabinets
+HALL PASS 21/5F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 21/5F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 21/6F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 21/6F electrical panels and three cabinets
+HALL PASS 21/6F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 21/6F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 20/0F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 20/0F electrical panels and three cabinets
+HALL PASS 20/0F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 20/0F both stair mouths clear; solid plain wall opposite service end
+HALL PASS no 105 in bridge 20
+HALL PASS 20/1F physical pair count 8 (left/center/right corridor sightlines)
+HALL PASS 20/1F electrical panels and three cabinets
+HALL PASS 20/1F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 20/1F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 20/2F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 20/2F electrical panels and three cabinets
+HALL PASS 20/2F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 20/2F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 20/3F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 20/3F electrical panels and three cabinets
+HALL PASS 20/3F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 20/3F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 20/4F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 20/4F electrical panels and three cabinets
+HALL PASS 20/4F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 20/4F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 20/5F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 20/5F electrical panels and three cabinets
+HALL PASS 20/5F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 20/5F both stair mouths clear; solid plain wall opposite service end
+HALL PASS 20/6F physical pair count 9 (left/center/right corridor sightlines)
+HALL PASS 20/6F electrical panels and three cabinets
+HALL PASS 20/6F 628 faces opposite electric panels beyond cabinet; sequence 602-cabinet-electric; static
+HALL PASS 20/6F both stair mouths clear; solid plain wall opposite service end
+HALL PASS actual leaf alignment pairs=124, including 2 preserved 103/104 bays outside map
+HALL PASS spawn 21/606
+HALL PASS 606 swing space
+HALL PASS open 606 from inside
+HALL PASS 606 centered inside
+HALL PASS 21_6F_606 align
+HALL PASS 21_6F_606 leave
+HALL PASS 21_6F_605 approach
+HALL PASS 21_6F_605 independent lock intercept
+HALL PASS 21_6F_605 quarter-turn
+HALL PASS 21_6F_605 bow pull, key back at rest
+HALL PASS 21_6F_605 walk inside
+HALL PASS 21_6F_605 floor supported
+HALL PASS 21_6F_605 full interior
+HALL PASS 21_6F_605 align
+HALL PASS 21_6F_605 leave
+HALL PASS 605 corridor
+HALL PASS 21 toward high numbers
+HALL PASS 21 END628
+HALL PASS 21 near double panels
+HALL PASS 21 face tail stair
+HALL PASS 21 628 landing
+HALL PASS 21/628 6F to 5F landing
+HALL PASS 21/628 6F to 5F flight
+HALL PASS 21/628 6F to 5F turn
+HALL PASS 21/628 6F to 5F reached
+HALL PASS 21/628 5F to 6F landing
+HALL PASS 21/628 5F to 6F flight
+HALL PASS 21/628 5F to 6F turn
+HALL PASS 21/628 5F to 6F reached
+HALL PASS 21 628 top
+HALL PASS 21 return from 628
+HALL PASS 21 pass midline
+HALL PASS 21 before head
+HALL PASS 21 END602
+HALL PASS 21 at 602
+HALL PASS 21 602 stair overlook
+HALL PASS 21 align head
+HALL PASS 21/602 6F to 5F landing
+HALL PASS 21/602 6F to 5F flight
+HALL PASS 21/602 6F to 5F turn
+HALL PASS 21/602 6F to 5F reached
+HALL PASS 21/602 5F to 4F landing
+HALL PASS 21/602 5F to 4F flight
+HALL PASS 21/602 5F to 4F turn
+HALL PASS 21/602 5F to 4F reached
+HALL PASS 21/602 4F to 3F landing
+HALL PASS 21/602 4F to 3F flight
+HALL PASS 21/602 4F to 3F turn
+HALL PASS 21/602 4F to 3F reached
+HALL PASS 21/602 3F to 2F landing
+HALL PASS 21/602 3F to 2F flight
+HALL PASS 21/602 3F to 2F turn
+HALL PASS 21/602 3F to 2F reached
+HALL PASS 21/602 2F to 1F landing
+HALL PASS 21/602 2F to 1F flight
+HALL PASS 21/602 2F to 1F turn
+HALL PASS 21/602 2F to 1F reached
+HALL PASS 21/602 1F to 0F landing
+HALL PASS 21/602 1F to 0F flight
+HALL PASS 21/602 1F to 0F turn
+HALL PASS 21/602 1F to 0F reached
+HALL PASS 21 lower gallery
+HALL PASS 21/602 0F to 1F landing
+HALL PASS 21/602 0F to 1F flight
+HALL PASS 21/602 0F to 1F turn
+HALL PASS 21/602 0F to 1F reached
+HALL PASS 21 link level
+HALL PASS 21-1F-102 approach
+HALL PASS 21-1F-102 clear sightlines to both sill and glass
+HALL PASS 21-1F-102 service bay
+HALL PASS 21-1F-102 at window
+HALL PASS 21-1F-128 approach
+HALL PASS 21-1F-128 clear sightlines to both sill and glass
+HALL PASS 21-1F-128 service bay
+HALL PASS 21-1F-128 at window
+HALL PASS 21 link approach
+HALL PASS 21 connector
+HALL PASS midpoint
+HALL PASS bridge evicts all interiors
+HALL PASS 20 connector
+HALL PASS 20 gallery
+HALL PASS 20_1F_108 approach
+HALL PASS 20_1F_108 independent lock intercept
+HALL PASS 20_1F_108 quarter-turn
+HALL PASS 20_1F_108 bow pull, key back at rest
+HALL PASS 20_1F_108 walk inside
+HALL PASS 20_1F_108 floor supported
+HALL PASS 20_1F_108 full interior
+HALL PASS 20_1F_108 align
+HALL PASS 20_1F_108 leave
+HALL PASS 20 turn
+HALL PASS 20-1F-102 approach
+HALL PASS 20-1F-102 clear sightlines to both sill and glass
+HALL PASS 20-1F-102 service bay
+HALL PASS 20-1F-102 at window
+HALL PASS 20-1F-128 approach
+HALL PASS 20-1F-128 clear sightlines to both sill and glass
+HALL PASS 20-1F-128 service bay
+HALL PASS 20-1F-128 at window
+HALL PASS 20 head
+HALL PASS 20/602 1F to 0F landing
+HALL PASS 20/602 1F to 0F flight
+HALL PASS 20/602 1F to 0F turn
+HALL PASS 20/602 1F to 0F reached
+HALL PASS 20 lower gallery
+HALL PASS 20/602 0F to 1F landing
+HALL PASS 20/602 0F to 1F flight
+HALL PASS 20/602 0F to 1F turn
+HALL PASS 20/602 0F to 1F reached
+HALL PASS 20/602 1F to 2F landing
+HALL PASS 20/602 1F to 2F flight
+HALL PASS 20/602 1F to 2F turn
+HALL PASS 20/602 1F to 2F reached
+HALL PASS 20/602 2F to 3F landing
+HALL PASS 20/602 2F to 3F flight
+HALL PASS 20/602 2F to 3F turn
+HALL PASS 20/602 2F to 3F reached
+HALL PASS 20/602 3F to 4F landing
+HALL PASS 20/602 3F to 4F flight
+HALL PASS 20/602 3F to 4F turn
+HALL PASS 20/602 3F to 4F reached
+HALL PASS 20/602 4F to 5F landing
+HALL PASS 20/602 4F to 5F flight
+HALL PASS 20/602 4F to 5F turn
+HALL PASS 20/602 4F to 5F reached
+HALL PASS 20/602 5F to 6F landing
+HALL PASS 20/602 5F to 6F flight
+HALL PASS 20/602 5F to 6F turn
+HALL PASS 20/602 5F to 6F reached
+HALL PASS 20 gallery top
+HALL PASS 20 toward high numbers
+HALL PASS 20 END628
+HALL PASS 20 near double panels
+HALL PASS 20 face tail stair
+HALL PASS 20 628 landing
+HALL PASS 20/628 6F to 5F landing
+HALL PASS 20/628 6F to 5F flight
+HALL PASS 20/628 6F to 5F turn
+HALL PASS 20/628 6F to 5F reached
+HALL PASS 20/628 5F to 6F landing
+HALL PASS 20/628 5F to 6F flight
+HALL PASS 20/628 5F to 6F turn
+HALL PASS 20/628 5F to 6F reached
+HALL PASS 20 628 top
+HALL PASS 20 return from 628
+HALL PASS 20 pass midline
+HALL PASS 20 before head
+HALL PASS 20 END602
+HALL PASS 20 at 602
+HALL PASS 20 602 stair overlook
+HALL PASS 20 align head
+HALL PASS 20 opposite dorm 606
+HALL PASS 20_6F_606 approach
+HALL PASS 20_6F_606 independent lock intercept
+HALL PASS 20_6F_606 quarter-turn
+HALL PASS 20_6F_606 bow pull, key back at rest
+HALL PASS 20_6F_606 walk inside
+HALL PASS 20_6F_606 floor supported
+HALL PASS 20_6F_606 full interior
+HALL PASS 20/606 desk
+HALL PASS 20/606 journal pickup, entire route without teleport
+HALL PASS all staircase ends and 3 independently opened rooms
+HALL END checks=222 failures=0 pairs=124 mapped=122 extras=2 maxOffsetMm=0.0019 legs=18 entered=3
+
+roomsProbe2
+ROOMTEST PASS all unique 320 authored bays match Dorm20/Dorm21 source map, excluding bridges
+ROOMTEST PASS spawn in 21/606
+ROOMTEST PASS clear interior swing
+ROOMTEST PASS open 606 from inside
+ROOMTEST PASS 21_6F_606 align
+ROOMTEST PASS 21_6F_606 leave
+ROOMTEST PASS 21_6F_608 approach
+ROOMTEST PASS 21_6F_608 ready before sill
+ROOMTEST PASS 21_6F_608 quarter-turn
+ROOMTEST PASS 21_6F_608 bow pull opens
+ROOMTEST PASS 21_6F_608 cross open sill
+ROOMTEST PASS 21_6F_608 interior
+ROOMTEST PASS 21_6F_608 independent default layout
+ROOMTEST PASS 21_6F_608 align
+ROOMTEST PASS 21_6F_608 leave
+ROOMTEST PASS 606 door approach, leave 608 open
+ROOMTEST PASS 606 stayed open while in 608
+ROOMTEST PASS reenter 606
+ROOMTEST PASS 606 aisle
+ROOMTEST PASS 606 C desk
+ROOMTEST PASS pick red journal in 606
+ROOMTEST PASS carry to entrance
+ROOMTEST PASS 21_6F_606 align
+ROOMTEST PASS 21_6F_606 leave
+ROOMTEST PASS carry to 608
+ROOMTEST PASS continuous grip in gallery
+ROOMTEST PASS carry across 608 sill
+ROOMTEST PASS carry to 608 aisle
+ROOMTEST PASS carry inside 608
+ROOMTEST PASS single journal held throughout 606 to 608
+ROOMTEST PASS 608 has native journal and placed 606 journal (12.631, 20.400, 5.438)
+ROOMTEST PASS 608 door while journal remains
+ROOMTEST PASS 21_6F_608 align
+ROOMTEST PASS 21_6F_608 leave
+ROOMTEST PASS corridor center
+ROOMTEST PASS opposite side 603
+ROOMTEST PASS 21_6F_603 approach
+ROOMTEST PASS 21_6F_603 ready before sill
+ROOMTEST PASS 21_6F_603 quarter-turn
+ROOMTEST PASS 21_6F_603 bow pull opens
+ROOMTEST PASS 21_6F_603 cross open sill
+ROOMTEST PASS 21_6F_603 interior
+ROOMTEST PASS 21_6F_603 independent default layout
+ROOMTEST PASS 603 switch position
+ROOMTEST PASS 603 opposite-side room light off
+ROOMTEST PASS 603 dispenser position
+ROOMTEST PASS 603 cold tap flowing
+ROOMTEST PASS 603 aisle
+ROOMTEST PASS 603 opposite-side C desk
+ROOMTEST PASS 603 mirrored drawer moves toward aisle 0.405
+ROOMTEST PASS 603 walk back
+ROOMTEST PASS 21_6F_603 align
+ROOMTEST PASS 21_6F_603 leave
+ROOMTEST PASS independent corridor stations 320/320 entered
+ROOMTEST PASS bounded previews and active props max=5/23
+ROOMTEST PASS one player, one interaction rig, one camera after sweep
+ROOMTEST PASS far in Commons: no active suite, preview, or loose prop
+ROOMTEST PASS all 320 exterior shells restored in Commons
+ROOMTEST PASS 603 open drawer restored after sweep
+ROOMTEST PASS 603 lighting and cold tap restored
+ROOMTEST PASS 20/603 lighting and tap independent
+ROOMTEST PASS other building 603 independent, drawer closed
+ROOMTEST PASS distant transfer released
+ROOMTEST PASS 606 no duplicate on desk upon return
+ROOMTEST PASS both independent 608 books after long eviction
+ROOMTEST PASS re-grab migrated journal after full sweep
+ROOMTEST END checks=66 failures=0 anchors=320 entered=320 minPreview=0 maxPreview=5 peakActiveBodies=23
+
+suiteCheck2
+SUITE END checks=57 failures=0
+
+furnitureCheck2
+FIXTURE END checks=81 failures=0
+
+stateProbe2
+STATE END checks=23 failures=0
+
+vr2
+SUITEVR PASS both skins body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS spawn at 606 body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS walk (17.15, 20.40, 2.83) body=(17.145, 20.400, 2.840) hands=(17.335, 21.780, 2.400)/(16.955, 21.780, 2.400)
+SUITEVR PASS unlock body=(17.145, 20.400, 2.840) hands=(17.335, 21.780, 2.400)/(16.748, 21.343, 2.335)
+SUITEVR PASS pull into room body=(17.145, 20.400, 2.840) hands=(17.335, 21.780, 2.400)/(16.012, 21.323, 3.028)
+SUITEVR PASS walk (16.81, 20.40, 3.59) body=(16.812, 20.400, 3.586) hands=(17.002, 21.550, 3.146)/(16.622, 21.550, 3.146)
+SUITEVR PASS walk (16.33, 20.40, 3.59) body=(16.345, 20.400, 3.590) hands=(16.535, 21.550, 3.150)/(16.155, 21.550, 3.150)
+SUITEVR PASS walk (16.33, 20.40, 0.76) body=(16.330, 20.400, 0.767) hands=(16.520, 21.550, 0.327)/(16.140, 21.550, 0.327)
+SUITEVR PASS enter sixth-floor gallery body=(16.330, 20.400, 0.767) hands=(16.520, 21.550, 0.327)/(16.140, 21.550, 0.327)
+SUITEVR PASS walk (16.37, 20.40, 2.04) body=(16.366, 20.400, 2.026) hands=(16.556, 21.550, 1.586)/(16.176, 21.550, 1.586)
+SUITEVR PASS close with outside pull, key follows: 0 body=(16.366, 20.400, 1.670) hands=(16.556, 21.550, 1.230)/(16.725, 21.448, 1.999)
+SUITEVR PASS walk (16.68, 20.40, 1.57) body=(16.675, 20.400, 1.567) hands=(16.865, 21.550, 1.127)/(16.485, 21.550, 1.127)
+SUITEVR PASS counterclockwise does not unlock body=(16.675, 20.400, 1.567) hands=(16.865, 21.550, 1.127)/(16.748, 21.343, 2.024)
+SUITEVR PASS partial rotation 69 body=(16.675, 20.400, 1.567) hands=(16.865, 21.550, 1.127)/(16.748, 21.343, 2.024)
+SUITEVR PASS partial rotation springs back body=(16.675, 20.400, 1.567) hands=(16.865, 21.550, 1.127)/(16.748, 21.343, 2.024)
+SUITEVR PASS tracking loss releases a partial turn body=(16.675, 20.400, 1.567) hands=(16.865, 21.550, 1.127)/(16.748, 21.343, 2.024)
+SUITEVR PASS physical extraction to right hand (16.748, 21.343, 1.986) body=(16.675, 20.400, 1.567) hands=(16.865, 21.550, 1.127)/(16.748, 21.343, 1.849)
+SUITEVR PASS two normal key contacts body=(16.675, 20.400, 1.567) hands=(16.718, 21.353, 1.966)/(16.748, 21.343, 1.849)
+SUITEVR PASS right to left handoff body=(16.675, 20.400, 1.567) hands=(16.718, 21.353, 1.966)/(16.748, 21.343, 1.849)
+SUITEVR PASS left hand releases blade into socket body=(16.675, 20.400, 1.567) hands=(16.718, 21.343, 2.019)/(16.435, 21.530, 1.227)
+SUITEVR PASS clockwise 90 from left wrist opens the door: 90 / 9.99997 body=(16.675, 20.400, 1.567) hands=(16.748, 21.343, 2.024)/(16.485, 21.550, 1.127)
+SUITEVR PASS barrel springs back without reclosing body=(16.675, 20.400, 1.567) hands=(16.748, 21.343, 2.024)/(16.485, 21.550, 1.127)
+SUITEVR PASS walk (16.34, 20.40, 1.83) body=(16.345, 20.400, 1.826) hands=(16.535, 21.550, 1.386)/(16.155, 21.550, 1.386)
+SUITEVR PASS push by fixed pull: 87.00001 body=(16.345, 20.400, 1.826) hands=(16.535, 21.550, 1.386)/(16.027, 21.450, 3.037)
+SUITEVR PASS walk (16.33, 20.40, 3.46) body=(16.330, 20.400, 3.459) hands=(16.520, 21.550, 3.019)/(16.140, 21.550, 3.019)
+SUITEVR PASS walk (16.33, 20.40, 1.19) body=(16.330, 20.400, 1.196) hands=(16.520, 21.550, 0.756)/(16.140, 21.550, 0.756)
+SUITEVR PASS walk (12.13, 20.40, 1.19) body=(12.130, 20.400, 1.190) hands=(12.320, 21.550, 0.750)/(11.940, 21.550, 0.750)
+SUITEVR PASS walk (12.48, 20.40, 1.57) body=(12.480, 20.400, 1.565) hands=(12.670, 21.550, 1.125)/(12.290, 21.550, 1.125)
+SUITEVR PASS neighbor 608 independently locked body=(12.480, 20.400, 1.565) hands=(12.670, 21.550, 1.125)/(12.290, 21.550, 1.125)
+SUITEVR PASS same hands and camera; no duplicate rig body=(12.480, 20.400, 1.565) hands=(12.670, 21.550, 1.125)/(12.290, 21.550, 1.125)
+SUITEVR PASS 608 left wrist opens the door: 90 / 9.99997 body=(12.480, 20.400, 1.565) hands=(12.548, 21.343, 2.024)/(12.290, 21.550, 1.125)
+SUITEVR PASS walk (12.14, 20.40, 1.83) body=(12.149, 20.400, 1.823) hands=(12.339, 21.550, 1.383)/(11.959, 21.550, 1.383)
+SUITEVR PASS 608 right hand pushes the leaf: 86.99998 body=(12.149, 20.400, 1.823) hands=(12.339, 21.550, 1.383)/(11.827, 21.450, 3.037)
+SUITEVR PASS walk (12.13, 20.40, 3.46) body=(12.130, 20.400, 3.456) hands=(12.320, 21.550, 3.016)/(11.940, 21.550, 3.016)
+SUITEVR PASS 608 interior physics active on entry body=(12.130, 20.400, 3.456) hands=(12.320, 21.550, 3.016)/(11.940, 21.550, 3.016)
+SUITEVR PASS walk (12.13, 20.40, 1.19) body=(12.130, 20.400, 1.193) hands=(12.320, 21.550, 0.753)/(11.940, 21.550, 0.753)
+SUITEVR PASS walk (16.33, 20.40, 1.19) body=(16.330, 20.400, 1.190) hands=(16.520, 21.550, 0.750)/(16.140, 21.550, 0.750)
+SUITEVR PASS walk (16.33, 20.40, 3.46) body=(16.330, 20.400, 3.453) hands=(16.520, 21.550, 3.013)/(16.140, 21.550, 3.013)
+SUITEVR PASS 606 retained its own open door and seated key body=(16.330, 20.400, 3.453) hands=(16.520, 21.550, 3.013)/(16.140, 21.550, 3.013)
+SUITEVR END failures=0
+XRI PASS 39

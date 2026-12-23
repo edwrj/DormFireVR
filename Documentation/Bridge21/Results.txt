@@ -1,0 +1,168 @@
+BuildingBridge21 / 2026-12-19 / Unity 6000.3.21f1
+Parent BuildingUnified F37F26488ECCF4BCBF6306F08273929A2557E5FA327F2B026FADF5A74095979F
+Source 8F7ED8C1B8501404EFD16D48FB37D1CB3934CE91371D588BE74A70100C0C202C
+Scene Assets/DormFire/Scenes/DormBuilding_Corridor.unity
+Scene SHA256 F0E17917196C190B646DDFBF12491A84F26FD31C14B4EE4210A817159EC33EC4
+Windows data SHA256 87838FE5452AE1EB43DBCDCD24F567C48FB468A9E335133250AA8B17F150EAC1
+Android APK SHA256 F0357CD6CC64F7B6E657BF8E5B4B4AA6DEE34BECD3138D2628FE183D57AB8F03
+
+[Editor geometry]  BridgeReview.Bake, saved then reopened
+BRIDGE facades 302 terraces + 18 barred court bays
+CORRIDOR BRIDGE PASS 3 clear lanes, floor probes=1203
+BRIDGE FACADES PASS 302 terraces + 18 ground bays, separate planting
+BRIDGE SURVEY PASS 7055 points on five deck lanes, stairs, underpasses and 16 window rays
+BRIDGE overhead 606 Ceiling,Roof
+BRIDGE ENVELOPE PASS 42675 gallery and yard samples, 2880 slab, 3052 roof, 36 window guard, 98 ceiling checks
+WET 14 suites floor and capsule samples PASS 8029
+ENTRANCES PASS 3373 clear capsule and surface samples
+Exiting without the bug reporter. Application will terminate with return code 0
+
+[Windows x64]  development player
+CORRIDOR VERIFIED 320 addresses; one rig and paired spawns; renderer dependencies resolved
+BRIDGE FACADES PASS 302 terraces + 18 ground bays, separate planting
+MAINLINE 8F7ED8C1B8501404EFD16D48FB37D1CB3934CE91371D588BE74A70100C0C202C files=1367 scene=F0E17917196C190B646DDFBF12491A84F26FD31C14B4EE4210A817159EC33EC4
+CORRIDOR BUILD Succeeded errors=0 bytes=391465448
+BRIDGE FACADES PASS 302 terraces + 18 ground bays, separate planting
+MAINLINE 8F7ED8C1B8501404EFD16D48FB37D1CB3934CE91371D588BE74A70100C0C202C files=1367 scene=F0E17917196C190B646DDFBF12491A84F26FD31C14B4EE4210A817159EC33EC4
+Published Builds/Windows/BuildingBridge21/DormBuilding.exe
+Passed 562 in 10 suites. Full candidate and published summaries match.
+PASS suiteCheck exit=0 completed=True SUITE END checks=60 failures=0
+PASS stateProbe exit=0 completed=True STATE END checks=23 failures=0
+PASS furnitureCheck exit=0 completed=True FIXTURE END checks=81 failures=0
+PASS corridorProbe exit=0 completed=True HALL END checks=293 failures=0 pairs=124 mapped=122 extras=2 maxOffsetMm=0.0019 legs=18 entered=3
+PASS roomsProbe exit=0 completed=True ROOMTEST END checks=67 failures=0 anchors=320 entered=320 minPreview=0 maxPreview=5 peakActiveBodies=23
+PASS porchStart exit=0 completed=True HALL END checks=7 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS landingStart exit=0 completed=True HALL END checks=3 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS kaiwuEntrance exit=0 completed=True HALL END checks=6 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS bridgeStart exit=0 completed=True HALL END checks=10 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS courtStart exit=0 completed=True HALL END checks=12 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+从21幢连廊开始.lnk -> D:\projects\DormFireVR\Builds\Windows\BuildingBridge21\DormBuilding.exe -bridgeStart
+从21幢桥下开始.lnk -> D:\projects\DormFireVR\Builds\Windows\BuildingBridge21\DormBuilding.exe -courtStart
+从大厅正门开始.lnk -> D:\projects\DormFireVR\Builds\Windows\BuildingBridge21\DormBuilding.exe -porchStart
+从校道看宿舍.lnk -> D:\projects\DormFireVR\Builds\Windows\BuildingBridge21\DormBuilding.exe -kaiwuEntrance
+上楼看四楼平台.lnk -> D:\projects\DormFireVR\Builds\Windows\BuildingBridge21\DormBuilding.exe -landingStart
+ROOMTEST PASS all unique 320 authored bays match Dorm20/Dorm21 source map, excluding bridges
+ROOMTEST PASS independent corridor stations 320/320 entered
+ROOMTEST PASS exteriors hidden on entry=320, fixed glazing from occupied court rooms=18
+ROOMTEST PASS all 320 exterior shells restored in Commons
+HALL PASS 21 exit by end steps
+HALL PASS 21 connector
+HALL PASS NingboTech return 0
+HALL PASS bridge evicts all interiors
+HALL PASS 20 connector
+HALL PASS 20 exit by end steps
+HALL PASS 20/606 journal pickup, entire route without teleport
+HALL PASS all staircase ends and 3 independently opened rooms
+HALL PASS start at bridge 21
+HALL PASS between 21 windows
+HALL PASS cross the atrium
+HALL PASS between 20 windows
+HALL PASS opposite 20 106
+HALL PASS 20 stairs upper
+HALL PASS 20 stairs turn
+HALL PASS 20 stairs lower
+HALL PASS lobby
+HALL PASS lobby to campus
+HALL END checks=10 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+HALL PASS start at court 21
+HALL PASS pass the bicycle strip
+HALL PASS under 21 span
+HALL PASS to parcel yard
+HALL PASS cross parcel yard
+HALL PASS under 20 span
+HALL PASS exit court 20
+HALL PASS follow street
+HALL PASS enter lobby
+HALL PASS 21 stairs turn
+HALL PASS 21 stairs upper
+HALL PASS 21 opposite 106
+HALL END checks=12 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+
+[Editor XRI simulation]  CorridorBuild.Play -suiteVrCheck
+BRIDGE FACADES PASS 302 terraces + 18 ground bays, separate planting
+MAINLINE 8F7ED8C1B8501404EFD16D48FB37D1CB3934CE91371D588BE74A70100C0C202C files=1367 scene=F0E17917196C190B646DDFBF12491A84F26FD31C14B4EE4210A817159EC33EC4
+SUITEVR PASS count=174. Last 32 waypoints follow.
+SUITEVR PASS waypoint 36.12 -0.46 -11.55 body=(36.120, -0.453, -11.537) hands=(36.310, 0.697, -11.977)/(35.930, 0.697, -11.977)
+SUITEVR PASS waypoint 32 -0.437 -11.55 body=(31.967, -0.437, -11.550) hands=(32.157, 0.713, -11.990)/(31.777, 0.713, -11.990)
+SUITEVR PASS waypoint 24 -0.437 -11.55 body=(23.987, -0.437, -11.550) hands=(24.177, 0.713, -11.990)/(23.797, 0.713, -11.990)
+SUITEVR PASS waypoint 16 -0.437 -11.55 body=(15.960, -0.437, -11.550) hands=(16.150, 0.713, -11.990)/(15.770, 0.713, -11.990)
+SUITEVR PASS waypoint 8 -0.437 -11.55 body=(7.980, -0.437, -11.550) hands=(8.170, 0.713, -11.990)/(7.790, 0.713, -11.990)
+SUITEVR PASS waypoint 0 -0.437 -11.55 body=(-0.047, -0.437, -11.550) hands=(0.143, 0.713, -11.990)/(-0.237, 0.713, -11.990)
+SUITEVR PASS waypoint -8 -0.437 -11.55 body=(-8.027, -0.437, -11.550) hands=(-7.837, 0.713, -11.990)/(-8.217, 0.713, -11.990)
+SUITEVR PASS waypoint -8 -0.437 -20 body=(-8.000, -0.437, -20.043) hands=(-7.810, 0.713, -20.483)/(-8.190, 0.713, -20.483)
+SUITEVR PASS waypoint -8 -0.437 -28.45 body=(-8.000, -0.437, -28.490) hands=(-7.810, 0.713, -28.930)/(-8.190, 0.713, -28.930)
+SUITEVR PASS waypoint 0 -0.437 -28.45 body=(0.027, -0.437, -28.450) hands=(0.217, 0.713, -28.890)/(-0.163, 0.713, -28.890)
+SUITEVR PASS waypoint 8 -0.437 -28.45 body=(8.007, -0.437, -28.450) hands=(8.197, 0.713, -28.890)/(7.817, 0.713, -28.890)
+SUITEVR PASS waypoint 16 -0.437 -28.45 body=(16.033, -0.437, -28.450) hands=(16.223, 0.713, -28.890)/(15.843, 0.713, -28.890)
+SUITEVR PASS waypoint 24 -0.437 -28.45 body=(24.013, -0.437, -28.450) hands=(24.203, 0.713, -28.890)/(23.823, 0.713, -28.890)
+SUITEVR PASS waypoint 32 -0.437 -28.45 body=(32.040, -0.437, -28.450) hands=(32.230, 0.713, -28.890)/(31.850, 0.713, -28.890)
+SUITEVR PASS waypoint 36.12 -0.46 -28.45 body=(36.147, -0.453, -28.450) hands=(36.337, 0.697, -28.890)/(35.957, 0.697, -28.890)
+SUITEVR PASS waypoint 36.12 -0.46 -20 body=(36.120, -0.453, -19.957) hands=(36.310, 0.697, -20.397)/(35.930, 0.697, -20.397)
+SUITEVR PASS waypoint 28 0 -20 body=(27.953, 0.000, -20.000) hands=(28.143, 1.150, -20.440)/(27.763, 1.150, -20.440)
+SUITEVR PASS waypoint 25.43 0 -20 body=(25.387, 0.000, -20.000) hands=(25.577, 1.150, -20.440)/(25.197, 1.150, -20.440)
+SUITEVR PASS waypoint 25.43 0.85 -14.47 body=(25.430, 0.850, -14.447) hands=(25.620, 2.000, -14.887)/(25.240, 2.000, -14.887)
+SUITEVR PASS waypoint 16.8 3.4 -14.47 body=(16.750, 3.400, -14.470) hands=(16.940, 4.550, -14.910)/(16.560, 4.550, -14.910)
+SUITEVR PASS waypoint 16.8 3.4 -8 body=(16.800, 3.400, -7.984) hands=(16.990, 4.550, -8.424)/(16.610, 4.550, -8.424)
+SUITEVR PASS waypoint 16.33 3.4 0.3 body=(16.329, 3.400, 0.310) hands=(16.519, 4.550, -0.130)/(16.139, 4.550, -0.130)
+SUITEVR PASS waypoint 16.8 3.4 -8 body=(16.802, 3.400, -8.030) hands=(16.992, 4.550, -8.470)/(16.612, 4.550, -8.470)
+SUITEVR PASS waypoint 16.8 3.4 -16 body=(16.800, 3.400, -16.010) hands=(16.990, 4.550, -16.450)/(16.610, 4.550, -16.450)
+SUITEVR PASS waypoint 16.8 3.4 -24 body=(16.800, 3.400, -24.037) hands=(16.990, 4.550, -24.477)/(16.610, 4.550, -24.477)
+SUITEVR PASS waypoint 16.8 3.4 -32 body=(16.800, 3.400, -32.017) hands=(16.990, 4.550, -32.457)/(16.610, 4.550, -32.457)
+SUITEVR PASS waypoint 16.8 3.4 -40 body=(16.800, 3.400, -40.044) hands=(16.990, 4.550, -40.484)/(16.610, 4.550, -40.484)
+SUITEVR PASS waypoint 17.27 3.4 -40.3 body=(17.292, 3.400, -40.312) hands=(17.482, 4.550, -40.752)/(17.102, 4.550, -40.752)
+SUITEVR PASS waypoint 16.8 3.4 -32 body=(16.798, 3.400, -31.973) hands=(16.988, 4.550, -32.413)/(16.608, 4.550, -32.413)
+SUITEVR PASS waypoint 16.8 3.4 -25.53 body=(16.800, 3.400, -25.486) hands=(16.990, 4.550, -25.926)/(16.610, 4.550, -25.926)
+SUITEVR PASS waypoint 25.43 0.85 -25.53 body=(25.480, 0.850, -25.530) hands=(25.670, 2.000, -25.970)/(25.290, 2.000, -25.970)
+SUITEVR PASS waypoint 25.43 0 -20 body=(25.430, 0.000, -19.977) hands=(25.620, 1.150, -20.417)/(25.240, 1.150, -20.417)
+SUITEVR END failures=0
+
+[Android ARM64 IL2CPP]  existing isolated PICO 2.5.3 build, main project SDK 3.4.0
+BRIDGE FACADES PASS 302 terraces + 18 ground bays, separate planting
+MAINLINE 8F7ED8C1B8501404EFD16D48FB37D1CB3934CE91371D588BE74A70100C0C202C files=1367 scene=F0E17917196C190B646DDFBF12491A84F26FD31C14B4EE4210A817159EC33EC4
+WET source verified assets=488 scene=Assets/DormFire/Scenes/DormBuilding_Corridor.unity
+WET 14 suites floor and capsule samples PASS 8029
+WET Android 320 rooms, 14 suites, 56 sections and maps verified
+DFVR hand L joints=26
+DFVR hand R joints=26
+CORRIDOR APK Succeeded errors=0 warnings=9 bytes=755165467
+BRIDGE FACADES PASS 302 terraces + 18 ground bays, separate planting
+MAINLINE 8F7ED8C1B8501404EFD16D48FB37D1CB3934CE91371D588BE74A70100C0C202C files=1367 scene=F0E17917196C190B646DDFBF12491A84F26FD31C14B4EE4210A817159EC33EC4
+Published Builds/Android/BuildingBridge21-Neo3.apk
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Signer #1 certificate SHA-256 digest: e8921dd932e2c8c694c5d3d7640e560bc9308b2f0391862a47ff6489ae310758
+package: name='com.dormfire.buildingcorridor' versionCode='1' versionName='0.1.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'29'
+targetSdkVersion:'36'
+launchable-activity: name='com.unity3d.player.UnityPlayerActivity'  label='' icon=''
+native-code: 'arm64-v8a'
+lib/arm64-v8a/libPICO_TOBAPI.so
+lib/arm64-v8a/libPicoAmbisonicDecoder.so
+lib/arm64-v8a/libPicoAudioRouter.so
+lib/arm64-v8a/libPicoSpatializer.so
+lib/arm64-v8a/libPxrPlatform.so
+lib/arm64-v8a/libpxr_api.so
+lib/arm64-v8a/libpxrplatformloader.so
+SHA-256 F0357CD6CC64F7B6E657BF8E5B4B4AA6DEE34BECD3138D2628FE183D57AB8F03
+v2 signer matches BuildingUnified. ADB found no connected device. Not installed or tested on hardware.
+
+[Warnings]  Android build report 9, Windows shader messages and XR teardown listed separately
+appID is not configured
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(91) (on gles3)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(91) (on vulkan)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(175) (on gles3)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(175) (on vulkan)
+Plugin 'Packages/com.unity.xr.picoxr/Platform/Plugins/Android64/libpxrplatformloader.so' is not 16KB-aligned. This may cause issues on ARM64 devices running Android 15+.
+Plugin 'Packages/com.unity.xr.picoxr/SpatialAudio/Plugins/Android/libs/arm64-v8a/libPicoSpatializer.so' is not 16KB-aligned. This may cause issues on ARM64 devices running Android 15+.
+Plugin 'Packages/com.unity.xr.picoxr/SpatialAudio/Plugins/Android/libs/arm64-v8a/libPicoAmbisonicDecoder.so' is not 16KB-aligned. This may cause issues on ARM64 devices running Android 15+.
+Plugin 'Packages/com.unity.xr.picoxr/SpatialAudio/Plugins/Android/libs/arm64-v8a/libPicoAudioRouter.so' is not 16KB-aligned. This may cause issues on ARM64 devices running Android 15+.
+Shader warning in 'o_com_shader_code': floating point division by zero at 4U/Shader/o_com_shader_code.shader(72) (on d3d11)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(91) (on d3d11)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(175) (on d3d11)
+Call to StopSubsystems without an initialized manager.Please make sure wait for initialization to complete before calling this API.
+
+[Local comparison]  11 photos, 11 past views, 11 current views, 8 survey pairs and 7 Windows pairs
+PASS states=48 files=63

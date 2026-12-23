@@ -1,0 +1,5 @@
+Ran out of Graphics Ring Buffer space. Consider using the -gfx-ring-buffer-size command line option to increase the size.
+ROUTE PASS Single player C_Ground (-0.350, 13.600, 4.760)
+ROUTE FAIL Aisle (-0.350, 13.600, 4.760)
+ROUTE PROFILER peakDraw=0 peakBatches=0 peakTriangles=0 GPU=NVIDIA GeForce RTX 4070 Laptop GPU size=1280x720
+ROUTE END WindowsPlayer vr=False checks=2 failed=1 frames=69 length=0.00 maxRise=0.000 maxFall=0.000 air=0 allocatedMiB=72

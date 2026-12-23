@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>浙大宁波理工学院 · 西门正面对照</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;background:#f4f5f3;color:#132a3a;max-width:1640px;padding:32px 4vw 56px;font:16px/1.6 "Microsoft YaHei",sans-serif}
+header,nav{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:12px}
+h1{font-size:clamp(25px,2.6vw,40px);line-height:1.24;letter-spacing:.04em;margin:6px 0}
+small,figcaption{color:#476071;font-size:14px}
+nav{gap:5px}button{font:inherit;color:#203d51;background:none;border:1px solid #c2cccc;padding:6px 14px;cursor:pointer;border-radius:5px}
+button[aria-pressed=true]{background:#134e68;color:#fff;border-color:#134e68}
+#compare{position:relative;--split:50%;margin:20px 0 8px;cursor:ew-resize;touch-action:pan-y;user-select:none}
+img{display:block;width:100%;height:auto}
+#compare img{aspect-ratio:2.16;pointer-events:none}
+#reveal{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#divider{position:absolute;left:var(--split);height:100%;top:0;border-left:2px solid #fff;filter:drop-shadow(0 1px 3px #17304299);pointer-events:none}
+#divider:after{content:'◀  ▶';position:absolute;top:50%;transform:translate(-51%,-50%);background:white;border-radius:20px;white-space:pre;font-size:12px;padding:6px 8px}
+#compare span{position:absolute;top:12px;left:12px;padding:4px 11px;background:#0b263bd9;border-radius:3px;color:white;font-size:14px}
+#compare .right{left:auto;right:12px}
+input{width:100%;margin:12px 0 0;accent-color:#134e68}
+section{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0}
+figure{margin:0}figcaption{margin-top:5px}a{color:#134e68}h2{margin:28px 0 8px;font-size:21px}
+p{margin:9px 0;color:#385566}
+@media(max-width:750px){body{padding:20px 14px}section{grid-template-columns:1fr}button{font-size:14px}}
+</style>
+<header>
+<div><small>浙大宁波理工学院　/　Windows</small><h1>西门正面对照</h1></div>
+<nav aria-label="比较方式">
+<button aria-pressed="true" id="photo">全景图与实机</button><button aria-pressed="false" id="previous">改动前后</button><button id="single" aria-pressed="false">只看实机</button>
+</nav>
+</header>
+<div id="compare">
+<img src="../../Refs/01_校园西门/截图_WestGate_Front.jpg" alt="西门正面 Windows 独立运行截图">
+<img id="reveal" src="../../Refs/01_校园西门/参考_西门同机位.jpg" alt="西门全景图透视展开">
+<span id="label">全景图</span><span class="right">Windows 实机</span><div id="divider"></div>
+</div>
+<input type="range" min="0" max="100" value="50" aria-label="左侧图片显示比例" id="split">
+<small>在图上左右拖动，或用滑块和方向键调整分界。<a href="../../Refs/01_校园西门/参考_西门同机位.jpg">全景展开</a>　<a href="../../Refs/01_校园西门/截图_WestGate_Front.jpg">实机原图</a>　<a href="../../Refs/01_校园西门/截图_WestGate_Before.jpg">改动前的编辑器画面</a></small>
+<h2>从门外走进校园</h2>
+<p>运行「从西门正面开始」，用 WASD 走动，鼠标环视。走到左手护栏尽头后左转，进左侧车道，绕过道杆右端就能到校内。伸缩门和道杆固定在照片所示的位置。</p>
+<section>
+<figure><a href="../../Refs/01_校园西门/截图_WestGate_Start.jpg"><img src="../../Refs/01_校园西门/截图_WestGate_Start.jpg" alt="默认视野"></a><figcaption>西门起点 · 玩家视角</figcaption></figure>
+<figure><a href="../../Refs/01_校园西门/截图_WestGate_Plaque.jpg"><img src="../../Refs/01_校园西门/截图_WestGate_Plaque.jpg" alt="门额金字"></a><figcaption>走近门额 · 金字与石材分缝</figcaption></figure>
+<figure><a href="../../Refs/01_校园西门/截图_WestGate_LeftRelief.jpg"><img src="../../Refs/01_校园西门/截图_WestGate_LeftRelief.jpg" alt="北侧浮雕"></a><figcaption>从车道看北侧石刻</figcaption></figure>
+<figure><a href="../../Refs/01_校园西门/截图_WestGate_LookingBack.jpg"><img src="../../Refs/01_校园西门/截图_WestGate_LookingBack.jpg" alt="校内回望"></a><figcaption>穿过左侧车道 · 从校内回望</figcaption></figure>
+</section>
+<p>正面对照使用《02_西门.jpg》的透视展开，水平视角 120°，按门宽估算机位距门约 20 米、离地约 1.2 米。实际游玩采用原有视高。石刻进深、门洞背面与被遮挡设施依据可见结构推算。保留原有校园远景和天空，未复刻行人或临时车辆。</p>
+<a href="Results.txt">查看 Windows 验证记录</a>
+<script>
+const el=id=>document.getElementById(id),box=el('compare'),range=el('split');
+function slide(){box.style.setProperty('--split',range.value+'%')}
+range.oninput=slide;
+function move(e){if(range.disabled)return;let b=box.getBoundingClientRect();range.value=100*(e.clientX-b.left)/b.width;slide()}
+box.onpointerdown=e=>{box.setPointerCapture(e.pointerId);move(e)};
+box.onpointermove=e=>{if(box.hasPointerCapture(e.pointerId))move(e)};
+for(let mode of ['photo','previous','single']){
+ el(mode).onclick=()=>{
+   for(let b of document.querySelectorAll('button'))b.setAttribute('aria-pressed',b.id===mode);
+   range.disabled=mode==='single';
+   for(let id of ['divider','label'])el(id).hidden=range.disabled;
+   range.value=range.disabled?0:50;
+   el('reveal').src=mode==='previous'?'../../Refs/01_校园西门/截图_WestGate_Before.jpg':'../../Refs/01_校园西门/参考_西门同机位.jpg';
+   el('label').textContent=mode==='previous'?'改动前 · 编辑器':'全景图';
+   el('reveal').alt=el('label').textContent;slide();
+ };
+}
+</script>
+</html>

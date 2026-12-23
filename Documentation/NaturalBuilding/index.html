@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>20、21 栋 · 从寝室到校道</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f5f0;color:#203533;font:16px/1.65 "Microsoft YaHei",sans-serif;margin:0 auto;width:min(94%,1230px);padding:28px 0 50px}
+header,.strip,.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1,h2,p,figure{margin:0}h1{font-size:clamp(23px,3.6vw,38px);letter-spacing:.03em}h2{font-size:21px}small,p{color:#53635c}small{letter-spacing:.065em}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
+main{display:grid;grid-template-columns:1fr min(25%,245px);gap:28px;margin:22px 0 44px}#stage{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:7px;--cut:28%;background:#d3d6ce;isolation:isolate}
+img{display:block;width:100%;height:auto}#stage img{position:absolute;inset:0}#old{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#stage:after{content:"";position:absolute;left:var(--cut);top:0;height:100%;border-left:2px solid white;pointer-events:none}
+input{position:absolute;inset:0;width:100%;height:100%;margin:0;appearance:none;background:transparent;cursor:ew-resize;z-index:1}input::-webkit-slider-thumb{appearance:none;width:25px;height:44px;border:4px solid #fff;border-radius:18px;background:#36574c}
+button{background:transparent;border:1px solid #c1c7bf;border-radius:6px;padding:9px 12px;color:inherit;font:inherit;cursor:pointer}button:hover{background:#e1e8dc}button[aria-pressed=true]{color:white;background:#36574c;border-color:#36574c}#angles{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:12px 0 20px}#angles button{font-size:15px;padding:9px 2px}
+.strip{padding:10px 0 0;font-size:14px}.nav{justify-content:flex-start;gap:6px;margin:14px 0}.nav button{font-size:14px}
+#run{border-top:1px solid #b4beb6;padding-top:22px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 16px;margin-top:15px}.grid img{border-radius:6px;margin-bottom:4px}.grid a{text-decoration:none}.grid a:hover{text-decoration:underline}
+@media(max-width:850px){main{display:flex;flex-direction:column;gap:13px}#angles{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.nav{margin:10px 0}#angles button{font-size:14px}body{padding-top:12px}}
+@media(max-width:520px){#angles{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr}.strip{font-size:13px}main{margin-top:14px}header{gap:0}}
+</style>
+<header><div><small>20 / 21 栋　·　BuildingNaturalCampus</small><h1>从寝室到校道</h1></div><a href="#run">看 Windows 运行截图 ↓</a></header>
+<main><figure><div id="stage"><img id="now" src="../../Refs/03_宿舍楼外立面与屋顶/截图_NaturalBuilding_After_Facade.jpg" alt="更新后"><img id="old" src="../../Refs/03_宿舍楼外立面与屋顶/截图_NaturalBuilding_Before_Facade.jpg" alt="更新前"><input type="range" min="0" max="100" value="28" aria-label="拖动比较更新前后"></div>
+<figcaption class="strip"><a id="before" href="../../Refs/03_宿舍楼外立面与屋顶/截图_NaturalBuilding_Before_Facade.jpg">左 · 原版</a><strong id="caption">阳台立面</strong><a id="after" href="../../Refs/03_宿舍楼外立面与屋顶/截图_NaturalBuilding_After_Facade.jpg">右 · 新版</a></figcaption></figure>
+<aside><h2>同机位对照</h2><div id="angles"><button data-id="Facade" aria-pressed="true">阳台立面</button><button data-id="Entrance" aria-pressed="false">主入口</button><button data-id="Foyer" aria-pressed="false">宿舍大厅</button><button data-id="Hall" aria-pressed="false">六楼走廊</button><button data-id="Gallery" aria-pressed="false">连廊</button><button data-id="Stair" aria-pressed="false">大厅楼梯</button><button data-id="Under" aria-pressed="false">桥下通道</button><button data-id="Court" aria-pressed="false">庭院</button><button data-id="North" aria-pressed="false">21 栋外侧</button><button data-id="South" aria-pressed="false">20 栋外侧</button><button data-id="West" aria-pressed="false">西山墙</button><button data-id="Aerial" aria-pressed="false">楼群鸟瞰</button><button data-id="Roof" aria-pressed="false">屋顶</button><button data-id="10" aria-pressed="false">楼梯窗台</button></div>
+<p>拖动分界线对比 Unity 编辑器画面。选择左右两侧的文字可查看原图。</p>
+<div class="nav"><button data-x="100">原版</button><button data-x="50">对半</button><button data-x="0">新版</button></div>
+<small>原版 BuildingNatural606</small></aside></main>
+<section id="run"><h2>Windows 独立运行</h2><p>从最终交付包的自动回放截取。选择图片查看原尺寸。</p><div class="grid"><a href="../../Refs/19_606寝室/截图_NaturalBuilding_Windows_Room.jpg"><img loading="lazy" alt="606 四人寝" src="../../Refs/19_606寝室/截图_NaturalBuilding_Windows_Room.jpg">606 四人寝</a><a href="../../Refs/12_寝室走廊/截图_NaturalBuilding_Windows_Hall.jpg"><img loading="lazy" alt="606 门口" src="../../Refs/12_寝室走廊/截图_NaturalBuilding_Windows_Hall.jpg">606 门口</a><a href="../../Refs/12_寝室走廊/截图_NaturalBuilding_Windows_21-gallery.jpg"><img loading="lazy" alt="21 栋六楼" src="../../Refs/12_寝室走廊/截图_NaturalBuilding_Windows_21-gallery.jpg">21 栋六楼</a><a href="../../Refs/12_寝室走廊/截图_NaturalBuilding_Windows_20-gallery.jpg"><img loading="lazy" alt="20 栋六楼" src="../../Refs/12_寝室走廊/截图_NaturalBuilding_Windows_20-gallery.jpg">20 栋六楼</a><a href="../../Refs/10_连廊/截图_NaturalBuilding_Windows_20-1F-Link.jpg"><img loading="lazy" alt="一楼走廊" src="../../Refs/10_连廊/截图_NaturalBuilding_Windows_20-1F-Link.jpg">一楼走廊</a><a href="../../Refs/11_楼梯间与平台/截图_NaturalBuilding_Windows_StairStart.jpg"><img loading="lazy" alt="四楼平台" src="../../Refs/11_楼梯间与平台/截图_NaturalBuilding_Windows_StairStart.jpg">四楼平台</a><a href="../../Refs/10_连廊/截图_NaturalBuilding_Windows_BridgeStart.jpg"><img loading="lazy" alt="连廊" src="../../Refs/10_连廊/截图_NaturalBuilding_Windows_BridgeStart.jpg">连廊</a><a href="../../Refs/10_连廊/截图_NaturalBuilding_Windows_FlightBridge.jpg"><img loading="lazy" alt="飞行视角" src="../../Refs/10_连廊/截图_NaturalBuilding_Windows_FlightBridge.jpg">飞行视角</a><a href="../../Refs/04_宿舍正门与雨棚/截图_NaturalBuilding_Windows_PorchStart.jpg"><img loading="lazy" alt="大厅入口" src="../../Refs/04_宿舍正门与雨棚/截图_NaturalBuilding_Windows_PorchStart.jpg">大厅入口</a><a href="../../Refs/07_21栋桥下夹道/截图_NaturalBuilding_Windows_CourtStart.jpg"><img loading="lazy" alt="院内小路" src="../../Refs/07_21栋桥下夹道/截图_NaturalBuilding_Windows_CourtStart.jpg">院内小路</a><a href="../../Refs/02_校园与校道/截图_NaturalBuilding_Windows_Campus-return.jpg"><img loading="lazy" alt="从校道回望" src="../../Refs/02_校园与校道/截图_NaturalBuilding_Windows_Campus-return.jpg">从校道回望</a><a href="../../Refs/13_洗衣间与盥洗区/截图_NaturalBuilding_Windows_21-wash.jpg"><img loading="lazy" alt="盥洗区" src="../../Refs/13_洗衣间与盥洗区/截图_NaturalBuilding_Windows_21-wash.jpg">盥洗区</a><a href="../../Refs/13_洗衣间与盥洗区/截图_NaturalBuilding_Windows_21-laundry.jpg"><img loading="lazy" alt="洗衣区" src="../../Refs/13_洗衣间与盥洗区/截图_NaturalBuilding_Windows_21-laundry.jpg">洗衣区</a><a href="../../Refs/15_淋浴间/截图_NaturalBuilding_Windows_20-shower.jpg"><img loading="lazy" alt="淋浴区" src="../../Refs/15_淋浴间/截图_NaturalBuilding_Windows_20-shower.jpg">淋浴区</a><a href="../../Refs/16_卫生间/截图_NaturalBuilding_Windows_21-wc.jpg"><img loading="lazy" alt="卫生间" src="../../Refs/16_卫生间/截图_NaturalBuilding_Windows_21-wc.jpg">卫生间</a></div></section>
+<script>
+const pictures={
+  "After/10": "../../Refs/11_楼梯间与平台/截图_NaturalBuilding_After_10.jpg",
+  "After/Aerial": "../../Refs/03_宿舍楼外立面与屋顶/截图_NaturalBuilding_After_Aerial.jpg",
+  "After/Court": "../../Refs/09_内院与驿站/截图_NaturalBuilding_After_Court.jpg",
+  "After/Entrance": "../../Refs/04_宿舍正门与雨棚/截图_NaturalBuilding_After_Entrance.jpg",
+  "After/Facade": "../../Refs/03_宿舍楼外立面与屋顶/截图_NaturalBuilding_After_Facade.jpg",
+  "After/Foyer": "../../Refs/05_宿舍大厅/截图_NaturalBuilding_After_Foyer.jpg",
+  "After/Gallery": "../../Refs/10_连廊/截图_NaturalBuilding_After_Gallery.jpg",
+  "After/Hall": "../../Refs/12_寝室走廊/截图_NaturalBuilding_After_Hall.jpg",
+  "After/North": "../../Refs/03_宿舍楼外立面与屋顶/截图_NaturalBuilding_After_North.jpg",
+  "After/Roof": "../../Refs/03_宿舍楼外立面与屋顶/截图_NaturalBuilding_After_Roof.jpg",
+  "After/Service": "../../Refs/05_宿舍大厅/截图_NaturalBuilding_After_Service.jpg",
+  "After/South": "../../Refs/03_宿舍楼外立面与屋顶/截图_NaturalBuilding_After_South.jpg",
+  "After/Stair": "../../Refs/11_楼梯间与平台/截图_NaturalBuilding_After_Stair.jpg",
+  "After/Steps": "../../Refs/11_楼梯间与平台/截图_NaturalBuilding_After_Steps.jpg",
+  "After/Under": "../../Refs/07_21栋桥下夹道/截图_NaturalBuilding_After_Under.jpg",
+  "After/West": "../../Refs/03_宿舍楼外立面与屋顶/截图_NaturalBuilding_After_West.jpg",
+  "Before/10": "../../Refs/11_楼梯间与平台/截图_Bridge21_Final_10.jpg",
+  "Before/Aerial": "../../Refs/03_宿舍楼外立面与屋顶/截图_Bridge21_Final_Aerial.jpg",
+  "Before/Court": "../../Refs/09_内院与驿站/截图_Bridge21_Final_Court.jpg",
+  "Before/Entrance": "../../Refs/04_宿舍正门与雨棚/截图_Bridge21_Final_Entrance.jpg",
+  "Before/Facade": "../../Refs/03_宿舍楼外立面与屋顶/截图_NaturalBuilding_Before_Facade.jpg",
+  "Before/Foyer": "../../Refs/05_宿舍大厅/截图_Bridge21_Final_Foyer.jpg",
+  "Before/Gallery": "../../Refs/10_连廊/截图_Bridge21_Final_Gallery.jpg",
+  "Before/Hall": "../../Refs/12_寝室走廊/截图_NaturalBuilding_Before_Hall.jpg",
+  "Before/North": "../../Refs/03_宿舍楼外立面与屋顶/截图_NaturalBuilding_Before_North.jpg",
+  "Before/Roof": "../../Refs/03_宿舍楼外立面与屋顶/截图_Bridge21_Final_Roof.jpg",
+  "Before/South": "../../Refs/03_宿舍楼外立面与屋顶/截图_Bridge21_Final_South.jpg",
+  "Before/Stair": "../../Refs/11_楼梯间与平台/截图_Bridge21_Final_Stair.jpg",
+  "Before/Under": "../../Refs/07_21栋桥下夹道/截图_Bridge21_Final_Under.jpg",
+  "Before/West": "../../Refs/03_宿舍楼外立面与屋顶/截图_Bridge21_Final_West.jpg"
+};
+const el=s=>document.querySelector(s),cut=el('input'),buttons=document.querySelectorAll('#angles button')
+cut.oninput=()=>el('#stage').style.setProperty('--cut',cut.value+'%')
+document.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{cut.value=b.dataset.x;cut.oninput()})
+buttons.forEach(b=>b.onclick=()=>{
+ buttons.forEach(a=>a.setAttribute('aria-pressed',a===b))
+ el('#caption').textContent=b.textContent
+ el('#before').href=el('#old').src=pictures['Before/'+b.dataset.id]
+ el('#after').href=el('#now').src=pictures['After/'+b.dataset.id]
+})
+</script></html>

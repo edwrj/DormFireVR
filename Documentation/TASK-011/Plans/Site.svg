@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+<rect x="0" y="0" width="1440" height="900" fill="#faf9f4" stroke="none" stroke-width="1.6"/>
+<text x="64" y="54" fill="#13736a" text-anchor="start" font-size="17" font-family="Microsoft YaHei, sans-serif">DORM FIRE    /    011     +     DESIGN     /     1</text>
+<text x="64" y="110" fill="#153443" text-anchor="start" font-size="37" font-family="Microsoft YaHei, sans-serif">楼群与室外终点</text>
+<text x="1370" y="106" fill="#bc5a3c" text-anchor="end" font-size="19" font-family="Microsoft YaHei, sans-serif">总图    /    两条走廊轴距 40.00</text>
+<path d="M64 141 L1376 141" fill="none" stroke="#153443" stroke-width="2"/>
+<rect x="248.0" y="181.40000000000003" width="588.0" height="181.20000000000002" fill="#edcdb8" stroke="#153443" stroke-width="1.6"/>
+<text x="542.0" y="279.0" fill="#153443" text-anchor="middle" font-size="19" font-family="Microsoft YaHei, sans-serif">21 栋    /    主楼</text>
+<rect x="248.0" y="581.4" width="588.0" height="181.20000000000002" fill="#edcdb8" stroke="#153443" stroke-width="1.6"/>
+<text x="542.0" y="679.0" fill="#153443" text-anchor="middle" font-size="19" font-family="Microsoft YaHei, sans-serif">20 栋</text>
+<rect x="673" y="372" width="160" height="200" fill="#d4e8df" stroke="#153443" stroke-width="1.6"/>
+<text x="753.0" y="479.0" fill="#153443" text-anchor="middle" font-size="19" font-family="Microsoft YaHei, sans-serif">大厅</text>
+<rect x="293" y="392" width="330" height="50" fill="#d4e8df" stroke="#153443" stroke-width="1.6"/>
+<text x="458.0" y="424.0" fill="#153443" text-anchor="middle" font-size="19" font-family="Microsoft YaHei, sans-serif">庭院</text>
+<rect x="293" y="502" width="330" height="50" fill="#d4e8df" stroke="#153443" stroke-width="1.6"/>
+<text x="458.0" y="534.0" fill="#153443" text-anchor="middle" font-size="19" font-family="Microsoft YaHei, sans-serif">庭院</text>
+<rect x="913" y="172" width="80" height="600" fill="#ccd5d8" stroke="#153443" stroke-width="1.6"/>
+<text x="953.0" y="479.0" fill="#153443" text-anchor="middle" font-size="19" font-family="Microsoft YaHei, sans-serif">道路</text>
+<rect x="1003" y="442" width="80" height="60" fill="#f5dfac" stroke="#153443" stroke-width="1.6"/>
+<text x="1043.0" y="479.0" fill="#153443" text-anchor="middle" font-size="19" font-family="Microsoft YaHei, sans-serif">终点</text>
+<path d="M689 362 L689 582" fill="none" stroke="#13736a" stroke-width="6"/>
+<text x="719" y="343" fill="#13736a" text-anchor="middle" font-size="17" font-family="Microsoft YaHei, sans-serif">1F</text>
+<text x="1170" y="350" fill="#13736a" text-anchor="middle" font-size="22" font-family="Microsoft YaHei, sans-serif">东侧校园</text>
+<text x="1170" y="395" fill="#153443" text-anchor="middle" font-size="18" font-family="Microsoft YaHei, sans-serif">入口 X = 27</text>
+<text x="1170" y="547" fill="#153443" text-anchor="middle" font-size="18" font-family="Microsoft YaHei, sans-serif">终点 X = 46</text>
+<path d="M64 817 L1376 817" fill="none" stroke="#153443" stroke-width="2"/>
+<text x="64" y="861" fill="#13736a" text-anchor="start" font-size="18" font-family="Microsoft YaHei, sans-serif">建筑设计图    /    尺寸单位 m    /    场景 +X 向右，平面 +Z 向上</text>
+<text x="1376" y="861" fill="#153443" text-anchor="end" font-size="17" font-family="Microsoft YaHei, sans-serif">2026.12.13    ·    游戏空间推定，非现场测绘或疏散指引</text>
+</svg>

@@ -1,0 +1,158 @@
+2026-12-18 | Washroom entrance | Unity 6000.3.21f1 | Windows D3D11
+Editor comparison, 31 views per building, 960 x 540. Reverse triangle draw order within each tested mesh. Changed pixel if sum of absolute RGB differences exceeds 15.
+WET 14 suites floor and capsule samples PASS 8029
+ENTRY Before/21 frames=31 changedPixels=7182 peak=947
+ENTRY Before/20 frames=31 changedPixels=8911 peak=1356
+WET 14 suites floor and capsule samples PASS 8029
+ENTRY FinalMask/21 frames=31 changedPixels=0 peak=0
+ENTRY FinalMask/20 frames=31 changedPixels=0 peak=0
+CORRIDOR BUILD Succeeded errors=0 bytes=329133319
+Windows player | both wings, 6F | approach from hall, face entrance, look down over sill, walk through.
+HALL PASS 21 wet hall approach
+HALL PASS 21 wet opposite 624
+HALL PASS 21 wet entry
+HALL PASS 21 wet washers
+HALL PASS 21 wet rear counter
+HALL PASS 21 wet between taps
+HALL PASS 21 wet to changing area
+HALL PASS 21 wet lockers
+HALL PASS 21 wet first curtain
+HALL PASS 21 wet inside shower
+HALL PASS 21 wet out of shower
+HALL PASS 21 wet bath window
+HALL PASS 21 wet between curtains
+HALL PASS 21 wet return past lockers
+HALL PASS 21 wet return to laundry
+HALL PASS 21 wet to restroom
+HALL PASS 21 wet stall 1
+HALL PASS 21 wet restroom window
+HALL PASS 21 wet return past urinals
+HALL PASS 21 wet exit restroom
+HALL PASS 21 wet back to corridor
+HALL PASS 20 wet hall approach
+HALL PASS 20 wet opposite 624
+HALL PASS 20 wet entry
+HALL PASS 20 wet washers
+HALL PASS 20 wet rear counter
+HALL PASS 20 wet between taps
+HALL PASS 20 wet to changing area
+HALL PASS 20 wet lockers
+HALL PASS 20 wet first curtain
+HALL PASS 20 wet inside shower
+HALL PASS 20 wet out of shower
+HALL PASS 20 wet bath window
+HALL PASS 20 wet between curtains
+HALL PASS 20 wet return past lockers
+HALL PASS 20 wet return to laundry
+HALL PASS 20 wet to restroom
+HALL PASS 20 wet stall 1
+HALL PASS 20 wet restroom window
+HALL PASS 20 wet return past urinals
+HALL PASS 20 wet exit restroom
+HALL PASS 20 wet back to corridor
+HALL END checks=264 failures=0 pairs=124 mapped=122 extras=2 maxOffsetMm=0.0019 legs=18 entered=3
+No headset or Android testing in this revision.
+
+SHA-256
+C8B0D73DC40E4F2CDDBF656CFB7257FCB8273DA22E44E12A8694CD8E275C6FB2  Builds/Windows/BuildingWetRooms/DormBuilding.exe
+99431D913595FBC99ED7536AE37EB5F91F18E8158452398E2437E312A7AE2AAF  Builds/Windows/BuildingWetRooms/DormBuilding_Data/level0
+BB466C6A00BA903A2B7605C8400B9E51BACB755EB64C58558025BBEE2E6813E7  Builds/Windows/BuildingWetRooms/DormBuilding_Data/Managed/Assembly-CSharp.dll
+AF30525FE976BA51405A336784E27E4CDFF147F9BDF7AE9BDF8B62EA2364116B  Builds/Windows/BuildingWetRooms/DormBuilding_Data/sharedassets0.assets
+97DB1D22F2F5FDA30A04188B5C5B1A3FBBF21C19B4617CBDFC1A271C372CA4BA  Builds/Windows/BuildingWetRooms/DormBuilding_Data/sharedassets0.assets.resS
+8DFC2AC5F8E5B2DD7D746216194841E596907F663B71014A2A4C669C4224F9F0  Assets/DormFire/Scenes/DormBuilding_Corridor.unity
+
+Previous revision
+Unity 6000.3.21f1 | DormBuilding_Corridor | 2026-12-17
+Windows x64 / D3D11 | automated mouse & keyboard | local test build
+PASS suiteCheck exit=0 completed=True SUITE END checks=57 failures=0
+PASS stateProbe exit=0 completed=True STATE END checks=23 failures=0
+PASS furnitureCheck exit=0 completed=True FIXTURE END checks=81 failures=0
+PASS corridorProbe exit=0 completed=True HALL END checks=262 failures=0 pairs=124 mapped=122 extras=2 maxOffsetMm=0.0019 legs=18 entered=3
+PASS roomsProbe exit=0 completed=True ROOMTEST END checks=66 failures=0 anchors=320 entered=320 minPreview=0 maxPreview=5 peakActiveBodies=23
+
+New continuous waypoints included in corridorProbe
+HALL PASS 21 wet opposite 624
+HALL PASS 21 wet entry
+HALL PASS 21 wet washers
+HALL PASS 21 wet rear counter
+HALL PASS 21 wet between taps
+HALL PASS 21 wet to changing area
+HALL PASS 21 wet lockers
+HALL PASS 21 wet first curtain
+HALL PASS 21 wet inside shower
+HALL PASS 21 wet out of shower
+HALL PASS 21 wet bath window
+HALL PASS 21 wet between curtains
+HALL PASS 21 wet return past lockers
+HALL PASS 21 wet return to laundry
+HALL PASS 21 wet to restroom
+HALL PASS 21 wet stall 1
+HALL PASS 21 wet restroom window
+HALL PASS 21 wet return past urinals
+HALL PASS 21 wet exit restroom
+HALL PASS 21 wet back to corridor
+HALL PASS 20 wet opposite 624
+HALL PASS 20 wet entry
+HALL PASS 20 wet washers
+HALL PASS 20 wet rear counter
+HALL PASS 20 wet between taps
+HALL PASS 20 wet to changing area
+HALL PASS 20 wet lockers
+HALL PASS 20 wet first curtain
+HALL PASS 20 wet inside shower
+HALL PASS 20 wet out of shower
+HALL PASS 20 wet bath window
+HALL PASS 20 wet between curtains
+HALL PASS 20 wet return past lockers
+HALL PASS 20 wet return to laundry
+HALL PASS 20 wet to restroom
+HALL PASS 20 wet stall 1
+HALL PASS 20 wet restroom window
+HALL PASS 20 wet return past urinals
+HALL PASS 20 wet exit restroom
+HALL PASS 20 wet back to corridor
+
+Editor | rebuild from AllRooms in isolation
+CORRIDOR SITE PASS shifted=22 trees, cleared=2929 outdoor quads
+ROOM SHELL PASS count=320 clearCapsules=960 floorProbes=2560
+CORRIDOR BRIDGE PASS 3 clear lanes, floor probes=1203
+CORRIDOR PAIRS 124 including 2 legacy 103/104; max centre error 0.0000029 m
+WET Shell 1372 triangles
+WET Laundry 4760 triangles
+WET Showers 7990 triangles
+WET Restroom 3782 triangles
+CORRIDOR BRIDGE PASS 3 clear lanes, floor probes=1203
+CORRIDOR VERIFIED 320 addresses; one rig and paired spawns; renderer dependencies resolved
+WET 14 suites floor and capsule samples PASS 8029
+
+Editor | XRI simulation, 21 building | increased test limit from 5200 to 9000 frames after first run timed out on return. No headset or Android test.
+PASS count = 97
+SUITEVR PASS waypoint -0.4699993 20.4 0.3 body=(-0.516, 20.400, 0.300) hands=(-0.326, 21.550, -0.140)/(-0.706, 21.550, -0.140)
+SUITEVR PASS waypoint -4.669999 20.4 0.3 body=(-4.716, 20.400, 0.300) hands=(-4.526, 21.550, -0.140)/(-4.906, 21.550, -0.140)
+SUITEVR PASS waypoint -8.869999 20.4 0.3 body=(-8.916, 20.400, 0.300) hands=(-8.726, 21.550, -0.140)/(-9.106, 21.550, -0.140)
+SUITEVR PASS waypoint -13.07 20.4 0.3 body=(-13.117, 20.400, 0.300) hands=(-12.927, 21.550, -0.140)/(-13.307, 21.550, -0.140)
+SUITEVR PASS waypoint -17.27 20.4 0.3 body=(-17.317, 20.400, 0.300) hands=(-17.127, 21.550, -0.140)/(-17.507, 21.550, -0.140)
+SUITEVR PASS waypoint -22.08 20.4 0.3 body=(-22.123, 20.400, 0.300) hands=(-21.933, 21.550, -0.140)/(-22.313, 21.550, -0.140)
+SUITEVR PASS waypoint -22.08 20.4 -2.9 body=(-22.080, 20.400, -2.920) hands=(-21.890, 21.550, -3.360)/(-22.270, 21.550, -3.360)
+SUITEVR PASS waypoint -21.29 20.4 -2.9 body=(-21.240, 20.400, -2.899) hands=(-21.050, 21.550, -3.339)/(-21.430, 21.550, -3.339)
+SUITEVR PASS waypoint -21.29 20.4 -7.77 body=(-21.290, 20.400, -7.798) hands=(-21.100, 21.550, -8.238)/(-21.480, 21.550, -8.238)
+SUITEVR PASS waypoint -21.29 20.4 -2.91 body=(-21.290, 20.400, -2.899) hands=(-21.100, 21.550, -3.339)/(-21.480, 21.550, -3.339)
+SUITEVR PASS waypoint -17.6 20.4 -2.91 body=(-17.557, 20.400, -2.910) hands=(-17.367, 21.550, -3.350)/(-17.747, 21.550, -3.350)
+SUITEVR PASS waypoint -17.6 20.4 -3.96 body=(-17.601, 20.400, -3.983) hands=(-17.411, 21.550, -4.423)/(-17.791, 21.550, -4.423)
+SUITEVR PASS waypoint -16.36 20.4 -3.96 body=(-16.341, 20.400, -3.960) hands=(-16.151, 21.550, -4.400)/(-16.531, 21.550, -4.400)
+SUITEVR PASS waypoint -17.6 20.4 -3.96 body=(-17.648, 20.400, -3.960) hands=(-17.458, 21.550, -4.400)/(-17.838, 21.550, -4.400)
+SUITEVR PASS waypoint -17.6 20.4 -8.35 body=(-17.600, 20.400, -8.393) hands=(-17.410, 21.550, -8.833)/(-17.790, 21.550, -8.833)
+SUITEVR PASS waypoint -17.6 20.4 -2.91 body=(-17.600, 20.400, -2.886) hands=(-17.410, 21.550, -3.326)/(-17.790, 21.550, -3.326)
+SUITEVR PASS waypoint -21.29 20.4 -2.91 body=(-21.333, 20.400, -2.910) hands=(-21.143, 21.550, -3.350)/(-21.523, 21.550, -3.350)
+SUITEVR PASS waypoint -22.08 20.4 -2.56 body=(-22.094, 20.400, -2.554) hands=(-21.904, 21.550, -2.994)/(-22.284, 21.550, -2.994)
+SUITEVR PASS waypoint -24.59 20.4 -2.56 body=(-24.614, 20.400, -2.560) hands=(-24.424, 21.550, -3.000)/(-24.804, 21.550, -3.000)
+SUITEVR PASS waypoint -24.59 20.4 -8.32 body=(-24.590, 20.400, -8.347) hands=(-24.400, 21.550, -8.787)/(-24.780, 21.550, -8.787)
+SUITEVR PASS waypoint -24.59 20.4 -2.56 body=(-24.590, 20.400, -2.513) hands=(-24.400, 21.550, -2.953)/(-24.780, 21.550, -2.953)
+SUITEVR PASS waypoint -22.08 20.4 -2.56 body=(-22.070, 20.400, -2.560) hands=(-21.880, 21.550, -3.000)/(-22.260, 21.550, -3.000)
+SUITEVR PASS waypoint -22.08 20.4 0.3 body=(-22.080, 20.400, 0.333) hands=(-21.890, 21.550, -0.107)/(-22.270, 21.550, -0.107)
+SUITEVR PASS waypoint -17.27 20.4 0.3 body=(-17.227, 20.400, 0.300) hands=(-17.037, 21.550, -0.140)/(-17.417, 21.550, -0.140)
+SUITEVR PASS waypoint -13.07 20.4 0.3 body=(-13.027, 20.400, 0.300) hands=(-12.837, 21.550, -0.140)/(-13.217, 21.550, -0.140)
+SUITEVR PASS waypoint -8.869999 20.4 0.3 body=(-8.827, 20.400, 0.300) hands=(-8.637, 21.550, -0.140)/(-9.017, 21.550, -0.140)
+SUITEVR PASS waypoint -4.669999 20.4 0.3 body=(-4.627, 20.400, 0.300) hands=(-4.437, 21.550, -0.140)/(-4.817, 21.550, -0.140)
+SUITEVR PASS waypoint -0.4699993 20.4 0.3 body=(-0.427, 20.400, 0.300) hands=(-0.237, 21.550, -0.140)/(-0.617, 21.550, -0.140)
+SUITEVR END failures=0

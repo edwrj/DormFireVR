@@ -1,0 +1,35 @@
+BuildingCorridorMetal
+Base 41055F2D06CD74D450F9186761C95B16D9BD0926C986226D4627CF99C3E5263E
+Source F116726860DA02A862E2640968902B3B5BF4B6CE20664B41D993FBBD9D63242F
+Windows 53B0E72D08F3F0E9EB6F9D6E118AD4BB943D2B2F955FABED3C2354A0421F373B
+Android 24CF9C5542D1EDA1EC8B36CA5908F5272DF3651D7029D95ADB54B0F4072DCEAC
+Reverse check: 1571 files, only Campus.shader differs from 41055F2D06CD74D450F9186761C95B16D9BD0926C986226D4627CF99C3E5263E
+Casing sections 960 complete doors 320 rail segments 48
+BRIDGE FACADES PASS 302 terraces + 18 ground bays, separate planting
+MAINLINE F116726860DA02A862E2640968902B3B5BF4B6CE20664B41D993FBBD9D63242F files=1571 scene=153883D82258697BF1492AEA2F8EB387992B5BA0155CA90F5DD1E7723F20FBE8
+WET 14 suites floor and capsule samples PASS 8029
+CORRIDOR BUILD Succeeded errors=0 bytes=431591916
+BRIDGE FACADES PASS 302 terraces + 18 ground bays, separate planting
+MAINLINE F116726860DA02A862E2640968902B3B5BF4B6CE20664B41D993FBBD9D63242F files=1571 scene=153883D82258697BF1492AEA2F8EB387992B5BA0155CA90F5DD1E7723F20FBE8
+WET 14 suites floor and capsule samples PASS 8029
+CORRIDOR APK Succeeded errors=0 warnings=9 bytes=809140840
+package: name='com.dormfire.buildingcorridor' versionCode='1' versionName='0.1.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+native-code: 'arm64-v8a'
+Verified using v2 scheme (APK Signature Scheme v2): true
+Signer #1 certificate SHA-256 digest: e8921dd932e2c8c694c5d3d7640e560bc9308b2f0391862a47ff6489ae310758
+Tests 612
+Delivery 612
+Published 612
+PASS suiteCheck exit=0 completed=True SUITE END checks=80 failures=0
+PASS stateProbe exit=0 completed=True STATE END checks=23 failures=0
+PASS furnitureCheck exit=0 completed=True FIXTURE END checks=81 failures=0
+PASS corridorProbe exit=0 completed=True HALL END checks=293 failures=0 pairs=124 mapped=122 extras=2 maxOffsetMm=0.0019 legs=18 entered=3
+PASS roomsProbe exit=0 completed=True ROOMTEST END checks=67 failures=0 anchors=320 entered=320 minPreview=0 maxPreview=5 peakActiveBodies=23
+PASS porchStart exit=0 completed=True HALL END checks=7 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS landingStart exit=0 completed=True HALL END checks=3 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS kaiwuEntrance exit=0 completed=True HALL END checks=6 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS bridgeStart exit=0 completed=True HALL END checks=10 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS flightCheck exit=0 completed=True HALL END checks=30 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS courtStart exit=0 completed=True HALL END checks=12 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+XRI 185 checks
+SUITEVR END failures=0

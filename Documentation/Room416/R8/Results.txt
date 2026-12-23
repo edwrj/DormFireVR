@@ -1,0 +1,299 @@
+416 R8 · 2026-12-15 · Unity 6000.3.21f1 · Win64 / D3D11
+Windows 独立版自动回放 204 项，编辑器 XRI 模拟 57 项。未上机。
+
+buildv4.log
+416BUILD Succeeded errors=0 bytes=302466160
+
+v4-batchPropCheck.log
+BATCH PASS 21 dynamic reusable props
+BATCH PASS scene remains stable 4.915125E-07
+BATCH PASS SpareCup mouse starts at visible source (1.006, 0.592, 0.608) actual=SpareCup
+BATCH PASS SpareCup lift / withdraw 0.07510712
+BATCH PASS SpareCup let go
+BATCH PASS Journal mouse starts at visible source (-1.367, 0.788, 4.370) actual=Journal
+BATCH PASS Journal lift / withdraw 0.1859951
+BATCH PASS Journal let go
+BATCH PASS R7_1_Notebook mouse starts at visible source (1.360, 0.788, 2.540) actual=R7_1_Notebook
+BATCH PASS R7_1_Notebook lift / withdraw 0.1859652
+BATCH PASS R7_1_Notebook let go
+BATCH PASS R7_2_Notebook mouse starts at visible source (1.369, 0.788, 4.420) actual=R7_2_Notebook
+BATCH PASS R7_2_Notebook lift / withdraw 0.1860059
+BATCH PASS R7_2_Notebook let go
+BATCH PASS R7_4_Notebook mouse starts at visible source (-1.360, 0.788, 2.540) actual=R7_4_Notebook
+BATCH PASS R7_4_Notebook lift / withdraw 0.1859652
+BATCH PASS R7_4_Notebook let go
+BATCH PASS StorageBox mouse starts at visible source (-1.338, 0.809, 4.085) actual=StorageBox
+BATCH PASS StorageBox lift / withdraw 0.1856166
+BATCH PASS StorageBox let go
+BATCH PASS Cup mouse starts at visible source (-1.430, 0.816, 4.800) actual=Cup
+BATCH PASS Cup lift / withdraw 0.186253
+BATCH PASS Cup let go
+BATCH PASS R7_4_Aloe mouse starts at visible source (-1.460, 0.821, 2.840) actual=R7_4_Aloe
+BATCH PASS R7_4_Aloe lift / withdraw 0.1861138
+BATCH PASS R7_4_Aloe let go
+BATCH PASS R7_1_Mug mouse starts at visible source (1.430, 0.830, 2.140) actual=R7_1_Mug
+BATCH PASS R7_1_Mug lift / withdraw 0.1861745
+BATCH PASS R7_1_Mug let go
+BATCH PASS R7_2_Pencils mouse starts at visible source (1.477, 0.832, 4.020) actual=R7_2_Pencils
+BATCH PASS R7_2_Pencils lift / withdraw 0.1863888
+BATCH PASS R7_2_Pencils let go
+BATCH PASS R7_Entry_Aloe mouse starts at visible source (1.500, 0.849, 1.124) actual=R7_Entry_Aloe
+BATCH PASS R7_Entry_Aloe lift / withdraw 0.1862496
+BATCH PASS R7_Entry_Aloe let go
+BATCH PASS R7_1_Aloe mouse starts at visible source (1.660, 1.309, 2.940) actual=R7_1_Aloe
+BATCH PASS R7_1_Aloe lift / withdraw 0.1888659
+BATCH PASS R7_1_Aloe let go
+BATCH PASS R7_3_Aloe mouse starts at visible source (-1.660, 1.309, 4.000) actual=R7_3_Aloe
+BATCH PASS R7_3_Aloe lift / withdraw 0.1888771
+BATCH PASS R7_3_Aloe let go
+BATCH PASS R7_1_Archive mouse starts at visible source (1.700, 1.334, 2.560) actual=R7_1_Archive
+BATCH PASS R7_1_Archive lift / withdraw 0.1883277
+BATCH PASS R7_1_Archive let go
+BATCH PASS R7_3_Archive mouse starts at visible source (-1.700, 1.334, 4.380) actual=R7_3_Archive
+BATCH PASS R7_3_Archive lift / withdraw 0.1883382
+BATCH PASS R7_3_Archive let go
+BATCH PASS R7_2_Archive mouse starts at visible source (1.706, 1.339, 4.040) actual=R7_2_Archive
+BATCH PASS R7_2_Archive lift / withdraw 0.1882781
+BATCH PASS R7_2_Archive let go
+BATCH PASS R7_4_Archive mouse starts at visible source (-1.706, 1.339, 2.900) actual=R7_4_Archive
+BATCH PASS R7_4_Archive lift / withdraw 0.1882887
+BATCH PASS R7_4_Archive let go
+BATCH PASS R7_1_Reader mouse starts at visible source (1.713, 1.353, 1.955) actual=R7_1_Reader
+BATCH PASS R7_1_Reader lift / withdraw 0.1887498
+BATCH PASS R7_1_Reader let go
+BATCH PASS R7_2_Reader mouse starts at visible source (1.713, 1.362, 4.985) actual=R7_2_Reader
+BATCH PASS R7_2_Reader lift / withdraw 0.1887774
+BATCH PASS R7_2_Reader let go
+BATCH PASS R7_3_Reader mouse starts at visible source (-1.713, 1.372, 4.985) actual=R7_3_Reader
+BATCH PASS R7_3_Reader lift / withdraw 0.1887818
+BATCH PASS R7_3_Reader let go
+BATCH PASS R7_4_Reader mouse starts at visible source (-1.713, 1.381, 1.955) actual=R7_4_Reader
+BATCH PASS R7_4_Reader lift / withdraw 0.188808
+BATCH PASS R7_4_Reader let go
+BATCH PASS all supported after release
+BATCH END checks=66 failed=0
+
+v4-drawerPointerCup.log
+PCDRAWER PASS Cup: open, position=(-1.4300, 0.8161, 4.7986), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER PASS Cup: picked via mouse ray, position=(-1.2907, 0.9286, 4.7806), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER PASS Cup: carried across desk, position=(-0.9932, 0.9376, 4.8668), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER PASS Cup: free drop into drawer, position=(-0.9787, 0.6891, 4.8615), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER PASS Cup: closed with loose prop, position=(-1.3837, 0.6891, 4.8615), drawer=(-1.2150, 0.6780, 4.8620)
+PCDRAWER PASS Cup: cannot grab through closed worktop, position=(-1.3837, 0.6891, 4.8615), drawer=(-1.2150, 0.6780, 4.8620)
+PCDRAWER PASS Cup: reopened without drift, position=(-0.9787, 0.6891, 4.8615), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER PASS Cup: retrieved, position=(-0.8893, 0.8421, 4.8300), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER END Cup failures=0
+
+v4-drawerPointerJournal.log
+PCDRAWER PASS Journal: open, position=(-1.3670, 0.7880, 4.3700), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER PASS Journal: picked via mouse ray, position=(-1.2364, 0.9046, 4.4120), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER PASS Journal: carried across desk, position=(-0.9919, 0.9393, 4.8665), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER PASS Journal: free drop into drawer, position=(-0.9781, 0.6610, 4.8613), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER PASS Journal: closed with loose prop, position=(-1.3831, 0.6610, 4.8613), drawer=(-1.2150, 0.6780, 4.8620)
+PCDRAWER PASS Journal: cannot grab through closed worktop, position=(-1.3831, 0.6610, 4.8613), drawer=(-1.2150, 0.6780, 4.8620)
+PCDRAWER PASS Journal: reopened without drift, position=(-0.9781, 0.6610, 4.8613), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER PASS Journal: retrieved, position=(-0.9087, 0.8115, 4.8301), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER END Journal failures=0
+
+v4-drawerPointerStorageBox.log
+PCDRAWER PASS StorageBox: open, position=(-1.3380, 0.8090, 4.0850), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER PASS StorageBox: picked via mouse ray, position=(-1.2174, 0.9173, 4.1632), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER PASS StorageBox: carried across desk, position=(-0.9820, 0.9515, 4.8629), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER PASS StorageBox: free drop into drawer, position=(-0.9700, 0.6820, 4.8577), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER PASS StorageBox: closed with loose prop, position=(-1.3750, 0.6820, 4.8577), drawer=(-1.2150, 0.6780, 4.8620)
+PCDRAWER PASS StorageBox: cannot grab through closed worktop, position=(-1.3750, 0.6820, 4.8577), drawer=(-1.2150, 0.6780, 4.8620)
+PCDRAWER PASS StorageBox: reopened without drift, position=(-0.9700, 0.6820, 4.8577), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER PASS StorageBox: retrieved, position=(-0.8822, 0.8360, 4.8269), drawer=(-0.8100, 0.6780, 4.8620)
+PCDRAWER END StorageBox failures=0
+
+v4-freePointerCheck.log
+FREEPOINTER PASS unlock (-0.17, -0.50, -0.85)
+FREEPOINTER PASS pull (0.00, 335.50, 0.00)
+FREEPOINTER PASS shut
+FREEPOINTER PASS drawer (-0.81, 0.68, 4.86)
+FREEPOINTER PASS twenty-one props in actual player scene
+FREEPOINTER PASS grab book with left mouse
+FREEPOINTER PASS mouse places object in new direction
+FREEPOINTER PASS desktop E yaw while the mouse holds the book
+FREEPOINTER PASS released book stays where dropped, not auto returned
+FREEPOINTER PASS regrab same released book on Windows
+FREEPOINTER PASS dedicated throw releases imparted velocity (-1.55, -0.41, -2.24)
+FREEPOINTER PASS thrown object travels then collides
+FREEPOINTER END errors=0
+
+v4-furnitureCheck.log
+FIXTURE PASS cannot lock open door
+FIXTURE PASS pause 46.06999
+FIXTURE PASS shut 0
+FIXTURE PASS tip inside frame (0.56, 0.92, 5.94)
+FIXTURE PASS bolt stops door
+FIXTURE PASS retract
+FIXTURE PASS reopen 82.62001
+FIXTURE PASS switch off 1
+FIXTURE PASS switch off 2
+FIXTURE PASS both on
+FIXTURE PASS hold spare cup
+FIXTURE PASS dispensing (0.9310, 0.6009, 0.6100)
+FIXTURE PASS full 0.03496
+FIXTURE PASS stable on tray (0.93, 0.59, 0.61)
+FIXTURE PASS lift chair (-0.72, 0.16, 4.33)
+FIXTURE PASS chair on floor
+FIXTURE PASS sit (-0.72, 1.19, 4.33)
+FIXTURE PASS stand
+FIXTURE PASS Bed1/Wardrobe open 90.70001
+FIXTURE PASS Bed1/Wardrobe shut
+FIXTURE PASS Bed1/Cupboard open 92
+FIXTURE PASS Bed1/Cupboard shut
+FIXTURE PASS Entry/Locker1 open 81.99999
+FIXTURE PASS Entry/Locker1 shut
+FIXTURE PASS Bed1/Upper extend (0.81, 0.35, 1.66)
+FIXTURE PASS Bed1/Upper return
+FIXTURE PASS Bed1/Lower extend (0.81, 0.17, 1.66)
+FIXTURE PASS Bed1/Lower return
+FIXTURE PASS Bed1/Drawer extend (0.81, 0.68, 2.08)
+FIXTURE PASS Bed1/Drawer return
+FIXTURE PASS Bed2/Wardrobe open 90.70001
+FIXTURE PASS Bed2/Wardrobe shut
+FIXTURE PASS Bed2/Cupboard open 92
+FIXTURE PASS Bed2/Cupboard shut
+FIXTURE PASS Entry/Locker2 open 81.99999
+FIXTURE PASS Entry/Locker2 shut
+FIXTURE PASS Bed2/Upper extend (0.81, 0.35, 5.28)
+FIXTURE PASS Bed2/Upper return
+FIXTURE PASS Bed2/Lower extend (0.81, 0.17, 5.28)
+FIXTURE PASS Bed2/Lower return
+FIXTURE PASS Bed2/Drawer extend (0.81, 0.68, 4.86)
+FIXTURE PASS Bed2/Drawer return
+FIXTURE PASS Bed3/Wardrobe open 90.70001
+FIXTURE PASS Bed3/Wardrobe shut
+FIXTURE PASS Bed3/Cupboard open 92
+FIXTURE PASS Bed3/Cupboard shut
+FIXTURE PASS Entry/Locker3 open 81.99999
+FIXTURE PASS Entry/Locker3 shut
+FIXTURE PASS Bed3/Upper extend (-0.81, 0.35, 5.28)
+FIXTURE PASS Bed3/Upper return
+FIXTURE PASS Bed3/Lower extend (-0.81, 0.17, 5.28)
+FIXTURE PASS Bed3/Lower return
+FIXTURE PASS Bed4/Wardrobe open 90.70001
+FIXTURE PASS Bed4/Wardrobe shut
+FIXTURE PASS Bed4/Cupboard open 92
+FIXTURE PASS Bed4/Cupboard shut
+FIXTURE PASS Entry/Locker4 open 81.99999
+FIXTURE PASS Entry/Locker4 shut
+FIXTURE PASS Bed4/Upper extend (-0.81, 0.35, 1.66)
+FIXTURE PASS Bed4/Upper return
+FIXTURE PASS Bed4/Lower extend (-0.81, 0.17, 1.66)
+FIXTURE PASS Bed4/Lower return
+FIXTURE PASS Bed4/Drawer extend (-0.81, 0.68, 2.08)
+FIXTURE PASS Bed4/Drawer return
+FIXTURE PASS sideboard 1 slide (1.20, 0.40, 0.88)
+FIXTURE PASS sideboard 1 close
+FIXTURE PASS sideboard 2 slide (1.22, 0.40, 0.63)
+FIXTURE PASS sideboard 2 close
+FIXTURE END checks=68 failures=0
+
+v4-pointerCheck.log
+POINTER PASS unlock (-0.17, -0.50, -0.85)
+POINTER PASS pull (0.00, 335.50, 0.00)
+POINTER PASS shut
+POINTER PASS drawer (-0.81, 0.68, 4.86)
+POINTER PASS book (-1.39, 0.92, 4.36)
+POINTER PASS insert (-0.96, 0.65, 4.86)
+POINTER PASS close with book (-1.22, 0.68, 4.86)
+POINTER PASS reopen
+POINTER PASS retrieve
+POINTER PASS return
+POINTER END errors=0
+
+v4-roomCheck.log
+416CHECK PASS spawn (0.080, 0.000, 1.220)
+416CHECK PASS materials (0.080, 0.000, 1.220)
+416CHECK PASS approach door (-0.445, 0.000, 0.617)
+416CHECK PASS door closed (-0.459, 0.000, 0.328)
+416CHECK PASS turn (0.010, 0.000, 1.505)
+416CHECK PASS desk 1 (0.366, 0.000, 2.221)
+416CHECK PASS desk 4 (-0.366, 0.000, 2.268)
+416CHECK PASS ladder aisle (-0.007, 0.000, 3.448)
+416CHECK PASS desk 3 (-0.387, 0.000, 4.551)
+416CHECK PASS desk 2 (0.346, 0.000, 4.587)
+416CHECK PASS approach balcony (0.045, 0.000, 5.611)
+416CHECK PASS threshold (0.031, 0.000, 6.577)
+416CHECK PASS balcony right, former washer area (1.363, 0.000, 6.628)
+416CHECK PASS extended right side (1.408, 0.000, 7.327)
+416CHECK PASS right parapet (1.410, 0.000, 7.467)
+416CHECK PASS right stop moved one tile (1.410, 0.000, 7.467)
+416CHECK PASS return from right edge (1.410, 0.000, 6.667)
+416CHECK PASS back to centre (0.077, 0.000, 6.631)
+416CHECK PASS balcony (0.034, 0.000, 7.163)
+416CHECK PASS walk beyond old centre rail (0.030, 0.000, 7.729)
+416CHECK PASS railing (0.030, 0.000, 7.812)
+416CHECK PASS centre stop moved one tile (0.030, 0.000, 7.812)
+416CHECK PASS re-enter bedroom (0.030, 0.000, 5.518)
+416CHECK PASS back to entry (0.030, 0.000, 1.251)
+416CHECK DONE 24 errors 0
+
+xrOld.log
+FREEVR PASS both skins body=(0.080, 0.000, 1.220) hands=(-0.140, 1.380, 1.646)/(0.239, 1.380, 1.672)
+FREEVR PASS locked body=(-0.120, 0.000, 0.720) hands=(0.170, 1.030, 0.340)/(-0.052, 0.943, 0.308)
+FREEVR PASS twist body=(-0.120, 0.000, 0.720) hands=(0.170, 1.030, 0.340)/(-0.052, 0.943, 0.308)
+FREEVR PASS pull 19.80528 body=(-0.120, 0.000, 0.720) hands=(0.170, 1.030, 0.340)/(-0.052, 0.943, 0.550)
+FREEVR PASS released body=(-0.120, 0.000, 0.720) hands=(0.170, 1.030, 0.340)/(-0.052, 0.943, 0.550)
+FREEVR PASS left regrab and close body=(-0.120, 0.000, 0.720) hands=(-0.090, 0.943, 0.250)/(-0.300, 1.000, 0.610)
+FREEVR PASS exclusive body=(-0.085, 0.000, 0.510) hands=(-0.080, 0.940, 0.200)/(-0.050, 0.943, 0.202)
+FREEVR PASS body stop 12.27596 body=(-0.085, 0.000, 0.510) hands=(-0.080, 0.940, 0.200)/(-0.050, 0.943, 0.432)
+FREEVR PASS lost tracking body=(-0.085, 0.000, 0.510) hands=(-0.080, 0.940, 0.200)/(-0.050, 0.943, 0.432)
+FREEVR PASS same free component and collision on twenty-one visible room props body=(-0.470, 0.000, 4.680) hands=(-1.296, 0.910, 4.370)/(-1.030, 0.710, 4.860)
+FREEVR PASS right hand opens R4 drawer body=(-0.470, 0.000, 4.680) hands=(-1.296, 0.910, 4.370)/(-0.656, 0.710, 4.860)
+FREEVR PASS left grabs real red book while right holds drawer body=(-0.470, 0.000, 4.680) hands=(-1.296, 0.910, 4.370)/(-0.656, 0.710, 4.860)
+FREEVR PASS book lifts with input controller body=(-0.470, 0.000, 4.680) hands=(-1.296, 1.070, 4.370)/(-0.656, 0.710, 4.860)
+FREEVR PASS free drop into actual drawer (-0.96, 0.65, 4.86) body=(-0.470, 0.000, 4.680) hands=(-0.889, 0.899, 4.862)/(-0.656, 0.710, 4.860)
+FREEVR PASS shut loaded drawer moves actual book with it body=(-0.470, 0.000, 4.680) hands=(-0.889, 0.899, 4.862)/(-1.052, 0.710, 4.860)
+FREEVR PASS reopen and retain book inside body=(-0.470, 0.000, 4.680) hands=(-0.889, 0.899, 4.862)/(-0.656, 0.710, 4.860)
+FREEVR PASS retrieve same book with real input body=(-0.470, 0.000, 4.680) hands=(-0.960, 0.721, 4.820)/(-0.630, 1.100, 5.080)
+FREEVR PASS book exits drawer body=(-0.470, 0.000, 4.680) hands=(-0.640, 1.095, 4.437)/(-0.630, 1.100, 5.080)
+FREEVR PASS wrist rotation drives 6DoF body=(-0.470, 0.000, 4.680) hands=(-0.640, 1.095, 4.437)/(-0.630, 1.100, 5.080)
+FREEVR PASS world grip is off center and stays by wrist body=(-0.470, 0.000, 4.680) hands=(-0.640, 1.095, 4.437)/(-0.630, 1.100, 5.080)
+FREEVR PASS two real input hands hold one body simultaneously body=(-0.470, 0.000, 4.680) hands=(-0.640, 1.095, 4.437)/(-0.640, 1.271, 4.533)
+FREEVR PASS two control points change orientation body=(-0.470, 0.000, 4.680) hands=(-0.654, 1.192, 4.437)/(-0.608, 1.171, 4.533)
+FREEVR PASS left releases and right keeps ownership without teleport body=(-0.470, 0.000, 4.680) hands=(-0.654, 1.192, 4.437)/(-0.608, 1.171, 4.533)
+FREEVR PASS gravity and collision; no automatic restoration body=(-0.470, 0.000, 4.680) hands=(-0.654, 1.192, 4.437)/(-0.324, 1.084, 4.470)
+FREEVR PASS pick book back up after free placement body=(-0.470, 0.000, 4.680) hands=(-0.654, 1.192, 4.437)/(-0.382, 0.077, 4.466)
+FREEVR PASS release inherits throwing velocity (0.00, 0.29, 2.30) body=(-0.470, 0.000, 4.680) hands=(-0.654, 1.192, 4.437)/(-0.382, 0.413, 4.762)
+FREEVR PASS thrown body travels and collides without crossing floor body=(-0.470, 0.000, 4.680) hands=(-0.654, 1.192, 4.437)/(-0.382, 0.413, 4.762)
+FREEVR PASS Cup reusable physical grab body=(-0.370, 0.000, 4.749) hands=(-0.810, 1.056, 4.559)/(-1.430, 0.894, 4.817)
+FREEVR PASS Cup same grab path moves body=(-0.370, 0.000, 4.749) hands=(-0.810, 1.056, 4.559)/(-1.190, 0.974, 4.817)
+FREEVR PASS Cup free drop into shared drawer floor (-0.97, 0.69, 4.85) body=(-0.370, 0.000, 4.749) hands=(-0.810, 1.056, 4.559)/(-0.970, 0.821, 4.879)
+FREEVR PASS Cup closes inside without snap to preset body=(-0.370, 0.000, 4.749) hands=(-1.106, 0.705, 4.862)/(-0.970, 0.821, 4.879)
+FREEVR PASS Cup remains after reopen body=(-0.370, 0.000, 4.749) hands=(-0.710, 0.705, 4.862)/(-0.970, 0.821, 4.879)
+FREEVR PASS Cup retrieve from drawer body=(-0.370, 0.000, 4.749) hands=(-0.600, 1.170, 4.820)/(-0.970, 0.767, 4.879)
+FREEVR PASS Cup tracking loss releases without sticking body=(-0.370, 0.000, 4.749) hands=(-0.600, 1.170, 4.820)/(-0.440, 1.053, 4.897)
+FREEVR PASS StorageBox reusable physical grab body=(-0.370, 0.000, 4.050) hands=(-0.810, 1.049, 3.860)/(-1.338, 0.880, 4.126)
+FREEVR PASS StorageBox same grab path moves body=(-0.370, 0.000, 4.050) hands=(-0.810, 1.049, 3.860)/(-1.098, 0.960, 4.126)
+FREEVR PASS StorageBox free drop into shared drawer floor (-0.97, 0.68, 4.86) body=(-0.370, 0.000, 4.050) hands=(-0.810, 1.049, 3.860)/(-0.970, 0.814, 4.903)
+FREEVR PASS StorageBox closes inside without snap to preset body=(-0.370, 0.000, 4.050) hands=(-1.106, 0.705, 4.862)/(-0.970, 0.814, 4.903)
+FREEVR PASS StorageBox remains after reopen body=(-0.370, 0.000, 4.050) hands=(-0.710, 0.705, 4.862)/(-0.970, 0.814, 4.903)
+FREEVR PASS StorageBox retrieve from drawer body=(-0.370, 0.000, 4.050) hands=(-0.600, 1.170, 4.820)/(-0.970, 0.753, 4.903)
+FREEVR PASS StorageBox tracking loss releases without sticking body=(-0.370, 0.000, 4.050) hands=(-0.600, 1.170, 4.820)/(-0.440, 1.046, 4.921)
+FREEVR END failures=0
+
+xr3.log
+FREEVR PASS both skins body=(0.080, 0.000, 1.220) hands=(-0.140, 1.380, 1.646)/(0.239, 1.380, 1.672)
+FREEVR PASS balcony shut by hand 0 body=(-0.115, 0.000, 5.654) hands=(-0.371, 1.190, 6.059)/(0.482, 1.134, 6.108)
+FREEVR PASS slide into keeper body=(0.200, 0.000, 5.490) hands=(0.010, 1.190, 5.930)/(0.439, 0.884, 5.803)
+FREEVR PASS cannot push when latched body=(0.200, 0.000, 5.490) hands=(0.010, 1.190, 5.930)/(0.451, 1.134, 5.945)
+FREEVR PASS slide back body=(0.200, 0.000, 5.490) hands=(0.010, 1.190, 5.930)/(0.370, 0.884, 5.803)
+FREEVR PASS push balcony 19.93138 body=(0.200, 0.000, 5.490) hands=(0.010, 1.190, 5.930)/(0.463, 1.134, 6.267)
+FREEVR PASS loss releases balcony body=(0.200, 0.000, 5.490) hands=(0.010, 1.190, 5.930)/(0.462, 1.134, 6.292)
+FREEVR PASS wall switch body=(0.260, 0.000, 0.590) hands=(0.450, 1.360, 0.150)/(0.272, 1.610, 0.095)
+FREEVR PASS lift and set down (-0.76, 0.00, 4.33) body=(-0.265, 0.000, 4.310) hands=(-0.705, 1.030, 4.120)/(-0.456, 0.815, 4.328)
+FREEVR PASS sit with trigger body=(-0.763, 0.000, 4.327) hands=(-1.203, 0.950, 4.137)/(-0.497, 0.735, 4.335)
+FREEVR PASS stand with trigger body=(0.015, 0.000, 4.320) hands=(-0.425, 1.030, 4.130)/(-0.498, 0.815, 4.328)
+FREEVR PASS left wardrobe grip body=(-0.629, 0.000, 5.074) hands=(-0.862, 1.162, 5.192)/(-1.100, 1.100, 5.270)
+FREEVR PASS cup by dispenser body=(0.892, 0.000, 1.056) hands=(1.082, 0.800, 0.616)/(1.006, 0.625, 0.680)
+FREEVR PASS fill from right nozzle (1.08, 0.60, 0.61) body=(0.892, 0.000, 1.056) hands=(1.082, 0.800, 0.616)/(1.081, 0.625, 0.684)
+FREEVR PASS empty tipped cup body=(0.892, 0.000, 1.056) hands=(1.082, 0.800, 0.616)/(1.050, 0.810, 1.012)
+FREEVR PASS refill left nozzle (0.93, 0.60, 0.61) body=(0.892, 0.000, 1.056) hands=(1.082, 0.800, 0.616)/(0.931, 0.626, 0.684)
+FURNITUREVR END failures=0
+
+release-furnitureCheck.log
+FIXTURE END checks=68 failures=0

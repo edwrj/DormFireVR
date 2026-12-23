@@ -1,0 +1,40 @@
+Room 416 R4 / Unity 6000.3.21f1 / Win64 standalone
+TERRACE 14 colliders verified
+ROOM416 68 meshes 62264 tris 241 boxes
+416BUILD Succeeded errors=0 bytes=293935838
+416CHECK PASS spawn (0.080, 0.000, 1.220)
+416CHECK PASS materials (0.080, 0.000, 1.220)
+416CHECK PASS approach door (-0.445, 0.000, 0.617)
+416CHECK PASS door closed (-0.459, 0.000, 0.328)
+416CHECK PASS turn (0.010, 0.000, 1.505)
+416CHECK PASS desk 1 (0.366, 0.000, 2.221)
+416CHECK PASS desk 4 (-0.366, 0.000, 2.268)
+416CHECK PASS ladder aisle (-0.007, 0.000, 3.448)
+416CHECK PASS desk 3 (-0.387, 0.000, 4.551)
+416CHECK PASS desk 2 (0.346, 0.000, 4.587)
+416CHECK PASS approach balcony (0.045, 0.000, 5.611)
+416CHECK PASS threshold (0.031, 0.000, 6.577)
+416CHECK PASS balcony right, former washer area (1.363, 0.000, 6.628)
+416CHECK PASS extended right side (1.408, 0.000, 7.327)
+416CHECK PASS right parapet (1.410, 0.000, 7.467)
+416CHECK PASS right stop moved one tile (1.410, 0.000, 7.467)
+416CHECK PASS return from right edge (1.410, 0.000, 6.667)
+416CHECK PASS back to centre (0.077, 0.000, 6.631)
+416CHECK PASS balcony (0.034, 0.000, 7.163)
+416CHECK PASS walk beyond old centre rail (0.030, 0.000, 7.729)
+416CHECK PASS railing (0.030, 0.000, 7.812)
+416CHECK PASS centre stop moved one tile (0.030, 0.000, 7.812)
+416CHECK PASS re-enter bedroom (0.030, 0.000, 5.545)
+416CHECK PASS back to entry (0.030, 0.000, 1.245)
+416CHECK DONE 24 errors 0
+POINTER PASS unlock (-0.17, -0.50, -0.85)
+POINTER PASS pull (0.00, 335.50, 0.00)
+POINTER PASS shut
+POINTER PASS drawer (-0.81, 0.68, 4.86)
+POINTER PASS book (-1.39, 0.92, 4.36)
+POINTER PASS insert (-0.96, 0.65, 4.86)
+POINTER PASS close with book (-1.22, 0.68, 4.86)
+POINTER PASS reopen
+POINTER PASS retrieve
+POINTER PASS return
+POINTER END errors=0

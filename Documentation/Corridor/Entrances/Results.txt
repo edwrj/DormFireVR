@@ -1,0 +1,42 @@
+Unity 6000.3.21f1  /  BuildingEntrances  /  2026-12-19
+Scene SHA256  1F03B1E1A70C9EB378AB0ABAF59F47CEDFFC662B9E414E8AE0A2BB16F768B614
+Windows level0 SHA256  66395202BE46714CDAA2F414686B2639659145E4A03525814EB7F8378DBEE862
+Neo3 APK SHA256  1B331D6F1D2659C632071852720B2241FD864975854F25048A057A1FFBE01312
+CORRIDOR BRIDGE PASS 3 clear lanes, floor probes=1203
+WET 14 suites floor and capsule samples PASS 8029
+ENTRANCES PASS 3373 clear capsule and surface samples
+CORRIDOR BUILD Succeeded errors=0 bytes=333099548
+PASS suiteCheck exit=0 completed=True SUITE END checks=60 failures=0
+PASS stateProbe exit=0 completed=True STATE END checks=23 failures=0
+PASS furnitureCheck exit=0 completed=True FIXTURE END checks=81 failures=0
+PASS corridorProbe exit=0 completed=True HALL END checks=275 failures=0 pairs=124 mapped=122 extras=2 maxOffsetMm=0.0019 legs=18 entered=3
+PASS roomsProbe exit=0 completed=True ROOMTEST END checks=66 failures=0 anchors=320 entered=320 minPreview=0 maxPreview=5 peakActiveBodies=23
+HALL PASS 21 exit by end steps
+HALL PASS 21 street
+HALL PASS steps to reception
+HALL PASS back through glass doors
+HALL PASS turn to ramp
+HALL PASS down ramp
+HALL PASS return along street
+HALL PASS 21 climb end steps
+HALL PASS 20 exit by end steps
+HALL PASS 20 climb end steps
+HALL PASS porch start
+HALL PASS steps to atrium
+HALL PASS inside atrium
+HALL PASS atrium stairs
+HALL PASS atrium turn
+HALL PASS bridge landing
+HALL PASS enter Dorm21
+HALL END checks=7 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+HALL PASS half landing start
+HALL PASS ascend to 4F
+HALL PASS enter corridor
+HALL END checks=3 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+XRI passes 108
+SUITEVR END failures=0
+WET source verified assets=236 scene=Assets/DormFire/Scenes/DormBuilding_Corridor.unity
+WET Android 320 rooms, 14 suites, 56 sections and maps verified
+DFVR hand L joints=26
+DFVR hand R joints=26
+CORRIDOR APK Succeeded errors=0 warnings=9 bytes=686869109

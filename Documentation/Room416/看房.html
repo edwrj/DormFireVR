@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>416 · 寝室模型对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f2eb;color:#20363b;font:15px/1.65 "Microsoft YaHei",sans-serif}
+main{max-width:1360px;margin:auto;padding:18px 3vw}header,.label,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.label{justify-content:space-between}h1,h2,p{margin:0}h1{font-size:23px}h2{font-size:18px}p{color:#455d5d}small{font-size:13px;color:#246759}
+button{font:inherit;padding:6px 15px;border:1px solid #b2c2ba;border-radius:9px;color:inherit;background:white;cursor:pointer}
+button[aria-pressed=true],button:hover{background:#176962;color:white;border-color:#176962}
+section{margin:14px 0;display:flex;gap:8px;background:#20363b;border-radius:12px;overflow:hidden;justify-content:center}
+section img{height:clamp(280px,62vh,920px);object-fit:contain;min-width:0;flex:1}
+footer{margin-top:14px;display:grid;grid-template-columns:repeat(12,1fr);gap:6px}footer button{padding:3px;border-radius:6px;font:12px/1.6 sans-serif}
+footer img{display:block;width:100%;border-radius:4px} [hidden]{display:none}
+@media(max-width:780px){footer{grid-template-columns:repeat(4,1fr)}section{flex-direction:column}section img{flex:none;width:100%;height:auto;max-height:48vh}h1{font-size:19px}button{padding:5px 9px}}
+</style>
+<main>
+<header><h1>416　寝室模型 <small>／ Unity 实景</small></h1>
+<nav><button id="prev" aria-label="上一张">←</button><span id="num"></span><button id="next" aria-label="下一张">→</button><button id="compare" aria-pressed="false">对照本机照片</button></nav></header>
+<section><img id="render" alt=""><img id="ref" alt="本机参考图未找到" hidden></section>
+<div class="label" aria-live="polite"><h2 id="label"></h2><p id="text"></p></div>
+<footer id="thumbs"></footer>
+</main>
+<script>
+const pictures={
+  "Views/01_Room": "../../Refs/17_416寝室/截图_Room416_Views_01_Room.jpg",
+  "Views/02_Entry": "../../Refs/17_416寝室/截图_Room416_Views_02_Entry.jpg",
+  "Views/03_Desk": "../../Refs/17_416寝室/截图_Room416_Views_03_Desk.jpg",
+  "Views/04_Ladder": "../../Refs/17_416寝室/截图_Room416_Views_04_Ladder.jpg",
+  "Views/05_Door": "../../Refs/18_416阳台/截图_Room416_Views_05_Door.jpg",
+  "Views/06_Terrace": "../../Refs/18_416阳台/截图_Room416_Views_06_Terrace.jpg",
+  "Views/07_Return": "../../Refs/17_416寝室/截图_Room416_Views_07_Return.jpg",
+  "Views/08_Lock": "../../Refs/17_416寝室/截图_Room416_Views_08_Lock.jpg",
+  "Views/09_Slide": "../../Refs/18_416阳台/截图_Room416_Views_09_Slide.jpg",
+  "Views/10_Cabinet": "../../Refs/17_416寝室/截图_Room416_Views_10_Cabinet.jpg",
+  "Views/11_Clearance": "../../Refs/17_416寝室/截图_Room416_Views_11_Clearance.jpg",
+  "Views/12_BalconyRight": "../../Refs/18_416阳台/截图_Room416_Views_12_BalconyRight.jpg",
+  "ref/01_Bolt": "../../Refs/18_416阳台/实拍_416_01_Bolt.jpg",
+  "ref/02_Lockers": "../../Refs/17_416寝室/实拍_416_02_Lockers.jpg",
+  "ref/03_Entry": "../../Refs/17_416寝室/实拍_416_03_Entry.jpg",
+  "ref/04_Sideboard": "../../Refs/17_416寝室/实拍_416_04_Sideboard.jpg",
+  "ref/05_Rail": "../../Refs/18_416阳台/实拍_416_05_Rail.jpg",
+  "ref/06_GreenDoor": "../../Refs/18_416阳台/实拍_416_06_GreenDoor.jpg",
+  "ref/07_Study2": "../../Refs/17_416寝室/实拍_416_07_Study2.jpg",
+  "ref/08_Ladder": "../../Refs/17_416寝室/实拍_416_08_Ladder.jpg",
+  "ref/09_Study1": "../../Refs/17_416寝室/实拍_416_09_Study1.jpg",
+  "ref/10_Clearance": "../../Refs/17_416寝室/实拍_416_10_Clearance.jpg",
+  "ref/REF-003_balcony-to-entry": "../../Refs/17_416寝室/实拍_REF-003_balcony-to-entry.jpg",
+  "ref/REF-002_aisle-to-balcony": "../../Refs/17_416寝室/实拍_REF-002_aisle-to-balcony.jpg"
+};
+const cards=[["01_Room","从门口看向阳台","四套上床下桌和两架弯管梯。用床品、台灯和小件区分每个床位。","REF-002_aisle-to-balcony"],["02_Entry","回看寝室门","长镜、饮水机、墙上线盒和上方两扇内开的气窗。","03_Entry"],["03_Desk","三号床 · 桌柜","曲边桌板，右侧书格和衣柜。桌上的红本子能拿起并收进抽屉。","09_Study1"],["04_Ladder","两床之间的共用梯","两根钢管下段倾斜，上段转弯接到床架。","08_Ladder"],["05_Door","阳台门窗","两侧固定窗、上亮窗和一扇外开的绿门。窗外仅保留天空。","06_GreenDoor"],["06_Terrace","阳台转角","浅砖墙、挑出的中段栏杆、金属支架与外机。","05_Rail"],["07_Return","从阳台看向门口","室内保留中央通道，靠门的两边分别是高柜与矮柜。","REF-003_balcony-to-entry"],["08_Lock","寝室门内锁","按照片保留小型转钮。握住轻转即可解锁拉门。","03_Entry"],["09_Slide","阳台横插销","金属底座与滑杆分件，方便以后接入横向拨动。","01_Bolt"],["10_Cabinet","入口高柜","四扇柜门，下面是分成两格的开放鞋架。","02_Lockers"],["11_Clearance","二号床 · 窗边","保留帘布和约 38 厘米的间隙。","10_Clearance"],["12_BalconyRight","阳台右侧","阳台向外加深一排地砖，增加 43 厘米。","05_Rail"]];
+const el=id=>document.getElementById(id);
+let i=0;
+function show(n){
+ i=(n+cards.length)%cards.length;
+ const [file,title,note,photo]=cards[i];
+ el('render').src=pictures['Views/'+file];el('render').alt=title;
+ if(!el('ref').hidden)el('ref').src=pictures['ref/'+photo];
+ el('label').textContent=title;el('text').textContent=note;
+ el('num').textContent=String(i+1).padStart(2,'0')+' / '+cards.length;
+ Array.from(el('thumbs').children).forEach((b,k)=>b.setAttribute('aria-pressed',k===i));
+}
+cards.forEach(([f,t],k)=>{
+ const b=document.createElement('button'),im=document.createElement('img');
+ b.onclick=()=>show(k);im.src=pictures['Views/'+f];im.alt=t;b.append(im,String(k+1).padStart(2,'0'));el('thumbs').append(b)
+})
+el('prev').onclick=()=>show(i-1);el('next').onclick=()=>show(i+1);
+el('compare').onclick=()=>{el('ref').hidden=!el('ref').hidden;el('compare').setAttribute('aria-pressed',!el('ref').hidden);show(i)};
+document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});
+show(0)
+</script></html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>21 栋 · 实景对照</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;color:#edf4f2;margin:0;background:#122226}header,main,footer{max-width:1800px;margin:auto;padding:18px 3vw}header,nav,footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}header{border-bottom:1px solid #345054}small,.note{color:#9fbfbc}h1{font-size:24px;margin:0}button,label,select{cursor:pointer;color:inherit;font:inherit;padding:8px 13px;border-radius:6px;background:#20373e;border:1px solid #426166}button:hover,label:hover{background:#29625d}select{max-width:82vw}section{display:grid;grid-template-columns:1fr;gap:16px}section.two{grid-template-columns:1fr 1fr}img{max-width:100%;width:100%;height:61vh;object-fit:contain;background:#0b181b;border-radius:5px}figure{margin:0}figcaption{padding:12px 0;color:#9dded0}a{color:#acf4df}footer{padding-top:0}button:focus-visible,select:focus-visible{outline:3px solid #aff} @media(max-width:850px){section.two{grid-template-columns:1fr}img{height:auto;max-height:55vh}}
+</style>
+<header><div><small>DormFireVR　/　TASK-011　/　02</small><h1>21 栋 · 建筑实景对照</h1></div>
+<label>选取现场照片文件夹<input id="photos" hidden type="file" multiple webkitdirectory></label></header>
+<main><nav><select id="list" aria-label="观察点"></select><div><button id="prev">← 上一张</button> <button id="next">下一张 →</button></div></nav>
+<section id="pair"><figure><figcaption id="caption"></figcaption><a id="full" target="_blank"><img id="shot" alt="Unity 场景截图"></a></figure>
+<figure id="right" hidden><figcaption id="refname"></figcaption><img id="photo" alt="实拍参考"></figure></section></main>
+<footer><span id="hint"></span><small>方向键翻页 · 点击场景图查看原尺寸 · 照片仅在本机读取</small></footer>
+<script>
+const pictures={
+  "Views/01_Head": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_01_Head.jpg",
+  "Views/02_HeadReturn": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_02_HeadReturn.jpg",
+  "Views/03_Tail": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_03_Tail.jpg",
+  "Views/04_HeadWell": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_04_HeadWell.jpg",
+  "Views/05_TailWell": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_05_TailWell.jpg",
+  "Views/06_Window": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_06_Window.jpg",
+  "Views/07_Base": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_07_Base.jpg",
+  "Views/08_Down": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_08_Down.jpg",
+  "Views/09_Door": "../../../Refs/12_寝室走廊/截图_TASK-011_R2_Views_09_Door.jpg",
+  "Views/10_Transom": "../../../Refs/12_寝室走廊/截图_TASK-011_R2_Views_10_Transom.jpg",
+  "Views/11_Cabinet": "../../../Refs/12_寝室走廊/截图_TASK-011_R2_Views_11_Cabinet.jpg",
+  "Views/12_Up": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_12_Up.jpg",
+  "Views/13_Down": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_13_Down.jpg",
+  "Views/14_Void": "../../../Refs/10_连廊/截图_TASK-011_R2_Views_14_Void.jpg",
+  "Views/15_Entrance": "../../../Refs/13_洗衣间与盥洗区/截图_TASK-011_R2_Views_15_Entrance.jpg",
+  "Views/16_Laundry": "../../../Refs/13_洗衣间与盥洗区/截图_TASK-011_R2_Views_16_Laundry.jpg",
+  "Views/17_Wash": "../../../Refs/13_洗衣间与盥洗区/截图_TASK-011_R2_Views_17_Wash.jpg",
+  "Views/18_Bath": "../../../Refs/15_淋浴间/截图_TASK-011_R2_Views_18_Bath.jpg",
+  "Views/19_WC": "../../../Refs/16_卫生间/截图_TASK-011_R2_Views_19_WC.jpg",
+  "Views/20_Compact": "../../../Refs/13_洗衣间与盥洗区/截图_TASK-011_R2_Views_20_Compact.jpg",
+  "Views/21_416": "../../../Refs/17_416寝室/截图_TASK-011_R2_Views_21_416.jpg",
+  "Views/22_Lobby": "../../../Refs/05_宿舍大厅/截图_TASK-011_R2_Views_22_Lobby.jpg",
+  "Views/23_Link": "../../../Refs/10_连廊/截图_TASK-011_R2_Views_23_Link.jpg",
+  "Views/24_6F": "../../../Refs/22_楼层平面与剖面/截图_TASK-011_R2_Views_24_6F.jpg",
+  "Views/25_1F": "../../../Refs/22_楼层平面与剖面/截图_TASK-011_R2_Views_25_1F.jpg",
+  "Views/26_Wet": "../../../Refs/22_楼层平面与剖面/截图_TASK-011_R2_Views_26_Wet.jpg",
+  "Views/27_Stall": "../../../Refs/16_卫生间/截图_TASK-011_R2_Views_27_Stall.jpg",
+  "Views/28_Shower": "../../../Refs/15_淋浴间/截图_TASK-011_R2_Views_28_Shower.jpg",
+  "Views/29_BaseTail": "../../../Refs/11_楼梯间与平台/截图_TASK-011_R2_Views_29_BaseTail.jpg",
+  "Views/30_Under": "../../../Refs/05_宿舍大厅/截图_TASK-011_R2_Views_30_Under.jpg"
+};
+const views=`01_Head 头部入口 头部楼梯间口
+02_HeadReturn 从头梯看走廊 头楼梯间进入走廊视角
+03_Tail 尾梯与尽端窗 走廊尾楼梯间相对位置
+04_HeadWell 头梯左上右下 头部楼梯间口另视角
+05_TailWell 尾梯左下右上 尾楼梯间向0楼层看
+06_Window 半层窗 尾楼梯间窗户
+07_Base 头梯底部 头楼梯间0楼
+08_Down 下看尾梯底层 尾楼梯间向0楼层看
+29_BaseTail 尾梯底部 零楼层楼梯间上楼视角
+09_Door 门洞侧壁 宿舍门
+10_Transom 上亮窗与格栅 寝室门上窗
+21_416 玩家寝室入口 门框墙壁对比
+11_Cabinet 消防柜与门牌 消防栓嵌墙
+02_HeadReturn 头梯对侧 走廊头部楼梯间门对侧
+15_Entrance 公共区入口 洗浴及厕所总入口
+16_Laundry 洗衣机与总入口 洗浴入口另视角
+17_Wash 盥洗室 洗衣间（左浴室右厕所）
+18_Bath 淋浴通道 浴室
+28_Shower 淋浴隔间 浴室
+27_Stall 卫生间入口 厕所入口视角
+19_WC 从卫生间看出口 厕所里向外视角
+20_Compact 连接层盥洗室
+23_Link 连接通道
+12_Up 大厅上行 连廊大厅楼梯上楼视角
+13_Down 大厅下行 连廊和大厅楼梯下楼视角
+14_Void 连廊俯瞰 连廊往下看
+22_Lobby 入口回看前台
+30_Under 梯下与售货机
+24_6F 标准层剖切 这个挂在尾楼梯口左边
+25_1F 连接层剖切
+26_Wet 洗浴区剖切`.split('\n').map(line=>line.split(' '));
+const el=id=>document.getElementById(id),list=el('list'),files=new Map();
+views.forEach((v,i)=>list.add(new Option(String(i+1).padStart(2,'0')+'　'+v[1],i)));
+let url;
+function show(n){
+ list.selectedIndex=(n+views.length)%views.length;
+ const [key,title,ref]=views[list.selectedIndex],path=pictures['Views/'+key],file=files.get(ref);
+ el('caption').textContent='Unity　/　'+title;el('shot').src=path;el('full').href=path;
+ if(url)URL.revokeObjectURL(url);
+ el('right').hidden=!file;el('pair').classList.toggle('two',!!file);
+ if(file){el('photo').src=url=URL.createObjectURL(file);el('refname').textContent=file.name}
+ el('hint').textContent=ref?'参考 · '+ref+'.jpg':'补充视角';
+}
+el('photos').onchange=e=>{files.clear();for(const f of e.target.files)if(/\.jpg$/i.test(f.name))files.set(f.name.slice(0,-4),f);show(list.selectedIndex)};
+list.onchange=()=>show(list.selectedIndex);el('prev').onclick=()=>show(list.selectedIndex-1);el('next').onclick=()=>show(list.selectedIndex+1);
+document.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();show(list.selectedIndex+(e.key==='ArrowLeft'?-1:1))}};show(0);
+</script></html>

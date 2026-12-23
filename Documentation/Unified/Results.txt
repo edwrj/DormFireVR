@@ -1,0 +1,47 @@
+BuildingUnified / 2026-12-19 / Unity 6000.3.21f1
+Editor geometry
+CORRIDOR BRIDGE PASS 3 clear lanes, floor probes=1203
+WET 14 suites floor and capsule samples PASS 8029
+ENTRANCES PASS 3373 clear capsule and surface samples
+Windows / published directory
+MAINLINE F37F26488ECCF4BCBF6306F08273929A2557E5FA327F2B026FADF5A74095979F files=1301 scene=FB961F8CD0131330847E3BC06445C3436DB20967B90B2EB12E8A2C0B50E8D163
+CORRIDOR BUILD Succeeded errors=0 bytes=377254624
+MAINLINE F37F26488ECCF4BCBF6306F08273929A2557E5FA327F2B026FADF5A74095979F files=1301 scene=FB961F8CD0131330847E3BC06445C3436DB20967B90B2EB12E8A2C0B50E8D163
+PASS suiteCheck exit=0 completed=True SUITE END checks=60 failures=0
+PASS stateProbe exit=0 completed=True STATE END checks=23 failures=0
+PASS furnitureCheck exit=0 completed=True FIXTURE END checks=81 failures=0
+PASS corridorProbe exit=0 completed=True HALL END checks=293 failures=0 pairs=124 mapped=122 extras=2 maxOffsetMm=0.0019 legs=18 entered=3
+PASS roomsProbe exit=0 completed=True ROOMTEST END checks=66 failures=0 anchors=320 entered=320 minPreview=0 maxPreview=5 peakActiveBodies=23
+PASS porchStart exit=0 completed=True HALL END checks=7 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS landingStart exit=0 completed=True HALL END checks=3 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+PASS kaiwuEntrance exit=0 completed=True HALL END checks=6 failures=0 pairs=0 mapped=0 extras=0 maxOffsetMm=0.0000 legs=0 entered=0
+HALL PASS 21 exit by end steps
+HALL PASS NingboTech outbound 8
+HALL PASS NingboTech return 0
+HALL PASS 20 exit by end steps
+HALL PASS 20/606 journal pickup, entire route without teleport
+Editor XRI simulation
+SUITEVR PASS count=142
+SUITEVR PASS waypoint 23.48 0 0.3 body=(23.480, 0.000, 0.333) hands=(23.670, 1.150, -0.107)/(23.290, 1.150, -0.107)
+SUITEVR PASS waypoint 33.18 -0.46 0.3 body=(33.187, -0.460, 0.300) hands=(33.377, 0.690, -0.140)/(32.997, 0.690, -0.140)
+SUITEVR PASS waypoint 36.12 -0.46 0.3 body=(36.127, -0.465, 0.300) hands=(36.317, 0.685, -0.140)/(35.937, 0.685, -0.140)
+SUITEVR PASS waypoint 36.12 -0.46 -7 body=(36.120, -0.465, -7.027) hands=(36.310, 0.685, -7.467)/(35.930, 0.685, -7.467)
+SUITEVR PASS waypoint 36.12 -0.46 -14 body=(36.120, -0.453, -14.027) hands=(36.310, 0.697, -14.467)/(35.930, 0.697, -14.467)
+SUITEVR PASS waypoint 36.12 -0.46 -20 body=(36.120, -0.453, -20.047) hands=(36.310, 0.697, -20.487)/(35.930, 0.697, -20.487)
+SUITEVR PASS waypoint 27.45 0 -20 body=(27.440, 0.000, -20.000) hands=(27.630, 1.150, -20.440)/(27.250, 1.150, -20.440)
+SUITEVR PASS waypoint 31.02 0 -20 body=(31.034, 0.000, -20.000) hands=(31.224, 1.150, -20.440)/(30.844, 1.150, -20.440)
+SUITEVR PASS waypoint 31.02 0 -17.09 body=(31.020, 0.000, -17.060) hands=(31.210, 1.150, -17.500)/(30.830, 1.150, -17.500)
+SUITEVR PASS waypoint 36.12 -0.46 -17.09 body=(36.153, -0.453, -17.090) hands=(36.343, 0.697, -17.530)/(35.963, 0.697, -17.530)
+SUITEVR END failures=0
+Neo3 ARM64 / existing isolated compatibility project / no device test
+MAINLINE F37F26488ECCF4BCBF6306F08273929A2557E5FA327F2B026FADF5A74095979F files=1301 scene=FB961F8CD0131330847E3BC06445C3436DB20967B90B2EB12E8A2C0B50E8D163
+WET source verified assets=470 scene=Assets/DormFire/Scenes/DormBuilding_Corridor.unity
+WET Android 320 rooms, 14 suites, 56 sections and maps verified
+DFVR hand L joints=26
+DFVR hand R joints=26
+CORRIDOR APK Succeeded errors=0 warnings=5 bytes=738947353
+MAINLINE F37F26488ECCF4BCBF6306F08273929A2557E5FA327F2B026FADF5A74095979F files=1301 scene=FB961F8CD0131330847E3BC06445C3436DB20967B90B2EB12E8A2C0B50E8D163
+APK v2 verified / same signing certificate as BuildingEntrances / com.dormfire.buildingcorridor / arm64-v8a
+Rejected outdated copies after VR threshold fix
+Exception: Stale isolated file: Assets/DormFire/VR/VRPlayer.cs
+Exception: Stale isolated file: Assets/DormFire/VR/VRPlayer.cs

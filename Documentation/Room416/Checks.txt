@@ -1,0 +1,24 @@
+ROOM416 67 meshes 62986 tris 240 boxes
+CAPTURED ROOM416
+HANDCHECK Hand/Models/Hand_L.fbx mesh=base_left bones=26 joints=left_wrist,left_palm,left_index_metacarpal,left_index_proximal,left_index_intermediate,left_index_distal,left_index_tip,left_thumb_metacarpal,left_thumb_proximal,left_thumb_distal,left_thumb_tip,left_little_metacarpal,left_little_proximal,left_little_intermediate,left_little_distal,left_little_tip,left_ring_metacarpal,left_ring_proximal,left_ring_intermediate,left_ring_distal,left_ring_tip,left_middle_metacarpal,left_middle_proximal,left_middle_intermediate,left_middle_distal,left_middle_tip
+HANDCHECK Hand/Models/Hand_R.fbx mesh=base_right bones=26 joints=right_wrist,right_palm,right_index_metacarpal,right_index_proximal,right_index_intermediate,right_index_distal,right_index_tip,right_thumb_metacarpal,right_thumb_proximal,right_thumb_distal,right_thumb_tip,right_little_metacarpal,right_little_proximal,right_little_intermediate,right_little_distal,right_little_tip,right_ring_metacarpal,right_ring_proximal,right_ring_intermediate,right_ring_distal,right_ring_tip,right_middle_metacarpal,right_middle_proximal,right_middle_intermediate,right_middle_distal,right_middle_tip
+416BUILD Succeeded errors=0 bytes=286268263
+416CHECK PASS spawn (0.080, 0.000, 1.220)
+416CHECK PASS materials (0.080, 0.000, 1.220)
+416CHECK PASS approach door (-0.445, 0.000, 0.617)
+416CHECK PASS door closed (-0.459, 0.000, 0.328)
+416CHECK PASS turn (0.010, 0.000, 1.505)
+416CHECK PASS desk 1 (0.366, 0.000, 2.221)
+416CHECK PASS desk 4 (-0.366, 0.000, 2.268)
+416CHECK PASS ladder aisle (-0.007, 0.000, 3.448)
+416CHECK PASS desk 3 (-0.387, 0.000, 4.551)
+416CHECK PASS desk 2 (0.346, 0.000, 4.587)
+416CHECK PASS approach balcony (0.045, 0.000, 5.611)
+416CHECK PASS threshold (0.031, 0.000, 6.577)
+416CHECK PASS balcony right, former washer area (1.363, 0.000, 6.628)
+416CHECK PASS back to centre (0.063, 0.000, 6.630)
+416CHECK PASS balcony (0.033, 0.000, 7.162)
+416CHECK PASS railing (0.030, 0.000, 7.382)
+416CHECK PASS re-enter bedroom (0.030, 0.000, 5.515)
+416CHECK PASS back to entry (0.030, 0.000, 1.248)
+416CHECK DONE 18 errors 0

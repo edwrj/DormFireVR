@@ -1,0 +1,31 @@
+CAMPUS BAKED
+CAMPUS nodes=5627 meshes=353 renderers=353 materials=19 triangles=223770 boxes=4869 ramps=52 rays=16235 failures=0
+VIEW 01_Hallway frustumObjects=196 frustumTris=179194 renderReadbackMs=93.56
+VIEW 02_416 frustumObjects=286 frustumTris=77480 renderReadbackMs=25.71
+VIEW 03_Inside frustumObjects=129 frustumTris=195794 renderReadbackMs=27.98
+VIEW 04_Hardware frustumObjects=111 frustumTris=206184 renderReadbackMs=25.07
+VIEW 05_HeadEntry frustumObjects=56 frustumTris=147730 renderReadbackMs=22.27
+VIEW 06_Straight frustumObjects=62 frustumTris=141042 renderReadbackMs=23.62
+VIEW 07_LeftTurn frustumObjects=19 frustumTris=50240 renderReadbackMs=19.41
+VIEW 08_Landing frustumObjects=9 frustumTris=13934 renderReadbackMs=20.32
+VIEW 09_BaseHead frustumObjects=10 frustumTris=26866 renderReadbackMs=19.49
+VIEW 10_BaseTail frustumObjects=45 frustumTris=115516 renderReadbackMs=18.78
+VIEW 11_Tail frustumObjects=59 frustumTris=135130 renderReadbackMs=20.01
+VIEW 12_WetEntry frustumObjects=85 frustumTris=216738 renderReadbackMs=23.19
+VIEW 13_Wash frustumObjects=67 frustumTris=154306 renderReadbackMs=22.86
+VIEW 14_WC frustumObjects=136 frustumTris=89800 renderReadbackMs=21.84
+VIEW 15_Shower frustumObjects=68 frustumTris=163912 renderReadbackMs=20.37
+VIEW 16_Link frustumObjects=58 frustumTris=137766 renderReadbackMs=23.47
+VIEW 17_Atrium frustumObjects=14 frustumTris=17462 renderReadbackMs=19.87
+VIEW 18_DoorPair frustumObjects=279 frustumTris=52000 renderReadbackMs=23.05
+VIEW 19_20Head frustumObjects=345 frustumTris=217370 renderReadbackMs=22.39
+VIEW 20_20Window frustumObjects=315 frustumTris=133488 renderReadbackMs=23.01
+VIEW 24_6F frustumObjects=16 frustumTris=37204 renderReadbackMs=21.54
+VIEW 25_1F frustumObjects=14 frustumTris=39738 renderReadbackMs=16.26
+VIEW 27_Head frustumObjects=8 frustumTris=16826 renderReadbackMs=16.96
+VIEW 26_Wet frustumObjects=11 frustumTris=21800 renderReadbackMs=17.65
+CAMPUS SHOTS DONE
+Shader warning in 'o_com_shader_code': floating point division by zero at 4U/Shader/o_com_shader_code.shader(72) (on d3d11)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(91) (on d3d11)
+Shader warning in 'HPE/Outline': Output value 'outlineVertex' is not completely initialized at Packages/com.unity.xr.picoxr/Assets/Resources/Hand/HandPose/Shaders/HPE_hand_outline.shader(175) (on d3d11)
+CAMPUS BUILD Succeeded errors=0 bytes=282994817

@@ -1,0 +1,408 @@
+﻿2026-12-16 · DormBuilding_AllRooms · Unity 6000.3.21f1 / Windows x64 D3D11
+
+WORK 282 PUB 282 EQUAL True
+BYTES 318372338
+DormBuilding.exe c8b0d73dc40e4f2cddbf656cfb7257fcb8273da22e44e12a8694cd8e275c6fb2
+DormBuilding_Data/Managed/Assembly-CSharp.dll 3feb58adb000ae3174873ca262160ea8b389c2e5b5ce92f0eb7cfe6b7872f5a6
+DormBuilding_Data/level0 6260d7e7d832a7bc3dcbe49f305b53c4496a0af89f5dffe349d9ed36fb3def11
+
+=== 结构与构建 ===
+ROOM SHELL PASS count=320 clearCapsules=960 floorProbes=2560
+ALLROOMS VERIFIED 320 addresses; one rig and paired spawns; renderer dependencies resolved
+ALLROOMS BUILD Succeeded errors=0 bytes=318372338
+
+=== 发布版 -roomsProbe，分站入室 + 连续搬运 ===
+ROOMTEST PASS all unique 320 authored bays match Dorm20/Dorm21 source map, excluding bridges
+ROOMTEST PASS spawn in 21/606
+ROOMTEST PASS clear interior swing
+ROOMTEST PASS open 606 from inside
+ROOMTEST PASS 21_6F_606 align
+ROOMTEST PASS 21_6F_606 leave
+ROOMTEST PASS 21_6F_608 approach
+ROOMTEST PASS 21_6F_608 ready before sill
+ROOMTEST PASS 21_6F_608 quarter-turn
+ROOMTEST PASS 21_6F_608 bow pull opens
+ROOMTEST PASS 21_6F_608 cross open sill
+ROOMTEST PASS 21_6F_608 interior
+ROOMTEST PASS 21_6F_608 independent default layout
+ROOMTEST JOURNAL 608 before leaving player=(12.635, 20.400, 3.456) desk=(11.233, 21.175, 6.510) active=True local=(-1.367, 0.775, 4.370) count=1 other=Journal(11.233, 21.175, 6.510) held=False
+ROOMTEST PASS 21_6F_608 align
+ROOMTEST PASS 21_6F_608 leave
+ROOMTEST PASS 606 door approach, leave 608 open
+ROOMTEST PASS 606 stayed open while in 608
+ROOMTEST PASS reenter 606
+ROOMTEST PASS 606 aisle
+ROOMTEST PASS 606 C desk
+ROOMTEST PASS pick red journal in 606
+ROOMTEST PASS carry to entrance
+ROOMTEST PASS 21_6F_606 align
+ROOMTEST PASS 21_6F_606 leave
+ROOMTEST PASS carry to 608
+ROOMTEST PASS continuous grip in gallery
+ROOMTEST PASS carry across 608 sill
+ROOMTEST PASS carry to 608 aisle
+ROOMTEST PASS carry inside 608
+ROOMTEST PASS single journal held throughout 606 to 608
+ROOMTEST JOURNAL 608 at drop player=(12.639, 20.400, 5.323) desk=(11.233, 21.175, 6.510) active=True local=(-1.367, 0.775, 4.370) count=1 other=Journal(12.631, 20.400, 5.438) held=False; Journal(11.233, 21.175, 6.510) held=False
+ROOMTEST PASS 608 has native journal and placed 606 journal (12.631, 20.400, 5.438)
+ROOMTEST PASS 608 door while journal remains
+ROOMTEST PASS 21_6F_608 align
+ROOMTEST PASS 21_6F_608 leave
+ROOMTEST PASS corridor center
+ROOMTEST PASS opposite side 603
+ROOMTEST PASS 21_6F_603 approach
+ROOMTEST PASS 21_6F_603 ready before sill
+ROOMTEST PASS 21_6F_603 quarter-turn
+ROOMTEST PASS 21_6F_603 bow pull opens
+ROOMTEST PASS 21_6F_603 cross open sill
+ROOMTEST PASS 21_6F_603 interior
+ROOMTEST PASS 21_6F_603 independent default layout
+ROOMTEST PASS 603 switch position
+ROOMTEST PASS 603 opposite-side room light off
+ROOMTEST PASS 603 dispenser position
+ROOMTEST PASS 603 cold tap flowing
+ROOMTEST PASS 603 aisle
+ROOMTEST PASS 603 opposite-side C desk
+ROOMTEST PASS 603 mirrored drawer moves toward aisle 0.405
+ROOMTEST PASS 603 walk back
+ROOMTEST PASS 21_6F_603 align
+ROOMTEST PASS 21_6F_603 leave
+ROOMTEST GRID progress=40 through 20_1F_112
+ROOMTEST GRID progress=80 through 20_3F_324
+ROOMTEST GRID progress=120 through 20_5F_509
+ROOMTEST GRID progress=160 through 20_6F_602
+ROOMTEST GRID progress=200 through 21_1F_112
+ROOMTEST GRID progress=240 through 21_3F_324
+ROOMTEST GRID progress=280 through 21_5F_509
+ROOMTEST GRID progress=320 through 21_6F_602
+ROOMTEST PASS independent corridor stations 320/320 entered
+ROOMTEST PASS bounded previews and active props max=6/23
+ROOMTEST PASS one player, one interaction rig, one camera after sweep
+ROOMTEST PROBE elapsed two-frame ms at n=320: p50=1.262 p90=1.494 p99=1.980 max=2.285
+ROOMTEST PASS far in Commons: no active suite, preview, or loose prop
+ROOMTEST PASS all 320 exterior shells restored in Commons
+ROOMTEST PASS 603 open drawer restored after sweep
+ROOMTEST PASS 603 lighting and cold tap restored
+ROOMTEST PASS 20/603 lighting and tap independent
+ROOMTEST PASS other building 603 independent, drawer closed
+ROOMTEST PASS distant transfer released
+ROOMTEST PASS 606 no duplicate on desk upon return
+ROOMTEST JOURNAL 608 after sweep player=(12.650, 20.380, 4.870) desk=(11.233, 21.175, 6.510) active=True local=(-1.367, 0.775, 4.370) count=1 other=Journal(12.631, 20.400, 5.438) held=False; Journal(11.233, 21.175, 6.510) held=False
+ROOMTEST PASS both independent 608 books after long eviction
+ROOMTEST PASS re-grab migrated journal after full sweep
+ROOMTEST END checks=66 failures=0 anchors=320 entered=320 minPreview=0 maxPreview=6 peakActiveBodies=23
+
+=== 发布版 -suiteCheck，606 / 楼梯 / 钥匙回归 ===
+SUITE PASS one key starts in barrel
+SUITE PASS spawn
+SUITE SAMPLE room calls=64 tris=54528 frustumMeshes=81 frustumTriangles=52846
+SUITE PASS approach (16.361, 20.400, 3.322)
+SUITE PASS closed leaf blocks (16.335, 20.400, 2.468)
+SUITE PASS stand clear (16.841, 20.400, 3.422)
+SUITE PASS unlock Turn
+SUITE PASS outside does not spin with thumbturn
+SUITE PASS open from inside 88
+SUITE PASS line up (16.356, 20.400, 3.069)
+SUITE PASS walk into gallery (16.330, 20.400, 1.629)
+SUITE PASS close from gallery 0
+SUITE PASS back away (16.330, 20.400, 0.149)
+SUITE SAMPLE closedDoor calls=99 tris=73870 frustumMeshes=131 frustumTriangles=72188
+SUITE SAMPLE gallery calls=106 tris=263896 frustumMeshes=343 frustumTriangles=262214
+SUITE PASS head stairs (20.207, 20.400, 0.000)
+SUITE PASS landing (20.220, 20.400, -3.119)
+SUITE PASS turn (20.220, 20.400, -4.959)
+SUITE PASS half landing (25.980, 18.700, -5.000)
+SUITE PASS return flight (26.000, 18.700, -6.960)
+SUITE PASS down to 5F (20.240, 17.000, -7.000)
+SUITE PASS climb (25.960, 18.700, -7.000)
+SUITE PASS half turn (25.999, 18.700, -5.040)
+SUITE PASS back on 6F (20.239, 20.400, -5.000)
+SUITE PASS back in gallery (20.220, 20.400, 0.200)
+SUITE PASS find 606 (16.460, 20.400, 0.220)
+SUITE PASS outside handle (16.460, 20.400, 1.180)
+SUITE PASS docked key followed moving leaf
+SUITE PASS pull alone cannot open a locked door
+SUITE PASS reverse turn blocked
+SUITE PASS key springs home in its barrel
+SUITE PASS 89 degrees still closed: 89
+SUITE PASS key springs home in its barrel
+SUITE PASS extract directly into a normal grip
+SUITE PASS ordinary free rotation
+SUITE PASS ordinary free motion
+SUITE PASS drop and settle on corridor floor: (16.290, 20.412, 1.680)
+SUITE PASS no key, no entry
+SUITE PASS regrab same key from floor
+SUITE PASS throw key at floor, no tunnelling: (16.187, 20.402, 1.864)
+SUITE PASS recover after F throw
+SUITE PASS off-target secondary click cannot dock
+SUITE reinsert: (16.747, 20.968, 2.111) mouth (16.748, 21.343, 2.105)
+SUITE PASS reinsert without unlocking
+SUITE PASS clockwise 90 stop from hallway
+SUITE PASS latch opens at full turn: 9.99997
+SUITE PASS key springs home in its barrel
+SUITE PASS spring does not close leaf
+SUITE PASS close by the silver pull
+SUITE PASS closed door catches again
+SUITE PASS clockwise 90 stop from hallway
+SUITE PASS latch opens at full turn: 9.99997
+SUITE PASS key springs home in its barrel
+SUITE PASS spring does not close leaf
+SUITE PASS open from gallery 88
+SUITE PASS back through 606 (16.333, 20.400, 3.055)
+SUITE PASS inside (16.795, 20.400, 3.554)
+SUITE PASS C desk (16.840, 20.400, 6.834)
+SUITE PASS C drawer
+SUITE PASS balcony (16.840, 20.400, 8.954)
+SUITE SAMPLE balcony calls=13 tris=20774 frustumMeshes=14 frustumTriangles=19092
+SUITE PASS return from balcony (16.801, 20.400, 7.074)
+SUITE END checks=57 failures=0
+
+=== 发布版 -furnitureCheck，家具回归 ===
+FIXTURE PASS no old handle target
+FIXTURE PASS cannot lock open door
+FIXTURE PASS pause on bolt 46.06999
+FIXTURE PASS shut by bolt 0
+FIXTURE PASS open mouth and blind stop, no external keeper
+FIXTURE PASS four solid mortise walls
+FIXTURE PASS tip enters jamb (17.36, 21.32, 8.14)
+FIXTURE PASS bolt stops door
+FIXTURE PASS no unlocking from outside
+FIXTURE PASS retract
+FIXTURE PASS reopen from exterior stile
+FIXTURE PASS close from exterior stile
+FIXTURE PASS reopen by bolt 82.62001
+FIXTURE PASS switch off 1
+FIXTURE PASS switch off 2
+FIXTURE PASS both on
+FIXTURE PASS valves initially closed
+FIXTURE PASS cold runs to empty tray
+FIXTURE PASS both taps free-flow
+FIXTURE PASS independent hot shutoff
+FIXTURE PASS hold spare cup
+FIXTURE PASS dispensing (17.7310, 20.9849, 2.6410)
+FIXTURE PASS full and tap still running 0.03496
+FIXTURE PASS RMB closes while holding cup
+FIXTURE PASS RMB restarts without releasing cup
+FIXTURE PASS stable on tray (17.73, 20.98, 2.64)
+FIXTURE PASS shut off without emptying cup
+FIXTURE PASS lift chair (16.08, 20.56, 6.47)
+FIXTURE PASS chair on floor
+FIXTURE PASS sit (16.08, 21.59, 6.47)
+FIXTURE PASS stand
+FIXTURE PASS Bed1/Wardrobe open 90.70001
+FIXTURE PASS Bed1/Wardrobe shut
+FIXTURE PASS Bed1/Cupboard open 92
+FIXTURE PASS Bed1/Cupboard shut
+FIXTURE PASS Entry/Locker1 open 81.99999
+FIXTURE PASS Entry/Locker1 shut
+FIXTURE PASS Bed1/Upper extend (17.61, 20.75, 3.80)
+FIXTURE PASS Bed1/Upper return
+FIXTURE PASS Bed1/Lower extend (17.61, 20.57, 3.80)
+FIXTURE PASS Bed1/Lower return
+FIXTURE PASS Bed1/Drawer extend (17.61, 21.08, 4.22)
+FIXTURE PASS Bed1/Drawer return
+FIXTURE PASS Bed2/Wardrobe open 90.70001
+FIXTURE PASS Bed2/Wardrobe shut
+FIXTURE PASS Bed2/Cupboard open 92
+FIXTURE PASS Bed2/Cupboard shut
+FIXTURE PASS Entry/Locker2 open 81.99999
+FIXTURE PASS Entry/Locker2 shut
+FIXTURE PASS Bed2/Upper extend (17.61, 20.75, 7.42)
+FIXTURE PASS Bed2/Upper return
+FIXTURE PASS Bed2/Lower extend (17.61, 20.57, 7.42)
+FIXTURE PASS Bed2/Lower return
+FIXTURE PASS Bed2/Drawer extend (17.61, 21.08, 7.00)
+FIXTURE PASS Bed2/Drawer return
+FIXTURE PASS Bed3/Wardrobe open 90.70001
+FIXTURE PASS Bed3/Wardrobe shut
+FIXTURE PASS Bed3/Cupboard open 92
+FIXTURE PASS Bed3/Cupboard shut
+FIXTURE PASS Entry/Locker3 open 81.99999
+FIXTURE PASS Entry/Locker3 shut
+FIXTURE PASS Bed3/Upper extend (15.99, 20.75, 7.42)
+FIXTURE PASS Bed3/Upper return
+FIXTURE PASS Bed3/Lower extend (15.99, 20.57, 7.42)
+FIXTURE PASS Bed3/Lower return
+FIXTURE PASS Bed4/Wardrobe open 90.70001
+FIXTURE PASS Bed4/Wardrobe shut
+FIXTURE PASS Bed4/Cupboard open 92
+FIXTURE PASS Bed4/Cupboard shut
+FIXTURE PASS Entry/Locker4 open 81.99999
+FIXTURE PASS Entry/Locker4 shut
+FIXTURE PASS Bed4/Upper extend (15.99, 20.75, 3.80)
+FIXTURE PASS Bed4/Upper return
+FIXTURE PASS Bed4/Lower extend (15.99, 20.57, 3.80)
+FIXTURE PASS Bed4/Lower return
+FIXTURE PASS Bed4/Drawer extend (15.99, 21.08, 4.22)
+FIXTURE PASS Bed4/Drawer return
+FIXTURE PASS sideboard 1 slide (18.00, 20.80, 3.02)
+FIXTURE PASS sideboard 1 close
+FIXTURE PASS sideboard 2 slide (18.02, 20.80, 2.77)
+FIXTURE PASS sideboard 2 close
+FIXTURE END checks=81 failures=0
+
+=== 发布版 -stateProbe，直接调用状态方法 ===
+STATE PASS initial occupancy
+STATE PASS reversed room sideboard rail
+STATE PASS reversed room drawer drag
+STATE PASS C drawer extension and handle
+STATE PASS actual rotated water stream reaches correct cup: 0.328, cup=(-33.4310, 63.9830, 13.2990), tap=(-33.4310, 64.1670, 13.2990)
+STATE PASS preview light independent
+STATE PASS door lock independent
+STATE PASS fresh key docked and locked
+STATE PASS fresh storage positions
+STATE PASS fresh water and lamps
+STATE PASS fresh chair
+STATE PASS recover loose key and open door: False g=True p=(-33.0500, 63.5300, 10.7000) expected=(-33.0500, 63.5300, 10.7000) a=312.00
+STATE PASS chair pose roundtrip
+STATE PASS water level and controls roundtrip
+STATE PASS storage travel roundtrip
+STATE PASS moving prop position and velocity: (-32.1400, 64.0900, 10.6000) expected=(-32.1400, 64.0900, 10.6000) v=(0.3700, 0.2000, -0.1300)
+STATE PASS two and only two migrated objects
+STATE PASS carried cup and key are distinct from fresh suite
+STATE PASS native spare cup has no copied water
+STATE PASS traveler can refill in another room
+STATE PASS only nearby original key reunites: 1 missing=1 key=(-32.8200, 64.0200, 14.5500) cup=(16.6310, 79.3830, -6.7990)
+STATE PASS one original cup returns with new water
+STATE PASS second cycle after cup returns
+STATE END checks=23 failures=0
+
+=== Unity 编辑器 -suiteVrCheck，XRI 双手模拟 ===
+SUITEVR PASS both skins body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS spawn at 606 body=(16.880, 20.400, 3.360) hands=(17.070, 21.780, 2.920)/(16.690, 21.780, 2.920)
+SUITEVR PASS walk (17.15, 20.40, 2.83) body=(17.145, 20.400, 2.840) hands=(17.335, 21.780, 2.400)/(16.955, 21.780, 2.400)
+SUITEVR PASS unlock body=(17.145, 20.400, 2.840) hands=(17.335, 21.780, 2.400)/(16.748, 21.343, 2.335)
+SUITEVR PASS pull into room body=(17.145, 20.400, 2.840) hands=(17.335, 21.780, 2.400)/(16.012, 21.323, 3.028)
+SUITEVR PASS walk (16.81, 20.40, 3.59) body=(16.812, 20.400, 3.586) hands=(17.002, 21.550, 3.146)/(16.622, 21.550, 3.146)
+SUITEVR PASS walk (16.33, 20.40, 3.59) body=(16.345, 20.400, 3.590) hands=(16.535, 21.550, 3.150)/(16.155, 21.550, 3.150)
+SUITEVR PASS walk (16.33, 20.40, 0.76) body=(16.330, 20.400, 0.767) hands=(16.520, 21.550, 0.327)/(16.140, 21.550, 0.327)
+SUITEVR PASS enter sixth-floor gallery body=(16.330, 20.400, 0.767) hands=(16.520, 21.550, 0.327)/(16.140, 21.550, 0.327)
+SUITEVR PASS walk (16.37, 20.40, 2.04) body=(16.366, 20.400, 2.026) hands=(16.556, 21.550, 1.586)/(16.176, 21.550, 1.586)
+SUITEVR PASS close with outside pull, key follows: 0 body=(16.366, 20.400, 1.670) hands=(16.556, 21.550, 1.230)/(16.725, 21.448, 1.999)
+SUITEVR PASS walk (16.68, 20.40, 1.57) body=(16.675, 20.400, 1.567) hands=(16.865, 21.550, 1.127)/(16.485, 21.550, 1.127)
+SUITEVR PASS counterclockwise does not unlock body=(16.675, 20.400, 1.567) hands=(16.865, 21.550, 1.127)/(16.748, 21.343, 2.024)
+SUITEVR PASS partial rotation 69 body=(16.675, 20.400, 1.567) hands=(16.865, 21.550, 1.127)/(16.748, 21.343, 2.024)
+SUITEVR PASS partial rotation springs back body=(16.675, 20.400, 1.567) hands=(16.865, 21.550, 1.127)/(16.748, 21.343, 2.024)
+SUITEVR PASS tracking loss releases a partial turn body=(16.675, 20.400, 1.567) hands=(16.865, 21.550, 1.127)/(16.748, 21.343, 2.024)
+SUITEVR PASS physical extraction to right hand (16.748, 21.343, 1.986) body=(16.675, 20.400, 1.567) hands=(16.865, 21.550, 1.127)/(16.748, 21.343, 1.849)
+SUITEVR PASS two normal key contacts body=(16.675, 20.400, 1.567) hands=(16.718, 21.353, 1.966)/(16.748, 21.343, 1.849)
+SUITEVR PASS right to left handoff body=(16.675, 20.400, 1.567) hands=(16.718, 21.353, 1.966)/(16.748, 21.343, 1.849)
+SUITEVR slot key=(16.748, 21.343, 2.055) target=(16.748, 21.343, 2.068) forward=(0.000, 0.000, 1.000)
+SUITEVR PASS left hand releases blade into socket body=(16.675, 20.400, 1.567) hands=(16.718, 21.343, 2.019)/(16.435, 21.530, 1.227)
+SUITEVR PASS clockwise 90 from left wrist opens the door: 90 / 9.99997 body=(16.675, 20.400, 1.567) hands=(16.748, 21.343, 2.024)/(16.485, 21.550, 1.127)
+SUITEVR PASS barrel springs back without reclosing body=(16.675, 20.400, 1.567) hands=(16.748, 21.343, 2.024)/(16.485, 21.550, 1.127)
+SUITEVR PASS walk (16.34, 20.40, 1.83) body=(16.345, 20.400, 1.826) hands=(16.535, 21.550, 1.386)/(16.155, 21.550, 1.386)
+SUITEVR PASS push by fixed pull: 87.00001 body=(16.345, 20.400, 1.826) hands=(16.535, 21.550, 1.386)/(16.027, 21.450, 3.037)
+SUITEVR PASS walk (16.33, 20.40, 3.46) body=(16.330, 20.400, 3.459) hands=(16.520, 21.550, 3.019)/(16.140, 21.550, 3.019)
+SUITEVR PASS walk (16.33, 20.40, 1.19) body=(16.330, 20.400, 1.196) hands=(16.520, 21.550, 0.756)/(16.140, 21.550, 0.756)
+SUITEVR PASS walk (12.13, 20.40, 1.19) body=(12.130, 20.400, 1.190) hands=(12.320, 21.550, 0.750)/(11.940, 21.550, 0.750)
+SUITEVR PASS walk (12.48, 20.40, 1.57) body=(12.480, 20.400, 1.565) hands=(12.670, 21.550, 1.125)/(12.290, 21.550, 1.125)
+SUITEVR PASS neighbor 608 independently locked body=(12.480, 20.400, 1.565) hands=(12.670, 21.550, 1.125)/(12.290, 21.550, 1.125)
+SUITEVR PASS same hands and camera; no duplicate rig body=(12.480, 20.400, 1.565) hands=(12.670, 21.550, 1.125)/(12.290, 21.550, 1.125)
+SUITEVR PASS 608 left wrist opens the door: 90 / 9.99997 body=(12.480, 20.400, 1.565) hands=(12.548, 21.343, 2.024)/(12.290, 21.550, 1.125)
+SUITEVR PASS walk (12.14, 20.40, 1.83) body=(12.149, 20.400, 1.823) hands=(12.339, 21.550, 1.383)/(11.959, 21.550, 1.383)
+SUITEVR PASS 608 right hand pushes the leaf: 86.99998 body=(12.149, 20.400, 1.823) hands=(12.339, 21.550, 1.383)/(11.827, 21.450, 3.037)
+SUITEVR PASS walk (12.13, 20.40, 3.46) body=(12.130, 20.400, 3.456) hands=(12.320, 21.550, 3.016)/(11.940, 21.550, 3.016)
+SUITEVR PASS 608 interior physics active on entry body=(12.130, 20.400, 3.456) hands=(12.320, 21.550, 3.016)/(11.940, 21.550, 3.016)
+SUITEVR PASS walk (12.13, 20.40, 1.19) body=(12.130, 20.400, 1.193) hands=(12.320, 21.550, 0.753)/(11.940, 21.550, 0.753)
+SUITEVR PASS walk (16.33, 20.40, 1.19) body=(16.330, 20.400, 1.190) hands=(16.520, 21.550, 0.750)/(16.140, 21.550, 0.750)
+SUITEVR PASS walk (16.33, 20.40, 3.46) body=(16.330, 20.400, 3.453) hands=(16.520, 21.550, 3.013)/(16.140, 21.550, 3.013)
+SUITEVR PASS 606 retained its own open door and seated key body=(16.330, 20.400, 3.453) hands=(16.520, 21.550, 3.013)/(16.140, 21.550, 3.013)
+SUITEVR END failures=0
+
+=== 隔离扩展回放，非发布版；仅替换测试脚本，生产代码相同 ===
+ROOMTEST PASS all unique 320 authored bays match Dorm20/Dorm21 source map, excluding bridges
+ROOMTEST PASS spawn in 21/606
+ROOMTEST PASS clear interior swing
+ROOMTEST PASS open 606 from inside
+ROOMTEST PASS 21_6F_606 align
+ROOMTEST PASS 21_6F_606 leave
+ROOMTEST PASS 21_6F_608 approach
+ROOMTEST PASS 21_6F_608 ready before sill
+ROOMTEST PASS 21_6F_608 quarter-turn
+ROOMTEST PASS 21_6F_608 bow pull opens
+ROOMTEST PASS 21_6F_608 cross open sill
+ROOMTEST PASS 21_6F_608 interior
+ROOMTEST PASS 21_6F_608 independent default layout
+ROOMTEST JOURNAL 608 before leaving player=(12.635, 20.400, 3.456) desk=(11.233, 21.175, 6.510) active=True local=(-1.367, 0.775, 4.370) count=1 other=Journal(11.233, 21.175, 6.510) held=False
+ROOMTEST PASS 21_6F_608 align
+ROOMTEST PASS 21_6F_608 leave
+ROOMTEST PASS 606 door approach, leave 608 open
+ROOMTEST PASS 606 stayed open while in 608
+ROOMTEST PASS reenter 606
+ROOMTEST PASS 606 aisle
+ROOMTEST PASS 606 C desk
+ROOMTEST PASS pick red journal in 606
+ROOMTEST PASS carry to entrance
+ROOMTEST PASS 21_6F_606 align
+ROOMTEST PASS 21_6F_606 leave
+ROOMTEST PASS carry to 608
+ROOMTEST PASS continuous grip in gallery
+ROOMTEST PASS carry across 608 sill
+ROOMTEST PASS carry to 608 aisle
+ROOMTEST PASS carry inside 608
+ROOMTEST PASS single journal held throughout 606 to 608
+ROOMTEST JOURNAL 608 at drop player=(12.639, 20.400, 5.323) desk=(11.233, 21.175, 6.510) active=True local=(-1.367, 0.775, 4.370) count=1 other=Journal(11.233, 21.175, 6.510) held=False; Journal(12.631, 20.400, 5.438) held=False
+ROOMTEST PASS 608 has native journal and placed 606 journal (12.631, 20.400, 5.438)
+ROOMTEST PASS 608 door while journal remains
+ROOMTEST PASS 21_6F_608 align
+ROOMTEST PASS 21_6F_608 leave
+ROOMTEST PASS corridor center
+ROOMTEST PASS opposite side 603
+ROOMTEST PASS 21_6F_603 approach
+ROOMTEST PASS 21_6F_603 ready before sill
+ROOMTEST PASS 21_6F_603 quarter-turn
+ROOMTEST PASS 21_6F_603 bow pull opens
+ROOMTEST PASS 21_6F_603 cross open sill
+ROOMTEST PASS 21_6F_603 interior
+ROOMTEST PASS 21_6F_603 independent default layout
+ROOMTEST PASS 603 switch position
+ROOMTEST PASS 603 opposite-side room light off
+ROOMTEST PASS 603 dispenser position
+ROOMTEST PASS 603 cold tap flowing
+ROOMTEST PASS 603 aisle
+ROOMTEST PASS 603 opposite-side C desk
+ROOMTEST PASS 603 mirrored drawer moves toward aisle 0.405
+ROOMTEST PASS 603 walk back
+ROOMTEST PASS 21_6F_603 align
+ROOMTEST PASS 21_6F_603 leave
+ROOMTEST PASS two already open neighbor doors visible from A
+ROOMTEST PASS preview no active scripts or physics; 603 drawer remains open
+ROOMTEST PASS status unchanged while viewing opposite dorm
+ROOMTEST PASS 610 preheated inertly at 4.3 m from corridor
+ROOMTEST PASS 610 closed near approach dormant bodies active=0
+ROOMTEST PASS cannot walk through closed 610
+ROOMTEST PASS walk inside 610
+ROOMTEST PASS 610 props awake entering
+ROOMTEST PASS 610 aisle
+ROOMTEST PASS 610 walk toward balcony
+ROOMTEST PASS 610 balcony crossing
+ROOMTEST PASS 610 room still active on balcony
+ROOMTEST PASS 610 balcony return
+ROOMTEST PASS 21_6F_610 align
+ROOMTEST PASS 21_6F_610 leave
+ROOMTEST PASS 603 after repeated leases
+ROOMTEST GRID progress=40 through 20_1F_112
+ROOMTEST GRID progress=80 through 20_3F_324
+ROOMTEST GRID progress=120 through 20_5F_509
+ROOMTEST GRID progress=160 through 20_6F_602
+ROOMTEST GRID progress=200 through 21_1F_112
+ROOMTEST GRID progress=240 through 21_3F_324
+ROOMTEST GRID progress=280 through 21_5F_509
+ROOMTEST GRID progress=320 through 21_6F_602
+ROOMTEST PASS independent corridor stations 320/320 entered
+ROOMTEST PASS bounded previews and active props max=6/23
+ROOMTEST PASS one player, one interaction rig, one camera after sweep
+ROOMTEST PROBE elapsed two-frame ms at n=320: p50=1.228 p90=1.482 p99=2.101 max=2.972
+ROOMTEST PASS far in Commons: no active suite, preview, or loose prop
+ROOMTEST PASS all 320 exterior shells restored in Commons
+ROOMTEST PASS 603 open drawer restored after sweep
+ROOMTEST PASS 603 lighting and cold tap restored
+ROOMTEST PASS 20/603 lighting and tap independent
+ROOMTEST PASS other building 603 independent, drawer closed
+ROOMTEST PASS distant transfer released
+ROOMTEST PASS 606 no duplicate on desk upon return
+ROOMTEST JOURNAL 608 after sweep player=(12.650, 20.380, 4.870) desk=(11.233, 21.175, 6.510) active=True local=(-1.367, 0.775, 4.370) count=1 other=Journal(11.233, 21.175, 6.510) held=False; Journal(12.631, 20.400, 5.438) held=False
+ROOMTEST PASS both independent 608 books after long eviction
+ROOMTEST PASS re-grab migrated journal after full sweep
+ROOMTEST END checks=82 failures=0 anchors=320 entered=320 minPreview=0 maxPreview=6 peakActiveBodies=23

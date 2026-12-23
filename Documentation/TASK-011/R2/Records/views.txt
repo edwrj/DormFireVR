@@ -1,0 +1,32 @@
+CAMPUS nodes=5597 meshes=368 renderers=368 materials=19 triangles=209168 boxes=4819 ramps=52 rays=10615 failures=0
+VIEW 01_Head frustumObjects=42 frustumTris=89778 renderReadbackMs=57.40
+VIEW 02_HeadReturn frustumObjects=168 frustumTris=77496 renderReadbackMs=36.09
+VIEW 03_Tail frustumObjects=17 frustumTris=41344 renderReadbackMs=29.75
+VIEW 04_HeadWell frustumObjects=59 frustumTris=126572 renderReadbackMs=19.26
+VIEW 05_TailWell frustumObjects=58 frustumTris=127750 renderReadbackMs=20.71
+VIEW 06_Window frustumObjects=63 frustumTris=132684 renderReadbackMs=21.40
+VIEW 07_Base frustumObjects=37 frustumTris=87722 renderReadbackMs=30.62
+VIEW 08_Down frustumObjects=12 frustumTris=36468 renderReadbackMs=16.76
+VIEW 09_Door frustumObjects=17 frustumTris=54144 renderReadbackMs=17.40
+VIEW 10_Transom frustumObjects=12 frustumTris=25208 renderReadbackMs=19.48
+VIEW 11_Cabinet frustumObjects=267 frustumTris=64976 renderReadbackMs=19.64
+VIEW 12_Up frustumObjects=321 frustumTris=106320 renderReadbackMs=19.48
+VIEW 13_Down frustumObjects=17 frustumTris=28734 renderReadbackMs=12.84
+VIEW 14_Void frustumObjects=20 frustumTris=34922 renderReadbackMs=10.99
+VIEW 15_Entrance frustumObjects=63 frustumTris=153348 renderReadbackMs=11.05
+VIEW 16_Laundry frustumObjects=34 frustumTris=62784 renderReadbackMs=11.29
+VIEW 17_Wash frustumObjects=59 frustumTris=131232 renderReadbackMs=11.43
+VIEW 18_Bath frustumObjects=56 frustumTris=125682 renderReadbackMs=13.19
+VIEW 19_WC frustumObjects=311 frustumTris=89404 renderReadbackMs=15.48
+VIEW 20_Compact frustumObjects=52 frustumTris=124772 renderReadbackMs=11.17
+VIEW 21_416 frustumObjects=301 frustumTris=70608 renderReadbackMs=10.65
+VIEW 22_Lobby frustumObjects=352 frustumTris=194264 renderReadbackMs=13.81
+VIEW 23_Link frustumObjects=61 frustumTris=137830 renderReadbackMs=11.56
+VIEW 27_Stall frustumObjects=71 frustumTris=150894 renderReadbackMs=11.46
+VIEW 28_Shower frustumObjects=20 frustumTris=50194 renderReadbackMs=9.60
+VIEW 29_BaseTail frustumObjects=44 frustumTris=111936 renderReadbackMs=11.31
+VIEW 30_Under frustumObjects=24 frustumTris=63852 renderReadbackMs=11.01
+VIEW 24_6F frustumObjects=16 frustumTris=34812 renderReadbackMs=13.81
+VIEW 25_1F frustumObjects=14 frustumTris=37934 renderReadbackMs=11.02
+VIEW 26_Wet frustumObjects=11 frustumTris=21304 renderReadbackMs=9.58
+CAMPUS SHOTS DONE

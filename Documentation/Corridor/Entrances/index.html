@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>20、21 栋 · 从正门到楼梯间</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#203936;font:16px/1.6 "Microsoft YaHei",sans-serif}
+main{max-width:1540px;margin:auto;padding:3vh 4vw}header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #c5cdc4;padding-bottom:1rem}h1{font-size:clamp(19px,2vw,28px);margin:0}small,footer{color:#59706a;font-size:14px}
+button{font:inherit;border:1px solid #c8d1c8;background:transparent;color:inherit;border-radius:6px;padding:.32rem .74rem;cursor:pointer}button:hover{background:#e5e8de}button[aria-current=true]{background:#1a554d;color:white;border-color:#1a554d}
+nav{justify-content:flex-start;margin:1.2rem 0;gap:7px}h2{margin:0;font-size:22px}p{margin:.3rem 0 .9rem;max-width:70em}section{display:grid;grid-template-columns:1fr 1fr;gap:14px}section.one{grid-template-columns:1fr}figure{margin:0;min-width:0}img{display:block;background:#e6e8e2;width:100%;height:clamp(320px,58vh,1000px);object-fit:contain;border-radius:6px}figcaption{font-size:14px;color:#516962;margin:.4rem 0}a{color:inherit}footer{margin-top:1rem}#controls{display:flex;gap:.6rem}@media(max-width:760px){section{display:block}img{height:auto}main{padding:18px}nav{gap:5px}button{padding:.25rem .5rem}}
+</style>
+<main>
+<header><h1>20、21 栋　从正门到楼梯间</h1><small>建筑对照　/　2026.12.19</small></header>
+<nav id="photos" aria-label="视角"></nav>
+<h2 id="title"></h2><p id="note"></p>
+<section id="views"></section>
+<footer><span>方向键切换视角，点图可看大图。照片仅在本地读取。</span><span id="controls"><button id="prev">← 上一张</button><button id="next">下一张 →</button></span></footer>
+</main>
+<script>
+const pictures={
+  "10": "../../../Refs/07_21栋桥下夹道/截图_Corridor_Entrances_10.jpg",
+  "01": "../../../Refs/06_宿舍侧门/截图_Corridor_Entrances_01.jpg",
+  "02": "../../../Refs/11_楼梯间与平台/截图_Corridor_Entrances_02.jpg",
+  "03": "../../../Refs/11_楼梯间与平台/截图_Corridor_Entrances_03.jpg",
+  "04": "../../../Refs/11_楼梯间与平台/截图_Corridor_Entrances_04.jpg",
+  "05": "../../../Refs/04_宿舍正门与雨棚/截图_Corridor_Entrances_05.jpg",
+  "06": "../../../Refs/04_宿舍正门与雨棚/截图_Corridor_Entrances_06.jpg",
+  "07": "../../../Refs/06_宿舍侧门/截图_Corridor_Entrances_07.jpg",
+  "08": "../../../Refs/04_宿舍正门与雨棚/截图_Corridor_Entrances_08.jpg",
+  "09": "../../../Refs/07_21栋桥下夹道/截图_Corridor_Entrances_09.jpg",
+  "Overview": "../../../Refs/03_宿舍楼外立面与屋顶/截图_Corridor_Entrances_Overview.jpg",
+  "ref/01": "../../../Refs/06_宿舍侧门/实拍_Entrances_01_侧门与梯间.jpg",
+  "ref/02": "../../../Refs/11_楼梯间与平台/实拍_Entrances_02_平台寝室门.jpg",
+  "ref/03": "../../../Refs/11_楼梯间与平台/实拍_Entrances_03_头梯门洞.jpg",
+  "ref/04": "../../../Refs/11_楼梯间与平台/实拍_Entrances_04_四楼平台.jpg",
+  "ref/05": "../../../Refs/04_宿舍正门与雨棚/实拍_Entrances_05_正门台阶.jpg",
+  "ref/06": "../../../Refs/04_宿舍正门与雨棚/实拍_Entrances_06_大厅正立面.jpg",
+  "ref/07": "../../../Refs/06_宿舍侧门/实拍_Entrances_07_侧门台阶.jpg",
+  "ref/08": "../../../Refs/04_宿舍正门与雨棚/实拍_Entrances_08_雨棚与坡道.jpg",
+  "ref/09": "../../../Refs/07_21栋桥下夹道/实拍_Entrances_09_21栋夹道.jpg",
+  "ref/10": "../../../Refs/07_21栋桥下夹道/实拍_Entrances_10_仰看梯间.jpg"
+};
+const items=[
+["总览","正门位于两栋宿舍之间。面向大厅，左边是 20 栋，右边是 21 栋。两侧凸出的玻璃窗对应楼梯半层平台，地面层按工程原编号记为 0F。"],
+["侧门与玻璃梯间","图 1 和 7 是同一入口的两个角度。灰色双门直通走廊，左侧是外挑的楼梯窗，上方是走廊端窗。"],
+["头梯平台的双人寝门","上行第一步旁边保留深灰门、蓝色分格上亮窗和门把手。只做门面，没有增加可进入寝室或虚构门号。"],
+["从门框看墙厚","从走廊转入头梯，白色墙体留出侧面，钢框靠楼梯一侧安装。按照片估算墙厚约 30 厘米。"],
+["从下层走上四楼","椭圆 4F 牌位于整层平台迎面的高处，右侧通向走廊，左侧是带圆环的折返梯栏杆。楼层牌中心距平台约 2.23 米。"],
+["正门外的平台","和图 6、8 对应。玻璃门外先是平平台，再下宽台阶。两侧用低矮花池收边。"],
+["大厅正立面","上下两排大窗、两侧窄分格、竖向砖柱和中央玻璃门组成门厅正面。雨棚和平台向外伸出，右侧设带扶手的坡道。"],
+["沿台阶看向走廊","与图 1 对照。地面层侧门常开，可直接进出。上层同一位置保留走廊尽端窗。"],
+["从雨棚下看坡道","横向钢梁支撑分片透明雨棚。站在门外平台，沿栏杆可以走下右侧坡道。"],
+["大厅与 21 栋之间","沿小路可从连廊下穿过。右边只保留洗衣房门、短檐、台阶和转角墙。楼内原有的公共洗浴区保持原样。"],
+["从转角仰看楼梯间","和图 9 对应同一转角。通高玻璃梯间、砖墙和屋面高差形成端部轮廓，窗内能看见各层折返梯。"]
+];
+const el=id=>document.getElementById(id);
+let current=0;
+function show(i){
+ current=(i+items.length)%items.length;
+ const id=String(current).padStart(2,'0');
+ el("title").textContent=items[current][0];
+ el("note").textContent=items[current][1];
+ const views=el("views");views.replaceChildren();views.className=current?"":"one";
+ function panel(src,label){
+   const f=document.createElement("figure"),a=document.createElement("a"),img=document.createElement("img"),cap=document.createElement("figcaption");
+   a.href=img.src=src;a.target="_blank";img.alt=label;cap.textContent=label;
+   a.append(img);f.append(a,cap);views.append(f);
+ }
+ if(current)panel(pictures["ref/"+id],"实拍　"+id);
+ panel(pictures[current?id:"Overview"],"Unity 编辑器　/　"+items[current][0]);
+ Array.from(el("photos").children).forEach((b,j)=>b.setAttribute("aria-current",String(j===current)));
+ history.replaceState(null,"","#"+current);
+}
+items.forEach(([name],i)=>{const b=document.createElement("button");b.textContent=i?String(i).padStart(2,'0'):"总览";b.title=name;b.onclick=()=>show(i);el("photos").append(b)});
+el("prev").onclick=()=>show(current-1);el("next").onclick=()=>show(current+1);
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")show(current+1);if(e.key==="ArrowLeft")show(current-1)});
+show(Number(location.hash.slice(1))||0);
+</script>
+</html>

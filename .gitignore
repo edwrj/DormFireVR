@@ -1,0 +1,70 @@
+# ---- Unity 生成物 ----
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# ---- IDE / 工程文件 ----
+.vs/
+.vsconfig
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.booproj
+*.svd
+*.pidb
+*.opendb
+*.VC.db
+*.DotSettings.user
+.consulo/
+
+# ---- 构建产物 ----
+*.apk
+*.aab
+*.unitypackage
+*.keystore
+*.jks
+*.keystore.meta
+Builds/
+Logs/
+
+# ---- 本地密钥与第三方 SDK（不公开分发） ----
+Tools/keys/
+# PICO SDK 为厂商专有组件；公开仓库仅保留 manifest 引用，请从官方渠道获取 3.4.0。
+Packages/com.unity.xr.picoxr/
+
+# ---- 本地实拍、参考图和建模素材默认忽略。只有归档的文档截图例外 ----
+Refs/**
+!Refs/[0-9][0-9]_*/
+!Refs/[0-9][0-9]_*/截图_*.jpg
+!Refs/[0-9][0-9]_*/截图_*.png
+
+# ---- 系统 / 编辑器杂项 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+sysinfo.txt
+crashlytics-build.properties
+*.stackdump
+*.log
+!Logs/.gitkeep
+
+# Unity 编译临时目录
+.utmp/
+
+# Python 缓存
+__pycache__/
+*.pyc
